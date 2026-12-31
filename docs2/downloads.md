@@ -23,7 +23,7 @@ make -C src -j2
 ./bridgePRS-2 --version
 ```
 
-The [GUI](gui.md) uses Tk on these platforms. Run `command -v wish` to check for it. On Ubuntu you can install it with `sudo apt install tk`.
+The [GUI](gui.md) uses AppKit on macOS. On Linux the desktop command loads GTK 3 (`libgtk-3.so.0`). On Ubuntu 24.04 you can install the runtime with `sudo apt install libgtk-3-0t64`.
 
 ## Windows
 

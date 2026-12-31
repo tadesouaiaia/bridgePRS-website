@@ -2,6 +2,8 @@
 
 BridgePRS-2 supports **Linux, macOS and Windows**. The download includes an x86-64 Linux executable, C++ source, example studies and a small LD reference panel. See [Software installation](downloads.md) for build instructions and GUI setup.
 
+The [graphical interface](gui.md) uses the GTK 3 runtime on Linux, AppKit on macOS and Win32 on Windows. For a compute server, run the [command line](guide.md) from a terminal.
+
 ## Memory and storage
 
 For the **tutorial**, allow **1 GiB of available RAM and 1 GiB of free disk space**. BridgePRS-2 warns below these levels.

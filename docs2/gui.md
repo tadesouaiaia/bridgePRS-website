@@ -6,7 +6,7 @@ From a desktop terminal in the [extracted folder](downloads.md), open the graphi
 ./bridgePRS-2 gui
 ```
 
-On Windows use `.\bridgePRS-2.exe gui`. On Linux and macOS, the window uses Tk (`wish`). [Play the guided example](videos.md#gui) to follow the sample run.
+On Windows use `.\bridgePRS-2.exe gui`. The window uses GTK 3 on Linux, AppKit on macOS and Win32 on Windows. [Play the guided example](videos.md#gui) to follow the sample run.
 
 ## Choose a workflow
 
