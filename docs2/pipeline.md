@@ -38,7 +38,7 @@ The saved model supports two routes.
 | Summary statistics | Each target split uses the corresponding base prior fitted on the 60% training part. Each base split selects its own parameters. |
 | Individual records | One parameter combination is selected across the five partitions using chromosome-wise score variance. The final prior is refitted on the full base GWAS. |
 
-A base tuned with individual records supplies its selected prior to either target route. Keep the [saved model directory](guide.md#build-a-reusable-base) intact when switching targets.
+A base tuned with individual records supplies its selected prior to either target route. Keep the [saved model directory](guide.md#building-a-reusable-base-model) intact when switching targets.
 
 ### Fitting a target
 

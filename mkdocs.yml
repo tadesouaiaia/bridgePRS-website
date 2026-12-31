@@ -37,7 +37,7 @@ nav:
   - Guide:
       - Background: background.md
       - Commands: guide.md
-      - Input data: inputs.md
+      - Input Data: inputs.md
       - Pipeline: pipeline.md
       - Output data: output.md
       - Options: options.md

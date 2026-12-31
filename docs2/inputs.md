@@ -1,4 +1,6 @@
-# Input data
+# Input Data
+
+## Config Files
 
 Use one config file for each GWAS. Put the target first on the command line. Use the same trait definition and compatible effect scales in all studies.
 
@@ -9,9 +11,7 @@ Use one config file for each GWAS. Put the target first on the command line. Use
 | Genotypes and validation phenotypes | The target, to measure accuracy |
 | Genotypes alone | To apply saved SNP weights to new participants |
 
-## Config files
-
-Each line sets one value with `KEY=value`. A line beginning with `#` is a comment. Resolve relative paths from the folder containing the config. The [GUI](gui.md) and [tools make-config](tools.md#create-a-config) can write these files.
+You can [create config files with the GUI](#creating-config-files-with-the-gui), use [tools make-config](tools.md#create-a-config) or write them by hand. Each line sets one value with `KEY=value`. A line beginning with `#` is a comment. Relative paths start in the folder containing the config.
 
 Here is `data/afr.config` from the download.
 
@@ -34,6 +34,16 @@ SSF-ALT=A1
 ```
 
 The European base, `data/eur.config`, uses `POP=EUR`, `LDPOP=EUR`, an 80,000-person GWAS and its own genotypes and tuning file. It shares the LD directory and SNP list with AFR. Validation takes place in the target.
+
+## Creating Config Files with the GUI
+
+1. Run `./bridgePRS-2 gui` and [choose a workflow](gui.md#choose-a-workflow). For the demo, choose **Full Cross-Ancestry Pipeline**.
+2. Enter the target population name, choose the LD reference folder and population, then select the GWAS files. Check the sample size and column names. Add genotypes and phenotypes if you plan to use individual-level data for tuning or validation.
+3. Choose **Next** and enter the base population’s details. Use **Add another base** for each additional GWAS.
+4. Check the analysis settings and choose **Review Settings and Run**. Edit the config paths if needed. The command shown on screen updates as you type.
+5. Choose **Save Config Files and Exit** to save the files for later, or **Run** to save them and start the analysis.
+
+For the first demo, the GUI saves `afr.config`, `eur.config` and `command.txt` in `tests/out/`. To run the analysis later, copy the command from `command.txt` into your terminal.
 
 ## LD reference panel
 

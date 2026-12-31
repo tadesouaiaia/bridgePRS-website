@@ -6,17 +6,23 @@ Run the commands from the directory containing `bridgePRS-2` and `data/`. In Win
 | --- | --- |
 | [`tutorial`](tutorial.md) | Run an interactive demo and view the report. |
 | [`gui`](gui.md) | Set up and run an analysis, or save config files for later. |
-| [`pipeline go`](#run-the-full-pipeline) | Run the full analysis for one or more populations. |
-| [`pipeline base`](#build-a-reusable-base) | Build a reusable model from one or more base GWAS. |
-| [`pipeline target`](#analyse-a-target) | Analyse the target alone or with a saved base model. |
+| [`pipeline go`](#running-the-full-pipeline) | Run the full analysis for one or more populations. |
+| [`pipeline base`](#building-a-reusable-base-model) | Build a reusable model from one or more base GWAS. |
+| [`pipeline target`](#analysing-a-target-population) | Analyse the target alone or with a saved base model. |
 | [`tools`](tools.md) | Create configs, check inputs or regenerate a PDF. |
 | [`call`](tools.md#debugging-and-testing) | Run individual subroutines for debugging and testing. |
 
-## Prepare one config per study
+## Preparing Config Files
 
-Start with [the AFR and EUR configs](inputs.md) or use the GUI to create your own. Each config identifies a study, its GWAS files and LD reference. Add genotypes and phenotype files for individual tuning or validation.
+Prepare one config file for each GWAS. See [Input Data → Config Files](inputs.md#config-files) for the required fields and a complete example.
 
-Check the inputs before starting a long run.
+### Creating Config Files with the GUI
+
+Run `./bridgePRS-2 gui` to [select your files and save the configs](inputs.md#creating-config-files-with-the-gui). On the review screen, choose **Save Config Files and Exit** to run the analysis later.
+
+### Checking config files
+
+Use `tools setup` to check the files before starting an analysis.
 
 ```sh
 ./bridgePRS-2 tools setup --config_files data/afr.config data/eur.config --full-check -o tests/check
@@ -24,7 +30,7 @@ Check the inputs before starting a long run.
 
 The proposed analysis command is in `tests/check/run-command.txt`.
 
-## Run the full pipeline
+## Running the full pipeline
 
 List the target first and then up to three bases. `pipeline full` and `pipeline go` run the same analysis.
 
@@ -34,7 +40,7 @@ List the target first and then up to three bases. `pipeline full` and `pipeline 
 
 The first run saves `tests/out/BridgePRS-2_run.pdf` and the [output files](output.md) in `tests/out/results/`. Subsequent runs use `tests/out-1/`, `tests/out-2/` and so on. Use `-o DIR` to choose another directory.
 
-## Build a reusable base
+## Building a reusable base model
 
 ```sh
 ./bridgePRS-2 pipeline base data/eur.config --tuneData sumstats -o tests/eur
@@ -42,7 +48,7 @@ The first run saves `tests/out/BridgePRS-2_run.pdf` and the [output files](outpu
 
 Keep the entire `tests/eur/` folder. The file `base-model.config` points to the fitted priors and prepared GWAS files. One such file can describe [several bases](examples.md#save-two-bases-together).
 
-## Analyse a target
+## Analysing a target population
 
 Use the target config alone for a single population.
 
@@ -56,7 +62,7 @@ To add the EUR model, give its saved `base-model.config` to `--model`.
 ./bridgePRS-2 pipeline target data/afr.config --model tests/eur/base-model.config -o tests/afr
 ```
 
-## Choose tuning data
+## Choosing tuning data
 
 BridgePRS-2 can tune a model using individual-level data (`--tuneData indiv`) or GWAS summary statistics (`--tuneData sumstats`).
 
@@ -74,7 +80,7 @@ To use continuous shrinkage instead, add `--estimator cs` to the command.
 ./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --estimator cs
 ```
 
-## Command help
+## Getting help
 
 ```sh
 ./bridgePRS-2 pipeline go --help

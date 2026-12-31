@@ -2,7 +2,7 @@ The [BridgePRS-2 download](downloads.md) includes simulated data in `data/pop_AF
 
 Each config file (`data/afr.config`, `data/eur.config` or `data/eas.config`) names the population and points to its LD panel, GWAS summary statistics and optional individual-level genotypes and phenotypes for tuning or validation.
 
-For your own study, [select your files in the GUI](gui.md#check-the-target) to create a config, or see [Guide: Input Data](inputs.md) for file formats and column names.
+For your own study, see [Creating Config Files with the GUI](inputs.md#creating-config-files-with-the-gui) or [Input Data → Config Files](inputs.md#config-files) for the required fields and an example.
 
 # Demo Run
 
