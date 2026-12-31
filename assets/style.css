@@ -66,21 +66,3 @@ button:disabled{opacity:.55;cursor:default}
 .chapters button{width:100%;background:#edf4f8;font:inherit;font-size:15px;color:#205578;text-align:left;padding:9px;border:none;white-space:pre-wrap}
 .chapters button:hover,.chapters [aria-current] button{background:#205578;color:white}
 .rst-content td code{white-space:normal;word-break:break-word}
-#bridge-runner{margin:1rem 0 1.5rem;padding:1rem 1.2rem;border-left:4px solid #246ea0;background:#eff6fa;overflow-wrap:anywhere}
-#bridge-runner p:last-child{margin-bottom:0}
-#bridge-runner label{display:block;font-weight:600;margin:10px 0 5px}
-#bridge-runner input:not([type=checkbox]),#bridge-runner select{font:inherit;width:100%;max-width:33rem;padding:7px 6px;display:block;background:white;color:#263846;border:1px solid #abc2d1}
-#bridge-runner button{margin:10px 0;font:inherit;font-weight:bold}
-#bridge-runner button:not(.primary){color:#175782;background:white;border:1px solid #abc2d1;padding:5px 10px}
-#bridge-runner details{margin:1rem 0}
-#bridge-runner summary{cursor:pointer;color:#175782}
-#file-list{max-height:14em;overflow:auto;font-size:.9rem}
-#downloads{border-top:1px solid #abc2d1;padding-top:12px}
-#downloads a{display:inline-block;margin:4px 1rem 4px 0;font-weight:bold;text-decoration:underline}
-#run-status[data-error=true]{color:#902e18;white-space:pre-wrap}
-#run-status,#destination{margin:10px 0}
-#panel-picker label{display:block;margin:12px 0 4px;font-weight:bold}
-#panel-picker input,#panel-picker select{font:inherit;max-width:100%}
-#panel-picker select{padding:4px}
-#panel-picker p{margin:10px 0}
-#panel-picker pre{padding:10px;background:#eef4f8;white-space:pre-wrap}
