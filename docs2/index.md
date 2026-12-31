@@ -13,6 +13,12 @@
 <p>Hoggart C, Choi SW, García-González J, Souaiaia T, Preuss M, O'Reilly P. BridgePRS leverages shared genetic effects across ancestries to increase polygenic risk score portability. <em>Nat Genet</em> <strong>56</strong>, 180–186 (2024). <a href="https://doi.org/10.1038/s41588-023-01583-9">https://doi.org/10.1038/s41588-023-01583-9</a></p>
 </div>
 
+## Overview
+
+- BridgePRS-2 uses GWAS summary statistics and an LD reference panel for each population. See [System requirements](requirements.md) and [Download LD panels](ld-panels.md).
+- Follow the [Quick start](demo.md) to predict a simulated trait in an African ancestry sample using a European base GWAS. Compare your scores with the [demo results](results.md).
+- To analyse your own data, check the [input file formats](inputs.md) and see [examples](examples.md) for a single population, multiple base GWASs and reusable base models.
+
 ## Contact
 
 For questions about the methodology, this website, or our manuscript, please contact [Dr Clive Hoggart](https://www.pauloreilly.info/), [Dr Tade Souaiaia](mailto:tade.souaiaia@gmail.com), or [Dr Paul O'Reilly](https://www.pauloreilly.info/). For [source code](https://github.com/tadesouaiaia/BridgePRS-2) and [coding issues](https://github.com/tadesouaiaia/BridgePRS-2/issues), please visit BridgePRS-2 on GitHub.
