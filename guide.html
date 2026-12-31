@@ -76,6 +76,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#estimating-snp-effects">Estimating SNP effects</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#estimating-cross-population-effect-correlations">Estimating cross-population effect correlations</a>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#getting-help">Getting help</a>
     </li>
     </ul>
@@ -331,6 +333,11 @@
 <p>To use continuous shrinkage instead, add <code>--estimator cs</code> to the command.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --estimator cs
 </code></pre>
+<h2 id="estimating-cross-population-effect-correlations">Estimating cross-population effect correlations</h2>
+<p>Add <code>--crossCorrs</code> to estimate the correlation between SNP effects in the base and target populations. This option is off by default. It requires at least one base GWAS and <a href="inputs.html#gwas-summary-statistics">standard errors</a> for each GWAS.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --crossCorrs
+</code></pre>
+<p>With Bayesian ridge regression, BridgePRS-2 estimates a separate correlation between each base and the target and uses it to adjust the base prior. With continuous shrinkage (<code>--estimator cs --crossCorrs</code>), it estimates correlations among all populations for each chromosome.</p>
 <h2 id="getting-help">Getting help</h2>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --help
 ./bridgePRS-2 tools --help
