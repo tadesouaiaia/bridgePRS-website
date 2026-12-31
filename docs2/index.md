@@ -1,6 +1,6 @@
 <section class="lead">
 <div>
-<p><strong>BridgePRS-2</strong> is the next generation of the BridgePRS software, which uses Bayesian ridge regression to improve the portability of polygenic risk scores (PRS) across populations. Differences in allele frequencies, linkage disequilibrium and gene–environment interactions can make a score less accurate in a new population. Written in C++, BridgePRS-2 runs on Linux, macOS and Windows.</p>
+<p><strong>BridgePRS-2</strong> is the next generation of the BridgePRS software, which uses Bayesian ridge regression to improve the portability of polygenic risk scores (PRS) across populations. BridgePRS-2 adds support for multiple base GWASs, sumstats-only tuning, and new SNP-estimation routines. Written entirely in C++ with no additional dependencies, it is approximately 10× faster than BridgePRS-1, has a graphical user interface and runs on Linux, macOS, and Windows.</p>
 </div>
 <div class="actions">
 <a class="primary" href="https://github.com/tadesouaiaia/bridgePRS-2/archive/refs/heads/main.zip">Download BridgePRS-2 <span aria-hidden="true">↓</span></a>
