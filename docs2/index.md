@@ -18,7 +18,7 @@
 For questions about the methodology, this website, or our manuscript, please contact [Dr Clive Hoggart](https://www.pauloreilly.info/), [Dr Tade Souaiaia](mailto:tade.souaiaia@gmail.com), or [Dr Paul O'Reilly](https://www.pauloreilly.info/). For [source code](https://github.com/tadesouaiaia/BridgePRS-2) and [coding issues](https://github.com/tadesouaiaia/BridgePRS-2/issues), please visit BridgePRS-2 on GitHub.
 
 <section class="first" id="walkthrough">
-<h2>Watch a video tutorial</h2>
+<h2><u>Video Tutorials:</u></h2>
 <ul>
 <li><a href="videos.html#gui">Run BridgePRS-2 using the GUI</a> (2:27)</li>
 <li><a href="videos.html#tutorial">Follow the command-line tutorial</a> (1:45)</li>
