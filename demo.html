@@ -53,10 +53,6 @@
               <ul class="current">
                   <li class="toctree-l1 current"><a class="reference internal current" href="demo.html">Demo Run</a>
     <ul class="current">
-    <li class="toctree-l2"><a class="reference internal" href="#command-line">Command line</a>
-    </li>
-    <li class="toctree-l2"><a class="reference internal" href="#tutorial">Tutorial</a>
-    </li>
     <li class="toctree-l2"><a class="reference internal" href="#gui">GUI</a>
     </li>
     </ul>
@@ -250,16 +246,15 @@
 <p>Each config file (<code>data/afr.config</code>, <code>data/eur.config</code> or <code>data/eas.config</code>) names the population and points to its LD panel, GWAS summary statistics and optional individual-level genotypes and phenotypes for tuning or validation.</p>
 <p>For your own study, <a href="gui.html#check-the-target">select your files in the GUI</a> to create a config, or see <a href="inputs.html">Guide: Input Data</a> for file formats and column names.</p>
 <h1 id="demo-run">Demo Run</h1>
-<p>Use the EUR base to predict the continuous trait in the AFR target. Open a terminal in the extracted BridgePRS-2 folder and choose one of the three options below. On Windows, use <code>.\bridgePRS-2.exe</code> in PowerShell.</p>
-<h2 id="command-line">Command line</h2>
-<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
-./bridgePRS-2 tools plot tests/fit
-</code></pre>
-<p>Open <code>tests/fit/plots/BridgePRS_plots.pdf</code>. For another run, change <code>tests/fit</code> in both commands.</p>
-<h2 id="tutorial">Tutorial</h2>
+<p>After <a href="downloads.html">downloading and installing BridgePRS-2</a>, open a terminal in the folder containing <code>bridgePRS-2</code> and <code>data/</code>. Type the following command to begin the <a href="tutorial.html">interactive tutorial</a>.</p>
 <pre><code class="language-sh">./bridgePRS-2 tutorial
 </code></pre>
-<p>Press <strong>Enter</strong> at each prompt. The <a href="tutorial.html">tutorial</a> shows how to fit the base and score the target separately. Open <code>tests/demo/BridgePRS-2_run.pdf</code>.</p>
+<p>Press <strong>Enter</strong> at each prompt to use the EUR base and AFR target. The tutorial saves your report in <code>tests/demo/BridgePRS-2_run.pdf</code>.</p>
+<p>Alternatively, run the entire demo with the default settings in one command.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
+</code></pre>
+<p>Open <code>tests/fit/plots/BridgePRS_plots.pdf</code> to see your <a href="results.html">demo results</a>.</p>
+<p>On Windows, use <code>.\bridgePRS-2.exe</code> in PowerShell in place of <code>./bridgePRS-2</code>.</p>
 <h2 id="gui">GUI</h2>
 <pre><code class="language-sh">./bridgePRS-2 gui
 </code></pre>

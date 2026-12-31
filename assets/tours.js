@@ -141,7 +141,7 @@ window.bridgeTours = {
   "config": {
     "name": "Command Line: Example Run",
     "file": "tour-config.webm",
-    "seconds": 70.0,
+    "seconds": 72.0,
     "cues": [
       {
         "start": 0.0,
@@ -165,11 +165,11 @@ window.bridgeTours = {
       },
       {
         "start": 48.0,
-        "title": "Make the PDF",
-        "text": "Give the plot command the same output folder you used in the first step."
+        "title": "Open the PDF",
+        "text": "The pipeline saves your report automatically. Open the PDF at the path shown next to Summary plot."
       },
       {
-        "start": 57.0,
+        "start": 59.0,
         "title": "View the report",
         "text": "The bars compare the stages. The scatterplot shows the final score and measured outcome for each person in the validation sample."
       }

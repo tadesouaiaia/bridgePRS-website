@@ -274,11 +274,11 @@
 <p>The tutorial evaluates the score in a separate validation sample and creates a one-page report. Open <code>tests/demo/BridgePRS-2_run.pdf</code>. For a second run, look in <code>tests/demo-1/</code>.</p>
 <p><a href="assets/BridgePRS-2_run.pdf">Open the sample PDF</a> · <a href="results.html">Read the results</a></p>
 <h2 id="run-both-stages-together">Run both stages together</h2>
-<p>Use this command in a fresh output directory to repeat the fit directly. The second command creates the PDF for a command-line run.</p>
+<p>Run both stages in a fresh output directory with one command.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
     --baseTuneData indiv --targetTuneData indiv --estimator rr -o tests/go
-./bridgePRS-2 tools plot tests/go
 </code></pre>
+<p>The pipeline saves the report in <code>tests/go/plots/BridgePRS_plots.pdf</code>.</p>
 <p>For your own data, <a href="gui.html">open the GUI</a> or <a href="guide.html">adapt the configuration files</a>.</p>
 
             </div>

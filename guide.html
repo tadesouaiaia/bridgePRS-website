@@ -273,7 +273,7 @@
 <td><a href="gui.html"><code>gui</code></a></td>
 </tr>
 <tr>
-<td>Check files, create configs or make a PDF</td>
+<td>Check files, create configs or regenerate a PDF</td>
 <td><a href="tools.html"><code>tools</code></a></td>
 </tr>
 <tr>
@@ -303,7 +303,6 @@
 <h2 id="run-the-full-pipeline">Run the full pipeline</h2>
 <p>List the target first and then up to three bases. <code>pipeline full</code> and <code>pipeline go</code> run the same analysis.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
-./bridgePRS-2 tools plot tests/fit
 </code></pre>
 <p>Read the <a href="output.html">output files</a> or open <code>tests/fit/plots/BridgePRS_plots.pdf</code>. To run a single population, supply only the target config.</p>
 <h2 id="build-a-reusable-base">Build a reusable base</h2>
