@@ -5,14 +5,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/demo.html" />
       <link rel="shortcut icon" href="img/favicon.ico" />
-    <title>Demo run - BridgePRS-2</title>
+    <title>Demo Run - BridgePRS-2</title>
     <link rel="stylesheet" href="css/theme.css" />
     <link rel="stylesheet" href="css/theme_extra.css" />
         <link href="assets/style.css" rel="stylesheet" />
     
       <script>
         // Current page data
-        var mkdocs_page_name = "Demo run";
+        var mkdocs_page_name = "Demo Run";
         var mkdocs_page_input_path = "demo.md";
         var mkdocs_page_url = "/demo.html";
       </script>
@@ -51,9 +51,7 @@
               </ul>
               <p class="caption"><span class="caption-text">Quick start</span></p>
               <ul class="current">
-                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
-                  </li>
-                  <li class="toctree-l1 current"><a class="reference internal current" href="demo.html">Demo run</a>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="demo.html">Demo Run</a>
     <ul class="current">
     <li class="toctree-l2"><a class="reference internal" href="#command-line">Command line</a>
     </li>
@@ -63,7 +61,9 @@
     </li>
     </ul>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo Results</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video Tutorials</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">Guide</span></p>
@@ -121,7 +121,7 @@
   <ul class="wy-breadcrumbs">
     <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
           <li class="breadcrumb-item">Quick start</li>
-      <li class="breadcrumb-item active">Demo run</li>
+      <li class="breadcrumb-item active">Demo Run</li>
     <li class="wy-breadcrumbs-aside">
     </li>
   </ul>
@@ -131,9 +131,126 @@
             <div class="section" itemprop="articleBody">
               
 
-<h1 id="demo-run">Demo run</h1>
-<p>The example predicts a simulated trait in an African ancestry sample (AFR) using a European ancestry base (EUR). Choose one way to run it, then <a href="results.html">compare your results</a>.</p>
-<p>Open a terminal in the <a href="downloads.html">extracted BridgePRS-2 folder</a>. On Windows, use <code>.\bridgePRS-2.exe</code> in PowerShell.</p>
+
+
+
+<svg class="bridge-strip" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 162" width="1080" height="162" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#3948bd"/><stop offset=".66" stop-color="#b1acff"/><stop offset="1" stop-color="#ffbfa4"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#fff" stop-opacity=".82"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#ffbfa4"/><stop offset=".28" stop-color="#155ab4"/>
+      <stop offset=".7" stop-color="#155ab4"/><stop offset="1" stop-color="#0a2146"/>
+    </linearGradient>
+    <pattern id="ripples" width="164" height="21" patternUnits="userSpaceOnUse">
+      <path d="M2 3h41m6 0h8m32 3h52M37 12h34m6 0h12m22 5h44M6 18h20" stroke="#acf2ff" opacity=".48"/>
+      <path d="M6 7h21m30 1h54m26 3h22M38 17h26m4-2h40" stroke="#051c57" opacity=".42"/>
+    </pattern>
+    <path id="gull" d="M-14 0Q-8-7 0-2Q6-8 14-2Q6-5 0 1Q-6-4-14 0Z" fill="white"/>
+    <pattern id="steel" width="15" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0v20" stroke="#284486" stroke-width="2"/>
+    </pattern>
+    <pattern id="ropes" width="15" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0v24" stroke="#061739" stroke-width="2.6"/>
+    </pattern>
+    <g id="span">
+      <!-- Distant steel suspension bridge -->
+      <path d="M0 77Q171 89 315 57Q408 83 541 83V89H0Z" fill="url(#steel)" stroke="#314f94" stroke-width="1.4"/>
+      <path d="M304 56h22m-20 1 18 15-18 15m18-30-18 15 18 15" fill="none" stroke="#243b78" stroke-width="2.5"/>
+      <path d="M306 52v46m18-46v46" stroke="#163467" stroke-width="4"/>
+      <path d="M303 98h24" stroke="#113167" stroke-width="5"/>
+      <path d="M0 90h541" stroke="#122e62" stroke-width="5"/>
+      <path d="M0 89h541" stroke="#ffefbe" stroke-dasharray="4 6"/>
+      <!-- City skyline and its reflection -->
+      <path d="M358 102v-4h10v-2h5v3h11v-5h8v6h8v-3h18v3h22v-6h5v-1h4v7h12v-4h4v4h9v-6h7v3h9v-2h5v3h13v-4h7v6h5v-3h11v3h11v2z" fill="#2a4379" opacity=".75"/>
+      <path d="M288 104h46m-32 3h34m-38 3h27m-16 4h18m-20 4h24" stroke="#0e2b65" opacity=".55" stroke-width="2"/>
+      <!-- Foreground cables and suspenders -->
+      <path d="M-4 106Q78 96 144 37Q283 119 541 119V124H-4Z" fill="url(#ropes)"/>
+      <path d="M-4 106Q78 96 144 37Q283 119 541 119" fill="none" stroke="#091d46" stroke-width="5"/>
+      <path d="M-4 105Q78 95 144 36Q283 118 541 118" fill="none" stroke="#62e8ff" stroke-width="1.6"/>
+      <path d="M-4 114Q78 101 144 41Q283 122 541 122" fill="none" stroke="#0b2149" stroke-width="1.6"/>
+      <!-- Stone tower with twin pointed arches -->
+      <path d="M117 145V37l55-5v113h-13V77q0-10-6-15-6 7-6 17v66h-10V80q0-9-5-15-6 7-6 16v64Z" fill="#081938"/>
+      <path d="M117 145V37l9 3v105m46-113 8 5v108h-8" fill="#133771"/>
+      <path d="M116 41l56-5 8 4m-64 6 56-5v100m-45-27V81q0-10 5-16m15 49V79q0-10 6-17" stroke="#62e8ff" fill="none" stroke-width="1.6"/>
+      <path d="M114 39v-6l15-2 5 3v4Zm48-6v-5l14-2 6 3v6l-9-3Z" fill="#051736"/>
+      <path d="M114 33l15-2m33-3 14-2 6 3" fill="none" stroke="#62e8ff" stroke-width="2"/>
+      <path d="M0 128h541" stroke="#071634" stroke-width="9"/>
+      <path d="M0 125h541" stroke="#ffe6ac" stroke-width="1.5" stroke-dasharray="8 7"/>
+      <path d="M0 132h541" stroke="#62e8ff" stroke-width="1.2"/>
+      <path d="M112 140h72v10h-72zM161 39l11-2v104h-11z" fill="#071736"/>
+      <path d="M161 42v99l22-1m-11-103v103" stroke="#62e8ff" stroke-width="1.2" fill="none"/>
+      <path d="M108 151h75m-56 3h62m-77 4h42m8 2h15" stroke="#071736" stroke-width="3"/>
+      <path d="M161 152h18m-29 4h19m-8 4h14" stroke="#62e8ff" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <path d="M0 0h1080v102H0z" fill="url(#sky)"/>
+  <ellipse cx="540" cy="40" rx="408" ry="109" fill="url(#haze)"/>
+  <path d="M0 102h1080v60H0z" fill="url(#water)"/>
+  <path d="M0 102h1080v60H0z" fill="url(#ripples)"/>
+  <use xlink:href="#span"/><use xlink:href="#span" transform="translate(1080) scale(-1 1)"/>
+  <g fill="#081832" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="11" text-anchor="middle">
+    
+    
+    
+    <text x="337.5" y="75">A</text><text x="742.5" y="75">A</text>
+    
+    
+    
+    <text x="352.5" y="78">C</text><text x="727.5" y="78">C</text>
+    
+    
+    
+    <text x="367.5" y="81">G</text><text x="712.5" y="81">G</text>
+    
+    
+    
+    <text x="382.5" y="83">T</text><text x="697.5" y="83">T</text>
+    
+  </g>
+  <text x="540" y="51" fill="#070e22" font-family="DejaVu Sans,Arial,sans-serif" font-size="50" font-weight="bold" text-anchor="middle">BridgePRS-2</text>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(1038 40) rotate(-2) scale(.88)" opacity=".90"/>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(71 46) rotate(15) scale(.68)" opacity=".75"/>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(863 18) rotate(-1) scale(.48)" opacity=".96"/>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(239 38) rotate(16) scale(.85)" opacity=".81"/>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(766 22) rotate(0) scale(.65)" opacity=".66"/>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(37 49) rotate(-16) scale(.45)" opacity=".87"/>
+  
+  
+  
+  <use xlink:href="#gull" transform="translate(840 36) rotate(1) scale(.82)" opacity=".72"/>
+  
+  <path d="M539 133v11h-8zm2 2 6 9h-6zM529 146h22l-5 3h-12z" fill="white"/>
+  <path d="M534 152h13m-10 3h7m-5 3h3" stroke="white" stroke-width="1.5"/>
+</svg>
+
+<p>The <a href="downloads.html">BridgePRS-2 download</a> includes simulated data in <code>data/pop_AFR</code>, <code>data/pop_EUR</code> and <code>data/pop_EAS</code>. Each folder contains GWAS summary statistics, PLINK binary genotypes and phenotype files. The continuous (<code>y</code>) and binary (<code>y.binary</code>) examples use the same summary statistics.</p>
+<p>Each config file (<code>data/afr.config</code>, <code>data/eur.config</code> or <code>data/eas.config</code>) names the population and points to its LD panel, GWAS summary statistics and optional individual-level genotypes and phenotypes for tuning or validation.</p>
+<p>For your own study, <a href="gui.html#check-the-target">select your files in the GUI</a> to create a config, or see <a href="inputs.html">Guide: Input Data</a> for file formats and column names.</p>
+<h1 id="demo-run">Demo Run</h1>
+<p>Use the EUR base to predict the continuous trait in the AFR target. Open a terminal in the extracted BridgePRS-2 folder and choose one of the three options below. On Windows, use <code>.\bridgePRS-2.exe</code> in PowerShell.</p>
 <h2 id="command-line">Command line</h2>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
 ./bridgePRS-2 tools plot tests/fit
@@ -152,8 +269,8 @@
             </div>
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
-        <a href="videos.html" class="btn btn-neutral float-left" title="Video tutorials"><span class="icon icon-circle-arrow-left"></span> Previous</a>
-        <a href="results.html" class="btn btn-neutral float-right" title="Demo results">Next <span class="icon icon-circle-arrow-right"></span></a>
+        <a href="downloads.html" class="btn btn-neutral float-left" title="Software"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="results.html" class="btn btn-neutral float-right" title="Demo Results">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
   <hr/>
@@ -180,7 +297,7 @@
         </span>
     
     
-      <span><a href="videos.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+      <span><a href="downloads.html" style="color: #fcfcfc">&laquo; Previous</a></span>
     
     
       <span><a href="results.html" style="color: #fcfcfc">Next &raquo;</a></span>

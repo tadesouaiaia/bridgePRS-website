@@ -10,6 +10,7 @@
 .rst-content .notice{margin-bottom:26px}
 .notice a{margin-left:6px}
 .banner,.banner img{display:block;width:100%;height:auto}
+.bridge-strip{display:block;width:100%;height:auto;margin:0 0 22px}
 .rst-content code{overflow-wrap:anywhere}
 .rst-content pre{position:relative;margin:12px 0 22px}
 .rst-content pre code{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;padding:15px 82px 15px 12px}
