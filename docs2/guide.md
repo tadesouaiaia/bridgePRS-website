@@ -85,6 +85,16 @@ To use continuous shrinkage instead, add `--estimator cs` to the command.
 ./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --estimator cs
 ```
 
+## Estimating cross-population effect correlations
+
+Add `--crossCorrs` to estimate the correlation between SNP effects in the base and target populations. This option is off by default. It requires at least one base GWAS and [standard errors](inputs.md#gwas-summary-statistics) for each GWAS.
+
+```sh
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --crossCorrs
+```
+
+With Bayesian ridge regression, BridgePRS-2 estimates a separate correlation between each base and the target and uses it to adjust the base prior. With continuous shrinkage (`--estimator cs --crossCorrs`), it estimates correlations among all populations for each chromosome.
+
 ## Getting help
 
 ```sh
