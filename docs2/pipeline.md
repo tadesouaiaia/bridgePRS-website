@@ -8,12 +8,12 @@ A full run starts with the target GWAS and any base GWAS for the same trait. Eac
 | --- | --- |
 | Discovery GWAS | Estimate the effects of SNPs on the trait |
 | LD reference genotypes | Estimate correlations among SNPs in each study |
-| Tuning genotypes and phenotypes | Select model parameters and combine candidate scores for RR |
+| Tuning genotypes and phenotypes | Select model parameters and combine candidate scores |
 | Validation genotypes and phenotypes | Measure how well the final score predicts the trait in a separate sample |
 
 With summary tuning, BridgePRS-2 simulates partitions of the discovery GWAS using the LD reference. These partitions serve as training and tuning data. Accuracy in a new sample still requires an independent assessment.
 
-## RR with individual tuning
+## Individual-level tuning
 
 The [demo](demo.md) uses this procedure for both studies.
 
@@ -25,7 +25,7 @@ The [demo](demo.md) uses this procedure for both studies.
 
 With a target alone, the pipeline stops after fitting and evaluating the single-population score.
 
-## RR with summary tuning
+## Summary-statistics tuning
 
 ### Preparing a base
 
@@ -54,15 +54,9 @@ For a cross-population analysis, the reported score normally uses the **combined
 
 Stage 1 uses the eligible target SNPs. A missing chromosome or an empty split in one base removes that base's contribution where unavailable. Other bases and the target can still contribute. The log identifies the contributing populations for each split.
 
-## CS with one or more GWAS
-
-CS fits SNP effects using the GWAS estimates, their standard errors and population-specific LD. With several populations, it shares a local shrinkage parameter at each SNP. The final SNP weights come from posterior samples after burn-in and thinning.
-
-A saved base supplies its prepared discovery GWAS and LD information. CS re-estimates effects for the current target. A CS-only full run saves prepared inputs by default. To prepare RR priors as well, specify `--baseTuneData auto` or use `pipeline base` first.
-
 ## Effect correlations
 
-With `--crossCorrs`, RR estimates the relationship between each base and the target and adjusts the prior mean and precision. CS estimates a correlation matrix for each chromosome. Without the flag, CS still shares shrinkage across populations.
+With `--crossCorrs`, BridgePRS-2 estimates how closely SNP effects in each base correspond to effects in the target. It uses this estimate to adjust the prior mean and precision for each base. See [estimation options](options.md#estimation).
 
 ## Direct portability
 

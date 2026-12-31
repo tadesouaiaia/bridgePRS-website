@@ -67,7 +67,7 @@ SSF-CHR=CHR
 | Effect | BETA | `SSF-BETA` | Regression coefficient, log odds ratio or odds ratio |
 | P value | P | `SSF-P` | Between 0 and 1 |
 | Chromosome | #CHROM | `SSF-CHR` | Required for a genome-wide file, autosomes 1–22 |
-| Standard error | SE | `SSF-SE` | Positive. Required for CS, RR with effect correlations and logistic GWAS |
+| Standard error | SE | `SSF-SE` | Positive. Required for continuous shrinkage, effect correlations and logistic GWAS |
 | Effect allele frequency | A1_FREQ | `SSF-FREQ` | Frequency of the counted allele, from 0 to 1 |
 | Sample size | OBS_CT | `SSF-N` | Number contributing to the SNP |
 | Position | POS | `SSF-POS` | Base-pair position |

@@ -1,16 +1,16 @@
 # Commands
 
-Run the commands from the directory containing `bridgePRS-2` and `data/`. Use a new or empty output directory for each analysis. In Windows PowerShell, replace `./bridgePRS-2` with `.\bridgePRS-2.exe` and enter each command on one line.
+Run the commands from the directory containing `bridgePRS-2` and `data/`. In Windows PowerShell, replace `./bridgePRS-2` with `.\bridgePRS-2.exe` and enter each command on one line.
 
-| Task | Command |
+| Command | Purpose |
 | --- | --- |
-| Follow a guided example | [`tutorial`](tutorial.md) |
-| Select files and save configs | [`gui`](gui.md) |
-| Check files, create configs or regenerate a PDF | [`tools`](tools.md) |
-| Fit a score, from one study or several | [`pipeline go`](#run-the-full-pipeline) |
-| Save one or more bases | [`pipeline base`](#build-a-reusable-base) |
-| Fit a single study or use a saved model | [`pipeline target`](#analyse-a-target) |
-| Run a calculation such as scoring a new sample | [`call`](tools.md#score-another-sample) |
+| [`tutorial`](tutorial.md) | Run an interactive demo and view the report. |
+| [`gui`](gui.md) | Set up and run an analysis, or save config files for later. |
+| [`pipeline go`](#run-the-full-pipeline) | Run the full analysis for one or more populations. |
+| [`pipeline base`](#build-a-reusable-base) | Build a reusable model from one or more base GWAS. |
+| [`pipeline target`](#analyse-a-target) | Analyse the target alone or with a saved base model. |
+| [`tools`](tools.md) | Create configs, check inputs or regenerate a PDF. |
+| [`call`](tools.md#debugging-and-testing) | Run individual subroutines for debugging and testing. |
 
 ## Prepare one config per study
 
@@ -29,10 +29,10 @@ The proposed analysis command is in `tests/check/run-command.txt`.
 List the target first and then up to three bases. `pipeline full` and `pipeline go` run the same analysis.
 
 ```sh
-./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config
 ```
 
-Read the [output files](output.md) or open `tests/fit/plots/BridgePRS_plots.pdf`. To run a single population, supply only the target config.
+The first run saves `tests/out/BridgePRS-2_run.pdf` and the [output files](output.md) in `tests/out/results/`. Subsequent runs use `tests/out-1/`, `tests/out-2/` and so on. Use `-o DIR` to choose another directory.
 
 ## Build a reusable base
 
@@ -58,24 +58,26 @@ To add the EUR model, give its saved `base-model.config` to `--model`.
 
 ## Choose tuning data
 
-RR uses `--tuneData auto` by default. BridgePRS-2 checks each study separately for genotypes and tuning phenotypes. If both are present, it uses individual tuning. Otherwise it uses GWAS summaries.
+BridgePRS-2 can tune a model using individual-level data (`--tuneData indiv`) or GWAS summary statistics (`--tuneData sumstats`).
 
-Choose `--tuneData indiv` or `--tuneData sumstats` to request one method. In a full run, `--baseTuneData` and `--targetTuneData` override that choice for their respective stages. [See mixed tuning examples](examples.md#different-tuning-data-for-base-and-target).
+With `--tuneData auto` (the default), BridgePRS-2 uses individual-level data when a population’s config lists both genotypes and tuning phenotypes. Otherwise, it uses GWAS summary statistics. Validation phenotypes are reserved for measuring prediction accuracy.
 
-## Estimate SNP effects
+The program makes this choice separately for each population. For example, you can [tune the EUR base with summary statistics and the AFR target with individual-level data](examples.md#different-tuning-data-for-base-and-target) using `--baseTuneData sumstats --targetTuneData indiv`.
 
-| Option | Effect estimation | Target tuning |
-| --- | --- | --- |
-| `--estimator rr` | Bayesian ridge regression, with a fitted prior from each base | Individual or summary |
-| `--estimator cs` | Continuous shrinkage, shared across GWAS at each SNP | Summary |
+## Estimating SNP effects
 
-With at least one base, add `--crossCorrs` to estimate effect correlations. RR calibrates each base against the target. CS estimates correlations across studies on each chromosome. Supply GWAS standard errors for CS and for RR with `--crossCorrs`.
+By default, BridgePRS-2 estimates SNP effects sequentially using Bayesian ridge regression. It first estimates effects in each base population, then uses the target GWAS to update those estimates.
+
+To use continuous shrinkage instead, add `--estimator cs` to the command.
+
+```sh
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --estimator cs
+```
 
 ## Command help
 
 ```sh
 ./bridgePRS-2 pipeline go --help
-./bridgePRS-2 pipeline go --estimator cs --help
 ./bridgePRS-2 tools --help
 ./bridgePRS-2 call
 ```

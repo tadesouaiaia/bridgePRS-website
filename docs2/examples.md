@@ -87,13 +87,11 @@ To add a third base, append its config to the list supplied to `pipeline base`. 
 
 ## Estimate effect correlations
 
-Use GWAS files with standard errors. The first command fits RR with a calibrated base prior. The second fits CS with chromosome-specific effect correlations.
+Use GWAS files with standard errors to estimate SNP-effect correlations between the base and target.
 
 ```sh
 ./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
-    --estimator rr --crossCorrs -o tests/rr-corr
-./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
-    --estimator cs --crossCorrs -o tests/cs
+    --crossCorrs -o tests/correlations
 ```
 
 ## Compare tuning choices

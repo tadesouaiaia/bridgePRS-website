@@ -28,4 +28,4 @@ Move the complete saved model folder together. For a relocated reference panel, 
 
 ## I have validation phenotypes but no tuning phenotypes
 
-With RR, leave tuning on `auto` or explicitly choose `sumstats`. Supply the genotype prefix and validation file. To tune with individual data, provide separate tuning participants.
+Leave tuning on `auto` or explicitly choose `sumstats`. Supply the genotype prefix and validation file. To tune with individual data, provide separate tuning participants.

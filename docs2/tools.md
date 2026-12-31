@@ -37,7 +37,7 @@ Use the fitted SNP weights from the [tutorial](tutorial.md). This example scores
 
 ```sh
 ./bridgePRS-2 call evaluate \
-    --weights tests/demo/target/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
+    --weights tests/out/results/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
     --column effect --bfile data/pop_AFR/genotypes/chr \
     --out scores.dat
 ```
@@ -48,7 +48,7 @@ For a quantitative trait, supply independent validation phenotypes to score just
 
 ```sh
 ./bridgePRS-2 call evaluate \
-    --weights tests/demo/target/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
+    --weights tests/out/results/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
     --column effect --bfile data/pop_AFR/genotypes/chr \
     --pheno data/pop_AFR/phenotypes/AFR_valid.dat --phenotype y \
     --out validation.dat
@@ -65,6 +65,9 @@ The default example matches 4,812 SNPs in 1,000 participants. The raw allele sum
 | `tools create-configs` | Generate configs from a study directory laid out like the example data. |
 | `tools check-pops` and `tools check-data` | Check several populations together. |
 | `tools reformat-sumstats` | Write standardised GWAS files under `inputs/`. |
-| `call` | List individual calculations, including clumping, effect estimation and scoring. |
 
 Append `--help` for an example, such as `./bridgePRS-2 tools plot --help`.
+
+## Debugging and testing
+
+Use `./bridgePRS-2 call` to list the individual subroutines used by the pipeline. To inspect the arguments for one subroutine, run it with `--help`, for example `./bridgePRS-2 call evaluate --help`.

@@ -19,34 +19,33 @@ Choose **1** to inspect `data/eur.config` or **2** to inspect `data/afr.config`.
 Choose **Individual-level**. BridgePRS-2 shows the command first. Press **Enter** to run it.
 
 ```sh
-./bridgePRS-2 pipeline base data/eur.config --tuneData indiv --out tests/demo/base
+./bridgePRS-2 pipeline base data/eur.config --tuneData indiv --out tests/out/base
 ```
 
 The saved `base-model.config` points to files in the base folder. Keep them together to reuse the model with another target.
 
 ## 3. Score the target
 
-Keep **Bayesian ridge regression (RR)** and **Individual-level** tuning. Accept the default for cross-population effect correlations and press **Enter** to run.
+Keep **Bayesian ridge regression** and **Individual-level** tuning. Accept the default for cross-population effect correlations and press **Enter** to run.
 
 ```sh
 ./bridgePRS-2 pipeline target data/afr.config \
-    --model tests/demo/base/base-model.config \
-    --tuneData indiv --estimator rr --out tests/demo/target
+    --model tests/out/base/base-model.config \
+    --tuneData indiv --out tests/out/results
 ```
 
-The tutorial evaluates the score in a separate validation sample and creates a one-page report. Open `tests/demo/BridgePRS-2_run.pdf`. For a second run, look in `tests/demo-1/`.
+The tutorial evaluates the score in a separate validation sample and creates a one-page report. Open `tests/out/BridgePRS-2_run.pdf`. For a second run, look in `tests/out-1/`.
 
 [Open the sample PDF](assets/BridgePRS-2_run.pdf) · [Read the results](results.md)
 
 ## Run both stages together
 
-Run both stages in a fresh output directory with one command.
+To repeat the demo with the default settings, type
 
 ```sh
-./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
-    --baseTuneData indiv --targetTuneData indiv --estimator rr -o tests/go
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config
 ```
 
-The pipeline saves the report in `tests/go/plots/BridgePRS_plots.pdf`.
+The report is saved as `BridgePRS-2_run.pdf` in the next available run folder.
 
 For your own data, [open the GUI](gui.md) or [adapt the configuration files](guide.md).

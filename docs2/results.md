@@ -27,10 +27,12 @@ The model weights come from cross-validation in the tuning sample. The scatterpl
 
 ## Where are my files?
 
-| How you ran the example | PDF | Folder containing the three files above |
-| --- | --- | --- |
-| Terminal tutorial | `tests/demo/BridgePRS-2_run.pdf` | `tests/demo/target/prs-combined_AFR-EUR/` |
-| GUI | `output-1/results/plots/BridgePRS_plots.pdf` | `output-1/results/prs-combined_AFR-EUR/` |
-| Command line with `-o tests/fit` | `tests/fit/plots/BridgePRS_plots.pdf` | `tests/fit/prs-combined_AFR-EUR/` |
+The tutorial, GUI and command-line demo all use `tests/out/` for the first run. Subsequent runs use `tests/out-1/`, `tests/out-2/` and so on.
 
-All three runs create the PDF automatically. In the GUI, the **Completed** window shows the results folder and the report. See [Output data](output.md) for other models.
+| File | Location within the run folder |
+| --- | --- |
+| PDF report | `BridgePRS-2_run.pdf` |
+| Individual scores, SNP weights and model performance | `results/prs-combined_AFR-EUR/` |
+| Run log | `results/logs/run.log` |
+
+See [Output data](output.md) for other models.

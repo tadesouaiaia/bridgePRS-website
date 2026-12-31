@@ -17,7 +17,7 @@ On Windows use `.\bridgePRS-2.exe gui`. The window uses GTK 3 on Linux, AppKit o
 | Build Reusable Base | One to three base studies |
 | Single Ancestry Run | One target |
 
-Choose where to save the run. The GUI suggests the next available folder, starting with `output-1`. For a first run, keep **Full Cross-Ancestry Pipeline** and the prefilled example files.
+Choose where to save the run. The GUI suggests the next available folder, starting with `tests/out/`. For a first run, keep **Full Cross-Ancestry Pipeline** and the prefilled example files.
 
 ## Check the target
 
@@ -35,9 +35,7 @@ Use the same trait and outcome type as the target. The example EUR base has **80
 
 ## Select analysis settings
 
-Keep **Automatic** and **Bayesian ridge regression (RR)** for the example. Automatic RR tuning uses individual data for each study with genotypes and tuning phenotypes. For the other studies it uses summary statistics.
-
-Choose **Continuous shrinkage (CS)** to fit SNP effects from GWAS summaries and LD. With multiple studies you can also choose to estimate effect correlations. The [user guide](guide.md#estimate-snp-effects) explains the choices.
+Keep the default settings for the demo. Both populations have genotypes and tuning phenotypes, so **Automatic** selects individual-level tuning for each. See [Tuning options](options.md#tuning) to change the selection.
 
 ## Review and run
 
@@ -48,4 +46,4 @@ Choose **Review Settings and Run**. Check the config paths and the command shown
 
 When the analysis finishes, **Completed** shows the results folder and PDF report. On Windows and on Linux desktops without an embedded PDF viewer, the report opens in the default PDF application.
 
-The first run saves the report in `output-1/results/plots/BridgePRS_plots.pdf`. [See the example scores and weights](results.md).
+The first run saves the report in `tests/out/BridgePRS-2_run.pdf`. [See the example scores and weights](results.md).
