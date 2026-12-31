@@ -5,14 +5,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/inputs.html" />
       <link rel="shortcut icon" href="img/favicon.ico" />
-    <title>Input data - BridgePRS-2</title>
+    <title>Input Data - BridgePRS-2</title>
     <link rel="stylesheet" href="css/theme.css" />
     <link rel="stylesheet" href="css/theme_extra.css" />
         <link href="assets/style.css" rel="stylesheet" />
     
       <script>
         // Current page data
-        var mkdocs_page_name = "Input data";
+        var mkdocs_page_name = "Input Data";
         var mkdocs_page_input_path = "inputs.md";
         var mkdocs_page_url = "/inputs.html";
       </script>
@@ -64,9 +64,11 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
                   </li>
-                  <li class="toctree-l1 current"><a class="reference internal current" href="inputs.html">Input data</a>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="inputs.html">Input Data</a>
     <ul class="current">
-    <li class="toctree-l2"><a class="reference internal" href="#config-files">Config files</a>
+    <li class="toctree-l2"><a class="reference internal" href="#config-files">Config Files</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#creating-config-files-with-the-gui">Creating Config Files with the GUI</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#ld-reference-panel">LD reference panel</a>
     </li>
@@ -129,7 +131,7 @@
   <ul class="wy-breadcrumbs">
     <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
           <li class="breadcrumb-item">Guide</li>
-      <li class="breadcrumb-item active">Input data</li>
+      <li class="breadcrumb-item active">Input Data</li>
     <li class="wy-breadcrumbs-aside">
     </li>
   </ul>
@@ -258,7 +260,8 @@
   <path d="M534 152h13m-10 3h7m-5 3h3" stroke="white" stroke-width="1.5"/>
 </svg>
 
-<h1 id="input-data">Input data</h1>
+<h1 id="input-data">Input Data</h1>
+<h2 id="config-files">Config Files</h2>
 <p>Use one config file for each GWAS. Put the target first on the command line. Use the same trait definition and compatible effect scales in all studies.</p>
 <table>
 <thead>
@@ -286,8 +289,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="config-files">Config files</h2>
-<p>Each line sets one value with <code>KEY=value</code>. A line beginning with <code>#</code> is a comment. Resolve relative paths from the folder containing the config. The <a href="gui.html">GUI</a> and <a href="tools.html#create-a-config">tools make-config</a> can write these files.</p>
+<p>You can <a href="#creating-config-files-with-the-gui">create config files with the GUI</a>, use <a href="tools.html#create-a-config">tools make-config</a> or write them by hand. Each line sets one value with <code>KEY=value</code>. A line beginning with <code>#</code> is a comment. Relative paths start in the folder containing the config.</p>
 <p>Here is <code>data/afr.config</code> from the download.</p>
 <pre><code class="language-ini">POP=AFR
 LDPOP=AFR
@@ -306,6 +308,15 @@ SSF-REF=REF
 SSF-ALT=A1
 </code></pre>
 <p>The European base, <code>data/eur.config</code>, uses <code>POP=EUR</code>, <code>LDPOP=EUR</code>, an 80,000-person GWAS and its own genotypes and tuning file. It shares the LD directory and SNP list with AFR. Validation takes place in the target.</p>
+<h2 id="creating-config-files-with-the-gui">Creating Config Files with the GUI</h2>
+<ol>
+<li>Run <code>./bridgePRS-2 gui</code> and <a href="gui.html#choose-a-workflow">choose a workflow</a>. For the demo, choose <strong>Full Cross-Ancestry Pipeline</strong>.</li>
+<li>Enter the target population name, choose the LD reference folder and population, then select the GWAS files. Check the sample size and column names. Add genotypes and phenotypes if you plan to use individual-level data for tuning or validation.</li>
+<li>Choose <strong>Next</strong> and enter the base population’s details. Use <strong>Add another base</strong> for each additional GWAS.</li>
+<li>Check the analysis settings and choose <strong>Review Settings and Run</strong>. Edit the config paths if needed. The command shown on screen updates as you type.</li>
+<li>Choose <strong>Save Config Files and Exit</strong> to save the files for later, or <strong>Run</strong> to save them and start the analysis.</li>
+</ol>
+<p>For the first demo, the GUI saves <code>afr.config</code>, <code>eur.config</code> and <code>command.txt</code> in <code>tests/out/</code>. To run the analysis later, copy the command from <code>command.txt</code> into your terminal.</p>
 <h2 id="ld-reference-panel">LD reference panel</h2>
 <ul>
 <li><code>POP</code> gives the study a unique name. Use letters, numbers, hyphens and underscores.</li>

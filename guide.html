@@ -64,23 +64,23 @@
                   </li>
                   <li class="toctree-l1 current"><a class="reference internal current" href="guide.html">Commands</a>
     <ul class="current">
-    <li class="toctree-l2"><a class="reference internal" href="#prepare-one-config-per-study">Prepare one config per study</a>
+    <li class="toctree-l2"><a class="reference internal" href="#preparing-config-files">Preparing Config Files</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#run-the-full-pipeline">Run the full pipeline</a>
+    <li class="toctree-l2"><a class="reference internal" href="#running-the-full-pipeline">Running the full pipeline</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#build-a-reusable-base">Build a reusable base</a>
+    <li class="toctree-l2"><a class="reference internal" href="#building-a-reusable-base-model">Building a reusable base model</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#analyse-a-target">Analyse a target</a>
+    <li class="toctree-l2"><a class="reference internal" href="#analysing-a-target-population">Analysing a target population</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#choose-tuning-data">Choose tuning data</a>
+    <li class="toctree-l2"><a class="reference internal" href="#choosing-tuning-data">Choosing tuning data</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#estimating-snp-effects">Estimating SNP effects</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#command-help">Command help</a>
+    <li class="toctree-l2"><a class="reference internal" href="#getting-help">Getting help</a>
     </li>
     </ul>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input data</a>
+                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input Data</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="pipeline.html">Pipeline</a>
                   </li>
@@ -273,15 +273,15 @@
 <td>Set up and run an analysis, or save config files for later.</td>
 </tr>
 <tr>
-<td><a href="#run-the-full-pipeline"><code>pipeline go</code></a></td>
+<td><a href="#running-the-full-pipeline"><code>pipeline go</code></a></td>
 <td>Run the full analysis for one or more populations.</td>
 </tr>
 <tr>
-<td><a href="#build-a-reusable-base"><code>pipeline base</code></a></td>
+<td><a href="#building-a-reusable-base-model"><code>pipeline base</code></a></td>
 <td>Build a reusable model from one or more base GWAS.</td>
 </tr>
 <tr>
-<td><a href="#analyse-a-target"><code>pipeline target</code></a></td>
+<td><a href="#analysing-a-target-population"><code>pipeline target</code></a></td>
 <td>Analyse the target alone or with a saved base model.</td>
 </tr>
 <tr>
@@ -294,29 +294,32 @@
 </tr>
 </tbody>
 </table>
-<h2 id="prepare-one-config-per-study">Prepare one config per study</h2>
-<p>Start with <a href="inputs.html">the AFR and EUR configs</a> or use the GUI to create your own. Each config identifies a study, its GWAS files and LD reference. Add genotypes and phenotype files for individual tuning or validation.</p>
-<p>Check the inputs before starting a long run.</p>
+<h2 id="preparing-config-files">Preparing Config Files</h2>
+<p>Prepare one config file for each GWAS. See <a href="inputs.html#config-files">Input Data → Config Files</a> for the required fields and a complete example.</p>
+<h3 id="creating-config-files-with-the-gui">Creating Config Files with the GUI</h3>
+<p>Run <code>./bridgePRS-2 gui</code> to <a href="inputs.html#creating-config-files-with-the-gui">select your files and save the configs</a>. On the review screen, choose <strong>Save Config Files and Exit</strong> to run the analysis later.</p>
+<h3 id="checking-config-files">Checking config files</h3>
+<p>Use <code>tools setup</code> to check the files before starting an analysis.</p>
 <pre><code class="language-sh">./bridgePRS-2 tools setup --config_files data/afr.config data/eur.config --full-check -o tests/check
 </code></pre>
 <p>The proposed analysis command is in <code>tests/check/run-command.txt</code>.</p>
-<h2 id="run-the-full-pipeline">Run the full pipeline</h2>
+<h2 id="running-the-full-pipeline">Running the full pipeline</h2>
 <p>List the target first and then up to three bases. <code>pipeline full</code> and <code>pipeline go</code> run the same analysis.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config
 </code></pre>
 <p>The first run saves <code>tests/out/BridgePRS-2_run.pdf</code> and the <a href="output.html">output files</a> in <code>tests/out/results/</code>. Subsequent runs use <code>tests/out-1/</code>, <code>tests/out-2/</code> and so on. Use <code>-o DIR</code> to choose another directory.</p>
-<h2 id="build-a-reusable-base">Build a reusable base</h2>
+<h2 id="building-a-reusable-base-model">Building a reusable base model</h2>
 <pre><code class="language-sh">./bridgePRS-2 pipeline base data/eur.config --tuneData sumstats -o tests/eur
 </code></pre>
 <p>Keep the entire <code>tests/eur/</code> folder. The file <code>base-model.config</code> points to the fitted priors and prepared GWAS files. One such file can describe <a href="examples.html#save-two-bases-together">several bases</a>.</p>
-<h2 id="analyse-a-target">Analyse a target</h2>
+<h2 id="analysing-a-target-population">Analysing a target population</h2>
 <p>Use the target config alone for a single population.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline target data/afr.config -o tests/single
 </code></pre>
 <p>To add the EUR model, give its saved <code>base-model.config</code> to <code>--model</code>.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline target data/afr.config --model tests/eur/base-model.config -o tests/afr
 </code></pre>
-<h2 id="choose-tuning-data">Choose tuning data</h2>
+<h2 id="choosing-tuning-data">Choosing tuning data</h2>
 <p>BridgePRS-2 can tune a model using individual-level data (<code>--tuneData indiv</code>) or GWAS summary statistics (<code>--tuneData sumstats</code>).</p>
 <p>With <code>--tuneData auto</code> (the default), BridgePRS-2 uses individual-level data when a population’s config lists both genotypes and tuning phenotypes. Otherwise, it uses GWAS summary statistics. Validation phenotypes are reserved for measuring prediction accuracy.</p>
 <p>The program makes this choice separately for each population. For example, you can <a href="examples.html#different-tuning-data-for-base-and-target">tune the EUR base with summary statistics and the AFR target with individual-level data</a> using <code>--baseTuneData sumstats --targetTuneData indiv</code>.</p>
@@ -325,7 +328,7 @@
 <p>To use continuous shrinkage instead, add <code>--estimator cs</code> to the command.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config --estimator cs
 </code></pre>
-<h2 id="command-help">Command help</h2>
+<h2 id="getting-help">Getting help</h2>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --help
 ./bridgePRS-2 tools --help
 ./bridgePRS-2 call
@@ -336,7 +339,7 @@
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
         <a href="background.html" class="btn btn-neutral float-left" title="Background"><span class="icon icon-circle-arrow-left"></span> Previous</a>
-        <a href="inputs.html" class="btn btn-neutral float-right" title="Input data">Next <span class="icon icon-circle-arrow-right"></span></a>
+        <a href="inputs.html" class="btn btn-neutral float-right" title="Input Data">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
   <hr/>
