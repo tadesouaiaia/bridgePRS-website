@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/options.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Options - BridgePRS-2</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="assets/style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Options";
+        var mkdocs_page_input_path = "options.md";
+        var mkdocs_page_url = "/options.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BridgePRS-2
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Requirements</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="requirements.html">System</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="downloads.html">Software</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Quick start</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="demo.html">Demo run</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="pipeline.html">Pipeline</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="output.html">Output data</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="options.html">Options</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#study-files-and-output">Study files and output</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tuning">Tuning</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#estimation">Estimation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#reproducibility-and-computation">Reproducibility and computation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#cs-sampler">CS sampler</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="examples.html">Use cases</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference.html">Custom LD panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tools.html">Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tutorial.html">Interactive tutorial</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Resources</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="ld-panels.html">LD reference panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="web.html">BridgePRS-2-Web</a>
+                  </li>
+              </ul>
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="index.html#contact">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="bridgeprs-1/index.html">BridgePRS-1 website</a></li></ul>
+
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="index.html">BridgePRS-2</a>
+
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Guide</li>
+      <li class="breadcrumb-item active">Options</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+
+<h1 id="options">Options</h1>
+<h2 id="study-files-and-output">Study files and output</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--config_files</code></td>
+<td>Target first, followed by zero to three bases for <code>pipeline go</code>. Supply bases only for <code>pipeline base</code>.</td>
+</tr>
+<tr>
+<td><code>--model FILE</code></td>
+<td>One saved <code>base-model.config</code> for <code>pipeline target</code>. It can cover several bases.</td>
+</tr>
+<tr>
+<td><code>-o DIR</code> or <code>--out DIR</code></td>
+<td>A new or empty output directory.</td>
+</tr>
+<tr>
+<td><code>--base-ld EUR=DIR</code></td>
+<td>Point a saved EUR model to a relocated LD panel. Substitute your study label.</td>
+</tr>
+<tr>
+<td><code>--phenotype y</code></td>
+<td>Name of the phenotype column. Default <code>y</code>.</td>
+</tr>
+<tr>
+<td><code>--binary 0</code> or <code>--binary 1</code></td>
+<td>Quantitative or binary outcome. The program checks the supplied coding against the data.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tuning">Tuning</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--tuneData</code></td>
+<td>Both stages of a full run, or the current stage of a separate run</td>
+</tr>
+<tr>
+<td><code>--baseTuneData</code></td>
+<td>Override the tuning choice for the bases in a full run</td>
+</tr>
+<tr>
+<td><code>--targetTuneData</code></td>
+<td>Override the tuning choice for the target in a full run</td>
+</tr>
+</tbody>
+</table>
+<p>All three take <code>auto</code>, <code>indiv</code> or <code>sumstats</code>. For RR, <code>auto</code> uses individual records when the study has both tuning phenotypes and genotypes. A validation file alone leaves tuning on summaries. To compare both RR options, use <code>indiv,sumstats</code>.</p>
+<p>For example, <code>--tuneData sumstats --targetTuneData indiv</code> requests summary tuning for every base and individual tuning for the target.</p>
+<h2 id="estimation">Estimation</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Where to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--estimator rr</code></td>
+<td>Default for a single or cross-population target. Supports individual and summary tuning.</td>
+</tr>
+<tr>
+<td><code>--estimator cs</code></td>
+<td>Single or cross-population target using GWAS summaries with standard errors.</td>
+</tr>
+<tr>
+<td><code>--crossCorrs</code></td>
+<td>Optional with either estimator and at least one base. Supply standard errors for every GWAS.</td>
+</tr>
+<tr>
+<td><code>--prepare-port</code></td>
+<td>Prepare a portable score when fitting a summary base.</td>
+</tr>
+<tr>
+<td><code>--port</code></td>
+<td>Apply existing weights to genotypes. Omit the target estimator, correlation and tuning options.</td>
+</tr>
+</tbody>
+</table>
+<p>Choose the estimator when analysing a target. A separate <code>pipeline base</code> run takes the base tuning choice and prepares data for subsequent RR or CS runs.</p>
+<h2 id="reproducibility-and-computation">Reproducibility and computation</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th style="text-align: right;">Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--cores</code></td>
+<td style="text-align: right;">2</td>
+<td>Number of workers requested</td>
+</tr>
+<tr>
+<td><code>--seed</code></td>
+<td style="text-align: right;">20261218</td>
+<td>Random seed. Keep this with a saved summary model.</td>
+</tr>
+<tr>
+<td><code>--folds</code></td>
+<td style="text-align: right;">5</td>
+<td>Number of simulated GWAS partitions for summary tuning</td>
+</tr>
+<tr>
+<td><code>--fst</code></td>
+<td style="text-align: right;">0.1</td>
+<td>Population differentiation parameter used to set the range of RR prior strengths</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cs-sampler">CS sampler</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th style="text-align: right;">Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--iterations</code></td>
+<td style="text-align: right;">2000</td>
+<td>Total sampling iterations</td>
+</tr>
+<tr>
+<td><code>--burn-in</code></td>
+<td style="text-align: right;">1000</td>
+<td>Initial iterations discarded</td>
+</tr>
+<tr>
+<td><code>--thin</code></td>
+<td style="text-align: right;">5</td>
+<td>Interval between retained draws</td>
+</tr>
+<tr>
+<td><code>--scale-prior</code></td>
+<td style="text-align: right;">bounded</td>
+<td>Prior on the shrinkage scale</td>
+</tr>
+</tbody>
+</table>
+<p>For <a href="inputs.html#gwas-summary-statistics">column mappings</a>, edit the individual study config. For examples of valid option combinations, see <a href="examples.html">Use cases</a>.</p>
+
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="output.html" class="btn btn-neutral float-left" title="Output data"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="examples.html" class="btn btn-neutral float-right" title="Use cases">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tadesouaiaia/bridgePRS-2" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="output.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="examples.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="assets/site.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

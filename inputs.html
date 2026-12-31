@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/inputs.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Input data - BridgePRS-2</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="assets/style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Input data";
+        var mkdocs_page_input_path = "inputs.md";
+        var mkdocs_page_url = "/inputs.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BridgePRS-2
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Requirements</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="requirements.html">System</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="downloads.html">Software</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Quick start</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="demo.html">Demo run</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="inputs.html">Input data</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#config-files">Config files</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ld-reference-panel">LD reference panel</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#gwas-summary-statistics">GWAS summary statistics</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#binary-traits">Binary traits</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#genotypes">Genotypes</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#phenotypes">Phenotypes</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#snp-list">SNP list</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="pipeline.html">Pipeline</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="output.html">Output data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="options.html">Options</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="examples.html">Use cases</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference.html">Custom LD panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tools.html">Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tutorial.html">Interactive tutorial</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Resources</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="ld-panels.html">LD reference panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="web.html">BridgePRS-2-Web</a>
+                  </li>
+              </ul>
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="index.html#contact">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="bridgeprs-1/index.html">BridgePRS-1 website</a></li></ul>
+
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="index.html">BridgePRS-2</a>
+
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Guide</li>
+      <li class="breadcrumb-item active">Input data</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+
+<h1 id="input-data">Input data</h1>
+<p>Use one config file for each GWAS. Put the target first on the command line. Use the same trait definition and compatible effect scales in all studies.</p>
+<table>
+<thead>
+<tr>
+<th>Files</th>
+<th>When needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GWAS summary statistics, LD reference and SNP list</td>
+<td>Each study used to fit SNP effects</td>
+</tr>
+<tr>
+<td>Genotypes and tuning phenotypes</td>
+<td>Each study tuned with individual records</td>
+</tr>
+<tr>
+<td>Genotypes and validation phenotypes</td>
+<td>The target, to measure accuracy</td>
+</tr>
+<tr>
+<td>Genotypes alone</td>
+<td>To apply saved SNP weights to new participants</td>
+</tr>
+</tbody>
+</table>
+<h2 id="config-files">Config files</h2>
+<p>Each line sets one value with <code>KEY=value</code>. A line beginning with <code>#</code> is a comment. Resolve relative paths from the folder containing the config. The <a href="gui.html">GUI</a> and <a href="tools.html#create-a-config">tools make-config</a> can write these files.</p>
+<p>Here is <code>data/afr.config</code> from the download.</p>
+<pre><code class="language-ini">POP=AFR
+LDPOP=AFR
+LD_PATH=1000G_sample
+SUMSTATS_PREFIX=pop_AFR/sumstats/AFR.chr
+SUMSTATS_SIZE=20000
+SUMSTATS_SUFFIX=.glm.linear.gz
+GENOTYPE_PREFIX=pop_AFR/genotypes/chr
+TUNING_PHENOTYPES=pop_AFR/phenotypes/AFR_test.dat
+VALIDATION_PHENOTYPES=pop_AFR/phenotypes/AFR_valid.dat
+SNP_FILE=qc_snplist.txt
+SSF-P=P
+SSF-SNPID=ID
+SSF-BETA=BETA
+SSF-REF=REF
+SSF-ALT=A1
+</code></pre>
+<p>The European base, <code>data/eur.config</code>, uses <code>POP=EUR</code>, <code>LDPOP=EUR</code>, an 80,000-person GWAS and its own genotypes and tuning file. It shares the LD directory and SNP list with AFR. Validation takes place in the target.</p>
+<h2 id="ld-reference-panel">LD reference panel</h2>
+<ul>
+<li><code>POP</code> gives the study a unique name. Use letters, numbers, hyphens and underscores.</li>
+<li><code>LD_PATH</code> is the folder containing the PLINK files <code>chr1.bed</code>, <code>chr1.bim</code>, <code>chr1.fam</code> and the equivalent files for the other autosomes.</li>
+<li><code>LDPOP</code> selects the reference sample list. For example, <code>LDPOP=AFR</code> uses <code>AFR_IDs.txt</code>. If omitted, the program uses <code>POP</code>.</li>
+</ul>
+<p>Two GWAS can share a panel. Give each its own <code>POP</code> and use the appropriate <code>LDPOP</code> for each. <a href="ld-panels.html">Download a panel</a> or <a href="reference.html">prepare your own</a>.</p>
+<h2 id="gwas-summary-statistics">GWAS summary statistics</h2>
+<p>For <strong>one file per chromosome</strong>, the program inserts a chromosome number between <code>SUMSTATS_PREFIX</code> and <code>SUMSTATS_SUFFIX</code>. In the example, the first file is <code>data/pop_AFR/sumstats/AFR.chr1.glm.linear.gz</code>.</p>
+<p>For <strong>one genome-wide file</strong>, replace both lines with a single path. Include a chromosome column.</p>
+<pre><code class="language-ini">SUMSTATS_FILE=gwas/height.tsv.gz
+SUMSTATS_SIZE=20000
+SSF-CHR=CHR
+</code></pre>
+<p><code>SUMSTATS_SIZE</code> is the number of people in the discovery GWAS. Keep tuning, validation and LD sample counts separate. Use plain text or gzip, with a header and one row per variant. Use the same columns across chromosomes.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Example header</th>
+<th>Config override</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variant ID</td>
+<td>ID</td>
+<td><code>SSF-SNPID</code></td>
+<td>Unique ID shared with the LD panel and SNP list</td>
+</tr>
+<tr>
+<td>Effect allele</td>
+<td>A1</td>
+<td><code>SSF-ALT</code></td>
+<td>Allele counted by the effect estimate</td>
+</tr>
+<tr>
+<td>Other allele</td>
+<td>REF</td>
+<td><code>SSF-REF</code></td>
+<td>The second allele</td>
+</tr>
+<tr>
+<td>Effect</td>
+<td>BETA</td>
+<td><code>SSF-BETA</code></td>
+<td>Regression coefficient, log odds ratio or odds ratio</td>
+</tr>
+<tr>
+<td>P value</td>
+<td>P</td>
+<td><code>SSF-P</code></td>
+<td>Between 0 and 1</td>
+</tr>
+<tr>
+<td>Chromosome</td>
+<td>#CHROM</td>
+<td><code>SSF-CHR</code></td>
+<td>Required for a genome-wide file, autosomes 1–22</td>
+</tr>
+<tr>
+<td>Standard error</td>
+<td>SE</td>
+<td><code>SSF-SE</code></td>
+<td>Positive. Required for CS, RR with effect correlations and logistic GWAS</td>
+</tr>
+<tr>
+<td>Effect allele frequency</td>
+<td>A1_FREQ</td>
+<td><code>SSF-FREQ</code></td>
+<td>Frequency of the counted allele, from 0 to 1</td>
+</tr>
+<tr>
+<td>Sample size</td>
+<td>OBS_CT</td>
+<td><code>SSF-N</code></td>
+<td>Number contributing to the SNP</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>POS</td>
+<td><code>SSF-POS</code></td>
+<td>Base-pair position</td>
+</tr>
+<tr>
+<td>Cases and controls</td>
+<td>CASES, CONTROLS</td>
+<td><code>SSF-CASES</code>, <code>SSF-CONTROLS</code></td>
+<td>Case and control counts for binary GWAS</td>
+</tr>
+</tbody>
+</table>
+<p>The program recognises common column names. Override a name when a header is ambiguous. For example, with columns <code>ALT</code>, <code>A1</code> and <code>REF</code>, check which allele the effect refers to before setting <code>SSF-ALT=A1</code>. Copy header spelling and case exactly.</p>
+<h2 id="binary-traits">Binary traits</h2>
+<p>Use <code>--binary 1</code> for a case–control outcome. Code individual phenotypes as 0 for controls and 1 for cases. A linear GWAS of this outcome uses <code>EFFECT_TYPE=LINEAR</code>. For a logistic GWAS, identify the effect and standard error scales explicitly.</p>
+<p>For example, a study of 4,000 cases and 6,000 controls with odds ratios and log-scale standard errors would include</p>
+<pre><code class="language-ini">SUMSTATS_SIZE=10000
+EFFECT_TYPE=OR
+SSF-BETA=OR
+SSF-SE=SE
+SE_SCALE=LOGOR
+N_CASES=4000
+N_CONTROLS=6000
+</code></pre>
+<p>For log odds ratios, use <code>EFFECT_TYPE=LOGOR</code> and map the effect column accordingly. Use <code>SE_SCALE=OR</code> only for standard errors on the raw odds-ratio scale. Check that case and control totals agree with the reported sample size. Keep linear and logistic GWAS in separate analyses.</p>
+<h2 id="genotypes">Genotypes</h2>
+<p><code>GENOTYPE_PREFIX=pop_AFR/genotypes/chr</code> identifies one PLINK binary trio per chromosome. For chromosome 1 the program reads <code>chr1.bed</code>, <code>chr1.bim</code> and <code>chr1.fam</code> from that directory. Use SNP-major BED files and consistent samples across chromosomes. Each individual ID in column 2 of the FAM file must be unique.</p>
+<h2 id="phenotypes">Phenotypes</h2>
+<p>The example files have this header and one row per person.</p>
+<pre><code class="language-text">FID IID y y.binary PC1 PC2
+</code></pre>
+<p>Match <code>IID</code> to the genotype FAM file. Use <code>--phenotype y</code> to choose the continuous trait column. The selected column must contain numeric values and vary across individuals.</p>
+<ul>
+<li><code>TUNING_PHENOTYPES</code> identifies the people used to fit or choose a model. The AFR example uses <code>AFR_test.dat</code> for this step.</li>
+<li><code>VALIDATION_PHENOTYPES</code> identifies a separate sample for evaluating the score. The example uses <code>AFR_valid.dat</code>.</li>
+</ul>
+<p>Keep discovery, tuning and validation participants separate. For a summary-only analysis you can omit all three individual-data lines. To evaluate a summary-tuned model, retain the genotype prefix and validation file.</p>
+<h2 id="snp-list">SNP list</h2>
+<p>Point <code>SNP_FILE</code> to a text file containing one variant ID per line, without a header. The first three lines of <code>data/qc_snplist.txt</code> are</p>
+<pre><code class="language-text">rs9442373
+rs1739855
+rs16824588
+</code></pre>
+<p>Supply a list when writing a config by hand. The GUI can prepare it if you leave <strong>Common SNP list</strong> blank. Include eligible target SNPs even if one of the bases lacks them.</p>
+
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="guide.html" class="btn btn-neutral float-left" title="Commands"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="pipeline.html" class="btn btn-neutral float-right" title="Pipeline">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tadesouaiaia/bridgePRS-2" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="guide.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="pipeline.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="assets/site.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

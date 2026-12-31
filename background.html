@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/background.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Background - BridgePRS-2</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="assets/style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Background";
+        var mkdocs_page_input_path = "background.md";
+        var mkdocs_page_url = "/background.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BridgePRS-2
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Requirements</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="requirements.html">System</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="downloads.html">Software</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Quick start</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="demo.html">Demo run</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="background.html">Background</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#from-a-gwas-to-a-polygenic-score">From a GWAS to a polygenic score</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#why-combine-populations">Why combine populations?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#bayesian-ridge-regression">Bayesian ridge regression</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#continuous-shrinkage">Continuous shrinkage</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#how-to-assess-a-score">How to assess a score</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="pipeline.html">Pipeline</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="output.html">Output data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="options.html">Options</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="examples.html">Use cases</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference.html">Custom LD panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tools.html">Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tutorial.html">Interactive tutorial</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Resources</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="ld-panels.html">LD reference panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="web.html">BridgePRS-2-Web</a>
+                  </li>
+              </ul>
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="index.html#contact">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="bridgeprs-1/index.html">BridgePRS-1 website</a></li></ul>
+
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="index.html">BridgePRS-2</a>
+
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Guide</li>
+      <li class="breadcrumb-item active">Background</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+
+<h1 id="background">Background</h1>
+<p>Suppose you have a genome-wide association study (GWAS) of a trait in 20,000 people of African ancestry and a larger study of the same trait in 80,000 people of European ancestry. How much does the larger study help you predict the trait in people of African ancestry?</p>
+<p>In the <a href="demo.html">demo</a>, the African ancestry study is the <strong>target</strong> and the European ancestry study is the <strong>base</strong>. The target is always the population in which you want to make predictions. You can use the target alone or add up to three independent base GWAS.</p>
+<h2 id="from-a-gwas-to-a-polygenic-score">From a GWAS to a polygenic score</h2>
+<p>A GWAS estimates the association between each variant and the trait. Here is the first SNP in the AFR example, with values rounded.</p>
+<table>
+<thead>
+<tr>
+<th>SNP</th>
+<th>Effect allele</th>
+<th>Other allele</th>
+<th style="text-align: right;">Effect</th>
+<th style="text-align: right;">Standard error</th>
+<th style="text-align: right;">P value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rs9442373</td>
+<td>C</td>
+<td>A</td>
+<td style="text-align: right;">0.00378</td>
+<td style="text-align: right;">0.0100</td>
+<td style="text-align: right;">0.706</td>
+</tr>
+</tbody>
+</table>
+<p>For a quantitative trait, the effect estimates the change in the trait per copy of the effect allele. For a binary trait, a logistic GWAS can report an odds ratio or its logarithm. See <a href="inputs.html#gwas-summary-statistics">GWAS columns</a> for the corresponding settings.</p>
+<p>Nearby variants often occur together. This correlation, called <strong>linkage disequilibrium</strong> (LD), means that several associations may reflect the same underlying signal. BridgePRS-2 uses an LD reference panel to estimate SNP weights that account for correlations between variants.</p>
+<p>To calculate a person's <strong>polygenic risk score</strong> (PRS), multiply the count of each effect allele by its fitted weight and add the contributions. A person with two copies of C at rs9442373 contributes twice the fitted weight for C at that position.</p>
+<h2 id="why-combine-populations">Why combine populations?</h2>
+<p>A SNP may tag a causal variant closely in one ancestry and poorly in another. Allele frequencies and effect sizes can also differ. Using the target GWAS and a reference panel that represents the target lets BridgePRS-2 account for some of these differences.</p>
+<h2 id="bayesian-ridge-regression">Bayesian ridge regression</h2>
+<p>The original <a href="https://doi.org/10.1038/s41588-023-01583-9">BridgePRS paper</a> describes how to use an estimate from the base as a prior for the target. BridgePRS-2 uses Bayesian ridge regression (RR) by default.</p>
+<ul>
+<li><strong>Stage 1</strong> estimates effects from the target GWAS alone.</li>
+<li><strong>Stage 2</strong> updates a base prior with evidence from the target GWAS. With several bases, each contributes its own set of candidate scores.</li>
+<li><strong>Stages 1 + 2</strong> fits a combination of both sets of candidates.</li>
+</ul>
+<p>With individual tuning data, the final score weights the three predictions according to their cross-validation performance. With GWAS summaries alone, BridgePRS-2 uses simulated partitions to fit and combine scores. See <a href="pipeline.html">how tuning works</a>.</p>
+<h2 id="continuous-shrinkage">Continuous shrinkage</h2>
+<p>Continuous shrinkage (CS) allows different amounts of shrinkage at different SNPs. For several GWAS, the model shares SNP-specific shrinkage while using each study's own LD. The optional <code>--crossCorrs</code> flag lets it estimate correlations between the studies' effects.</p>
+<p>CS fits effects from summary statistics. Individual genotypes and phenotypes can be used to evaluate the resulting score. To tune the target with individual records, choose RR.</p>
+<h2 id="how-to-assess-a-score">How to assess a score</h2>
+<p>Reserve participants who took no part in discovery or tuning. For a continuous trait, compare predicted scores with measured values using Pearson correlation or R². For a binary trait, use the area under the ROC curve (AUC) to assess how well the score ranks cases above controls.</p>
+<p><a href="results.html">Compare the demo predictions</a> or <a href="guide.html">choose a command</a>.</p>
+
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="results.html" class="btn btn-neutral float-left" title="Demo results"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="guide.html" class="btn btn-neutral float-right" title="Commands">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tadesouaiaia/bridgePRS-2" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="results.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="guide.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="assets/site.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/pipeline.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Pipeline - BridgePRS-2</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="assets/style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Pipeline";
+        var mkdocs_page_input_path = "pipeline.md";
+        var mkdocs_page_url = "/pipeline.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BridgePRS-2
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Requirements</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="requirements.html">System</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="downloads.html">Software</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Quick start</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="demo.html">Demo run</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input data</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="pipeline.html">Pipeline</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#how-the-data-are-used">How the data are used</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#rr-with-individual-tuning">RR with individual tuning</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#rr-with-summary-tuning">RR with summary tuning</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#cs-with-one-or-more-gwas">CS with one or more GWAS</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#effect-correlations">Effect correlations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#direct-portability">Direct portability</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="output.html">Output data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="options.html">Options</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="examples.html">Use cases</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference.html">Custom LD panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tools.html">Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tutorial.html">Interactive tutorial</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Resources</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="ld-panels.html">LD reference panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="web.html">BridgePRS-2-Web</a>
+                  </li>
+              </ul>
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="index.html#contact">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="bridgeprs-1/index.html">BridgePRS-1 website</a></li></ul>
+
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="index.html">BridgePRS-2</a>
+
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Guide</li>
+      <li class="breadcrumb-item active">Pipeline</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+
+<h1 id="pipeline">Pipeline</h1>
+<p>A full run starts with the target GWAS and any base GWAS for the same trait. Each study has its own LD reference samples. BridgePRS-2 checks the input columns, identifies the available chromosomes and aligns SNPs by ID and alleles.</p>
+<h2 id="how-the-data-are-used">How the data are used</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Discovery GWAS</td>
+<td>Estimate the effects of SNPs on the trait</td>
+</tr>
+<tr>
+<td>LD reference genotypes</td>
+<td>Estimate correlations among SNPs in each study</td>
+</tr>
+<tr>
+<td>Tuning genotypes and phenotypes</td>
+<td>Select model parameters and combine candidate scores for RR</td>
+</tr>
+<tr>
+<td>Validation genotypes and phenotypes</td>
+<td>Measure how well the final score predicts the trait in a separate sample</td>
+</tr>
+</tbody>
+</table>
+<p>With summary tuning, BridgePRS-2 simulates partitions of the discovery GWAS using the LD reference. These partitions serve as training and tuning data. Accuracy in a new sample still requires an independent assessment.</p>
+<h2 id="rr-with-individual-tuning">RR with individual tuning</h2>
+<p>The <a href="demo.html">demo</a> uses this procedure for both studies.</p>
+<ol>
+<li><strong>Fit each base.</strong> Group SNPs into loci around lead variants. Fit candidate models that vary in the amount of shrinkage, the dependence of effect sizes on allele frequency and the loci included. Use the base tuning sample to select a model. Save the estimated SNP effects and their precision as a Bayesian prior.</li>
+<li><strong>Fit the target alone.</strong> Estimate a set of scores from the target GWAS under zero-centred priors. These are the Stage 1 candidates.</li>
+<li><strong>Update each base prior.</strong> Use the target GWAS to update the base effects. Vary the strength of the prior to generate Stage 2 candidates.</li>
+<li><strong>Combine scores.</strong> Use the target tuning sample to fit the target-only, prior-informed and combined models. Cross-validation determines how much each contributes to the final weighted score.</li>
+<li><strong>Validate.</strong> If a validation sample is available, apply the fitted score and compare it with the observed trait.</li>
+</ol>
+<p>With a target alone, the pipeline stops after fitting and evaluating the single-population score.</p>
+<h2 id="rr-with-summary-tuning">RR with summary tuning</h2>
+<h3 id="preparing-a-base">Preparing a base</h3>
+<p>By default, BridgePRS-2 simulates five partitions of the base GWAS. Each uses 60% of the information to construct candidates and the remaining 40% to assess them. The latter combines the 30% and 10% parts generated by the splitting procedure.</p>
+<p>The saved model supports two routes.</p>
+<table>
+<thead>
+<tr>
+<th>Subsequent target tuning</th>
+<th>Prior used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Summary statistics</td>
+<td>Each target split uses the corresponding base prior fitted on the 60% training part. Each base split selects its own parameters.</td>
+</tr>
+<tr>
+<td>Individual records</td>
+<td>One parameter combination is selected across the five partitions using chromosome-wise score variance. The final prior is refitted on the full base GWAS.</td>
+</tr>
+</tbody>
+</table>
+<p>A base tuned with individual records supplies its selected prior to either target route. Keep the <a href="guide.html#build-a-reusable-base">saved model directory</a> intact when switching targets.</p>
+<h3 id="fitting-a-target">Fitting a target</h3>
+<p>For each of five simulated target partitions, BridgePRS-2 uses <strong>60%</strong> to estimate candidate SNP weights, <strong>30%</strong> to fit combinations of candidate scores and <strong>10%</strong> to select the ridge penalty.</p>
+<p>The program considers three candidate sets separately. A candidate must vary, have a positive association with the trait on both held-out parts and exceed 20% of the best positive squared association (scaled by score variance) within its set on each part.</p>
+<p>Each successful partition votes for the best-performing set. The winning set determines the common ridge penalty, using the median of its available penalties. The program refits combination coefficients with the 30% and 10% parts together and pools allele-aligned weights over successful partitions.</p>
+<p>For a cross-population analysis, the reported score normally uses the <strong>combined</strong> set. If that set is empty, a qualifying target-only or prior-informed fit can contribute. A partition with no eligible fit is skipped. If all partitions fail, inspect <a href="troubleshooting.html#no-eligible-model">the screening files</a>.</p>
+<h3 id="missing-chromosomes-and-multiple-bases">Missing chromosomes and multiple bases</h3>
+<p>Stage 1 uses the eligible target SNPs. A missing chromosome or an empty split in one base removes that base's contribution where unavailable. Other bases and the target can still contribute. The log identifies the contributing populations for each split.</p>
+<h2 id="cs-with-one-or-more-gwas">CS with one or more GWAS</h2>
+<p>CS fits SNP effects using the GWAS estimates, their standard errors and population-specific LD. With several populations, it shares a local shrinkage parameter at each SNP. The final SNP weights come from posterior samples after burn-in and thinning.</p>
+<p>A saved base supplies its prepared discovery GWAS and LD information. CS re-estimates effects for the current target. A CS-only full run saves prepared inputs by default. To prepare RR priors as well, specify <code>--baseTuneData auto</code> or use <code>pipeline base</code> first.</p>
+<h2 id="effect-correlations">Effect correlations</h2>
+<p>With <code>--crossCorrs</code>, RR estimates the relationship between each base and the target and adjusts the prior mean and precision. CS estimates a correlation matrix for each chromosome. Without the flag, CS still shares shrinkage across populations.</p>
+<h2 id="direct-portability">Direct portability</h2>
+<p>Direct port applies the saved base weights to the matching effect alleles in the target genotypes. It skips the target GWAS update and target tuning. <a href="examples.html#apply-a-base-score-directly">Prepare portable weights</a> when building a summary base.</p>
+
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="inputs.html" class="btn btn-neutral float-left" title="Input data"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="output.html" class="btn btn-neutral float-right" title="Output data">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tadesouaiaia/bridgePRS-2" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="inputs.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="output.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="assets/site.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

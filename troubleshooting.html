@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/troubleshooting.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Troubleshooting - BridgePRS-2</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="assets/style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Troubleshooting";
+        var mkdocs_page_input_path = "troubleshooting.md";
+        var mkdocs_page_url = "/troubleshooting.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BridgePRS-2
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Requirements</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="requirements.html">System</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="downloads.html">Software</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Quick start</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="demo.html">Demo run</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="pipeline.html">Pipeline</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="output.html">Output data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="options.html">Options</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="examples.html">Use cases</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference.html">Custom LD panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tools.html">Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tutorial.html">Interactive tutorial</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="troubleshooting.html">Troubleshooting</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#the-program-cannot-find-a-file">The program cannot find a file</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#a-gwas-column-is-ambiguous">A GWAS column is ambiguous</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#a-chromosome-is-missing">A chromosome is missing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#no-eligible-model">No eligible model</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#i-have-snp-weights-but-no-individual-scores">I have SNP weights but no individual scores</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#the-saved-model-cannot-find-the-ld-panel">The saved model cannot find the LD panel</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#i-have-validation-phenotypes-but-no-tuning-phenotypes">I have validation phenotypes but no tuning phenotypes</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Resources</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="ld-panels.html">LD reference panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="web.html">BridgePRS-2-Web</a>
+                  </li>
+              </ul>
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="index.html#contact">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="bridgeprs-1/index.html">BridgePRS-1 website</a></li></ul>
+
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="index.html">BridgePRS-2</a>
+
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Guide</li>
+      <li class="breadcrumb-item active">Troubleshooting</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+
+<h1 id="troubleshooting">Troubleshooting</h1>
+<h2 id="the-program-cannot-find-a-file">The program cannot find a file</h2>
+<p>Resolve filenames in a config from the config's own folder. Resolve the config path and <code>-o</code> from the folder where you run the command. For chromosome files, join prefix, chromosome number and suffix and check that the resulting filename exists.</p>
+<h2 id="a-gwas-column-is-ambiguous">A GWAS column is ambiguous</h2>
+<p>If a file contains two possible effect columns, choose one explicitly with <code>SSF-BETA</code>. Check the allele coded by that column and set <code>SSF-ALT</code> and <code>SSF-REF</code>. See <a href="inputs.html#gwas-summary-statistics">the column table</a>.</p>
+<h2 id="a-chromosome-is-missing">A chromosome is missing</h2>
+<p>Check the GWAS, SNP list and LD panel for that chromosome. For PLINK data, keep each BED, BIM and FAM trio together. Look for <code>SKIP_CHR</code> in <code>logs/steps.log</code>. A missing base chromosome can still contribute through the target-only branch if the target has usable data.</p>
+<h2 id="no-eligible-model">No eligible model</h2>
+<p>Open the target's <code>fold_screen.tsv</code>. A zero under <code>nonconstant</code> means no score in that family varied. If <code>pass_split2</code> and <code>pass_split3</code> are positive but <code>pass_both</code> is zero, different candidates passed each screen. Check study sizes, effect allele orientation, variant overlap and reference ancestry.</p>
+<p><code>fold_selection.tsv</code> records the source used for each split. The summary pipeline can pool the successful splits if some fail. When none qualifies it stops without producing weights.</p>
+<h2 id="i-have-snp-weights-but-no-individual-scores">I have SNP weights but no individual scores</h2>
+<p>Fitting a model from summaries yields a weight for each retained variant. Use <a href="tools.html#score-another-sample">call evaluate</a> with a genotype panel to score individuals. A validation estimate also requires measured outcomes in a separate sample.</p>
+<h2 id="the-saved-model-cannot-find-the-ld-panel">The saved model cannot find the LD panel</h2>
+<p>Move the complete saved model folder together. For a relocated reference panel, supply <code>--base-ld EUR=/path/to/panel</code> with the study label used when building the base. When reusing paired summary folds, keep the original seed and fold count.</p>
+<h2 id="i-have-validation-phenotypes-but-no-tuning-phenotypes">I have validation phenotypes but no tuning phenotypes</h2>
+<p>With RR, leave tuning on <code>auto</code> or explicitly choose <code>sumstats</code>. Supply the genotype prefix and validation file. To tune with individual data, provide separate tuning participants.</p>
+
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="tutorial.html" class="btn btn-neutral float-left" title="Interactive tutorial"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="ld-panels.html" class="btn btn-neutral float-right" title="LD reference panels">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tadesouaiaia/bridgePRS-2" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="tutorial.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="ld-panels.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="assets/site.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

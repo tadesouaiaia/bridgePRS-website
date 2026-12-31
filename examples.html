@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://www.bridgeprs.net/examples.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Use cases - BridgePRS-2</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link href="assets/style.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Use cases";
+        var mkdocs_page_input_path = "examples.md";
+        var mkdocs_page_url = "/examples.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> BridgePRS-2
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Requirements</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="requirements.html">System</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="downloads.html">Software</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Quick start</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="videos.html">Video tutorials</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="demo.html">Demo run</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="results.html">Demo results</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="guide.html">Commands</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="inputs.html">Input data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="pipeline.html">Pipeline</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="output.html">Output data</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="options.html">Options</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="examples.html">Use cases</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#one-population">One population</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#individual-data-in-both-populations">Individual data in both populations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#summary-statistics-only">Summary statistics only</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#different-tuning-data-for-base-and-target">Different tuning data for base and target</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#apply-the-same-base-to-two-targets">Apply the same base to two targets</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#apply-a-base-score-directly">Apply a base score directly</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#save-two-bases-together">Save two bases together</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#estimate-effect-correlations">Estimate effect correlations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#compare-tuning-choices">Compare tuning choices</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="reference.html">Custom LD panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tools.html">Tools</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="tutorial.html">Interactive tutorial</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Resources</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="ld-panels.html">LD reference panels</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="web.html">BridgePRS-2-Web</a>
+                  </li>
+              </ul>
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="index.html#contact">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="bridgeprs-1/index.html">BridgePRS-1 website</a></li></ul>
+
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="index.html">BridgePRS-2</a>
+
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Guide</li>
+      <li class="breadcrumb-item active">Use cases</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+
+<h1 id="use-cases">Use cases</h1>
+<p>Run these examples from the extracted software folder. Each uses the same AFR target, EUR base and EAS study as the <a href="inputs.html">demo files</a>. Give each run a fresh output directory.</p>
+<h2 id="one-population">One population</h2>
+<p>With only an AFR GWAS, fit a single-population score.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline target data/afr.config -o tests/single
+</code></pre>
+<p>With the supplied tuning records, read the <code>prs</code> column in <code>tests/single/prs-single_AFR/quantify/AFR_quantify_preds.dat</code>. For GWAS summaries alone, add <code>--tuneData sumstats</code> and use <code>beta1</code> in the final weight file.</p>
+<h2 id="individual-data-in-both-populations">Individual data in both populations</h2>
+<p>The <a href="demo.html">demo run</a> tunes both studies with individual records. You can request that choice explicitly.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --tuneData indiv -o tests/individual
+</code></pre>
+<h2 id="summary-statistics-only">Summary statistics only</h2>
+<p>Use one GWAS, SNP list and LD reference per study. For your own GWAS, the two configs can omit <code>GENOTYPE_PREFIX</code>, <code>TUNING_PHENOTYPES</code> and <code>VALIDATION_PHENOTYPES</code>.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --tuneData sumstats -o tests/summary
+</code></pre>
+<p>Read <code>beta3</code> in <code>tests/summary/AFR/snp_weights_weighted_model.dat</code>. The included AFR config also has a validation sample, so the example writes <code>tests/summary/validation/scores.dat</code>. With GWAS summaries alone, save the SNP weights for <a href="tools.html#score-another-sample">scoring later</a>.</p>
+<h2 id="different-tuning-data-for-base-and-target">Different tuning data for base and target</h2>
+<p>For a public EUR GWAS and an AFR study with its own tuning sample, use</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --baseTuneData sumstats --targetTuneData indiv -o tests/mixed
+</code></pre>
+<p>For the reverse situation, use <code>--baseTuneData indiv --targetTuneData sumstats</code>. Leaving both at <code>auto</code> lets the program choose from each study's available inputs.</p>
+<h2 id="apply-the-same-base-to-two-targets">Apply the same base to two targets</h2>
+<p>Fit the EUR base once. Use individual tuning for AFR and summaries for EAS.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline base data/eur.config --tuneData sumstats --prepare-port -o tests/eur
+./bridgePRS-2 pipeline target data/afr.config --model tests/eur/base-model.config \
+    --tuneData indiv -o tests/afr
+./bridgePRS-2 pipeline target data/eas.config --model tests/eur/base-model.config \
+    --tuneData sumstats -o tests/eas
+</code></pre>
+<p>The first command also prepares weights for the direct port example below. For a saved model built with a different seed or fold count, keep those settings when applying paired priors.</p>
+<h2 id="apply-a-base-score-directly">Apply a base score directly</h2>
+<p>Use the saved model from the preceding example. The target needs genotypes. A phenotype file is optional for evaluation.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline target data/afr.config --model tests/eur/base-model.config \
+    --port -o tests/port
+</code></pre>
+<p>Open <code>tests/port/prs-port_AFR-EUR/all_scores.dat</code> for all genotyped individuals.</p>
+<h2 id="save-two-bases-together">Save two bases together</h2>
+<p>To predict in AFR using EUR and EAS studies, list both bases after AFR.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config data/eas.config -o tests/two
+</code></pre>
+<p>To save the two studies before choosing a target, use the following pair of commands.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline base --config_files data/eur.config data/eas.config -o tests/bases
+./bridgePRS-2 pipeline target data/afr.config --model tests/bases/base-model.config -o tests/target
+</code></pre>
+<p>To add a third base, append its config to the list supplied to <code>pipeline base</code>. Give each study a distinct <code>POP</code> name.</p>
+<h2 id="estimate-effect-correlations">Estimate effect correlations</h2>
+<p>Use GWAS files with standard errors. The first command fits RR with a calibrated base prior. The second fits CS with chromosome-specific effect correlations.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --estimator rr --crossCorrs -o tests/rr-corr
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --estimator cs --crossCorrs -o tests/cs
+</code></pre>
+<h2 id="compare-tuning-choices">Compare tuning choices</h2>
+<p>To keep the same base tuning and compare the target options, use</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --baseTuneData sumstats --targetTuneData indiv,sumstats -o tests/compare
+</code></pre>
+<p>Open <code>tests/compare/comparison.tsv</code>. Keep the final validation sample separate when choosing an analysis for a new study.</p>
+
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="options.html" class="btn btn-neutral float-left" title="Options"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="reference.html" class="btn btn-neutral float-right" title="Custom LD panels">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tadesouaiaia/bridgePRS-2" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="options.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="reference.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="assets/site.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
