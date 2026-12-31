@@ -1,0 +1,1255 @@
+{
+ "version": "2.0.13-rc4+interface.104",
+ "files": [
+  {
+   "name": "qc_snplist.txt",
+   "size": 200376,
+   "sha256": "e28b4347619141f2e469004d89b737f832dba669967712133ed6fcbe5ddf0ecd"
+  },
+  {
+   "name": "1000G_sample/chr1.bed",
+   "size": 972807,
+   "sha256": "2ad88e8feb9c6e746c04719a271f13608445f3974ad3b3d35d18c4abe13002c9"
+  },
+  {
+   "name": "1000G_sample/chr1.bim",
+   "size": 43032,
+   "sha256": "2a112b0c05cbc3056c37472aedb89c04274e92e8de2c161d6448c9473876505d"
+  },
+  {
+   "name": "1000G_sample/chr1.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr2.bed",
+   "size": 890175,
+   "sha256": "438b136b1cfe46e2ecba45d535208462f609c206717698ba034be2f747c519be"
+  },
+  {
+   "name": "1000G_sample/chr2.bim",
+   "size": 39392,
+   "sha256": "0cdf7361f12f118e51e523c93f513a075c33611c6f7cf24d9f60863696c55565"
+  },
+  {
+   "name": "1000G_sample/chr2.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr3.bed",
+   "size": 769357,
+   "sha256": "50a443767944983987339e937b8396fb5d0dafd263d0b4848ab2d5114906adb0"
+  },
+  {
+   "name": "1000G_sample/chr3.bim",
+   "size": 33719,
+   "sha256": "06f62285b31f1b9510e3126862df4e3c334c19689cfd5f40d5aa24c5ba082b14"
+  },
+  {
+   "name": "1000G_sample/chr3.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr4.bed",
+   "size": 682343,
+   "sha256": "e0032fa3b9e9f423b1a9609f62c8325be757cb4eead919661a37d7e698a27349"
+  },
+  {
+   "name": "1000G_sample/chr4.bim",
+   "size": 30179,
+   "sha256": "ddf3bc685427aa1cff45c396165b5632c631dbe5bd6f5533eb57d24c68e60095"
+  },
+  {
+   "name": "1000G_sample/chr4.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr5.bed",
+   "size": 741187,
+   "sha256": "c83dc6410825bc690cb4e2ffd4e6ab96f2e019ed455e9021d337265e2cf6c3f5"
+  },
+  {
+   "name": "1000G_sample/chr5.bim",
+   "size": 32478,
+   "sha256": "e07d5c95752bb76b436c85c1dc364f12c5dc86488a1eb4447d8da66479dee5e8"
+  },
+  {
+   "name": "1000G_sample/chr5.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr6.bed",
+   "size": 741187,
+   "sha256": "377ed7837ca29e332c84da540a84438f8e99168d7cfb3794ab01572e396ebdb4"
+  },
+  {
+   "name": "1000G_sample/chr6.bim",
+   "size": 32420,
+   "sha256": "d702ae7aa7fda7420d38271006d92b37dee99a615339b11b93bab6968585903d"
+  },
+  {
+   "name": "1000G_sample/chr6.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr7.bed",
+   "size": 645409,
+   "sha256": "9052e2650f2e2352a47ad6c91eba43b216d61721ddca4077b46d2a4659a96a48"
+  },
+  {
+   "name": "1000G_sample/chr7.bim",
+   "size": 28268,
+   "sha256": "557b7ceace7eff95543a87074c56a51f3cf5150c12d67bbf3fa2d195a7173816"
+  },
+  {
+   "name": "1000G_sample/chr7.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr8.bed",
+   "size": 554013,
+   "sha256": "31bbfe161ec7610254eb454a133c0642c22ccf50a411b9745ea780fdabfb1000"
+  },
+  {
+   "name": "1000G_sample/chr8.bim",
+   "size": 24330,
+   "sha256": "ffd0b8f63d88905add0289532829b02ae115cd92c5b778181e70554d8c4a1edc"
+  },
+  {
+   "name": "1000G_sample/chr8.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr9.bed",
+   "size": 582809,
+   "sha256": "c948bdefdb27ca728f47bcbb4832c1bf1d0c324046f9b5f31bb0a79a30f4825a"
+  },
+  {
+   "name": "1000G_sample/chr9.bim",
+   "size": 25629,
+   "sha256": "7253fba60d8029913af0998d2f9689da6d2c77a5e7a79ae8dbe7436141e782a9"
+  },
+  {
+   "name": "1000G_sample/chr9.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr10.bed",
+   "size": 683595,
+   "sha256": "f7d6eba66178dc5c80ac2251658335ceccbc01c7d4015040336527a172503405"
+  },
+  {
+   "name": "1000G_sample/chr10.bim",
+   "size": 31016,
+   "sha256": "f91dcdd2fbe7a266f57d454431258b68d51533d5cf4c97f006df964e6b1161be"
+  },
+  {
+   "name": "1000G_sample/chr10.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr11.bed",
+   "size": 612231,
+   "sha256": "44e02fb5ed890df3063543231f3b7696c7970ea53d5a42e97fa17517cd9c2c46"
+  },
+  {
+   "name": "1000G_sample/chr11.bim",
+   "size": 27721,
+   "sha256": "fee1e75111bf47be427df593a9f68ca46947ec7ad4feb7475a069a85cfe6573a"
+  },
+  {
+   "name": "1000G_sample/chr11.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr12.bed",
+   "size": 642279,
+   "sha256": "c94a871b8b587546a85f1fdb5af6461820fd1fa258bb68a6e9892eade04766c7"
+  },
+  {
+   "name": "1000G_sample/chr12.bim",
+   "size": 29168,
+   "sha256": "f7bbc524c42460761ccbb6bf1f7c64365fed93a0f70218d2869943454260ff44"
+  },
+  {
+   "name": "1000G_sample/chr12.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr13.bed",
+   "size": 487657,
+   "sha256": "cc99c284c446bf5307a052b4a03bd0c2d923dd572a20f3c6d9ba0ab0449dfef5"
+  },
+  {
+   "name": "1000G_sample/chr13.bim",
+   "size": 22011,
+   "sha256": "cc8cd2200b61da6bf13393c9a06e9998b1efc7cd025909fd14c32c2a16244a8d"
+  },
+  {
+   "name": "1000G_sample/chr13.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr14.bed",
+   "size": 413789,
+   "sha256": "94ba0ea39930386fe6cfaeb92eabf6f0d4dd304d23e0cc64648c48e380b67ff3"
+  },
+  {
+   "name": "1000G_sample/chr14.bim",
+   "size": 18697,
+   "sha256": "d37c1549ade1a37e2103c2c05a1b2170187d85f522b1cf4d7a19d48bba24b8ec"
+  },
+  {
+   "name": "1000G_sample/chr14.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr15.bed",
+   "size": 395635,
+   "sha256": "d9c0b708262e747914a4db417f948f1b51bcdc1d23e795e0377920612674a46d"
+  },
+  {
+   "name": "1000G_sample/chr15.bim",
+   "size": 17918,
+   "sha256": "b606aa7661bc952723c71191b1fb223210b09a65047055948781009e2590a482"
+  },
+  {
+   "name": "1000G_sample/chr15.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr16.bed",
+   "size": 429439,
+   "sha256": "e248eb6493368e9bb1e7d01e24dfe8c3c6f1a05a96e9d9e0abf4d4fdbbba65ba"
+  },
+  {
+   "name": "1000G_sample/chr16.bim",
+   "size": 19217,
+   "sha256": "27658589c9e1f2e5e13889cb7bacb9258c147c76959cdc4414261e235a099427"
+  },
+  {
+   "name": "1000G_sample/chr16.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr17.bed",
+   "size": 451349,
+   "sha256": "d0f3de8d1a775503980079a288b98f870605b6d70af9df4453088b3c5c1b8de9"
+  },
+  {
+   "name": "1000G_sample/chr17.bim",
+   "size": 20117,
+   "sha256": "91ae263a9a0754904fcaa67f9c87a01bdb9106a3611bb45f8249f99beb85a60f"
+  },
+  {
+   "name": "1000G_sample/chr17.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr18.bed",
+   "size": 415667,
+   "sha256": "66cdf3aa57f93a6b460bc446e93ff6e2d1c8bcc3e1925b7bbc20b2d212dac18f"
+  },
+  {
+   "name": "1000G_sample/chr18.bim",
+   "size": 18500,
+   "sha256": "68a9435e8a2055fac1b5108f91f9e9f704f8e1027f80b041fe0cb544de52f04e"
+  },
+  {
+   "name": "1000G_sample/chr18.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr19.bed",
+   "size": 388749,
+   "sha256": "6d581ca4b2c6e5a836f627edc2ddfbc241a3bce579924611a086d007a84aa068"
+  },
+  {
+   "name": "1000G_sample/chr19.bim",
+   "size": 17245,
+   "sha256": "c8f6035d3ddedfc6524a94a6929195e6e05b53dbbe264ba269ef7e3dbb8edcdd"
+  },
+  {
+   "name": "1000G_sample/chr19.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr20.bed",
+   "size": 386245,
+   "sha256": "17c4ea51542b7bc43f75cb7064cfa96ec01f9ec2b7374546a57a08667cfe0fe0"
+  },
+  {
+   "name": "1000G_sample/chr20.bim",
+   "size": 17078,
+   "sha256": "145ee026acd0090f113e5d2ade179ba12020689868ec6c7d7fcf9e2cc435e696"
+  },
+  {
+   "name": "1000G_sample/chr20.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr21.bed",
+   "size": 232875,
+   "sha256": "25730772e5cc8758bbb47fc1faf033843d496fa105eaa4c9b03c32b3d6c60aaf"
+  },
+  {
+   "name": "1000G_sample/chr21.bim",
+   "size": 10396,
+   "sha256": "0fdd19973837e1c93c3f579e27f70b2675ccee3d4b18f8a564577460e9d529ea"
+  },
+  {
+   "name": "1000G_sample/chr21.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "1000G_sample/chr22.bed",
+   "size": 234753,
+   "sha256": "d4bd997e03c7763bbbdf4c9dcdf6476221b400b885af33efd64cf14f3d8397b3"
+  },
+  {
+   "name": "1000G_sample/chr22.bim",
+   "size": 10452,
+   "sha256": "cd72684829715b83ec7958f60bd5b09ac787fc47ed338aee8b76ef70fabb5dc6"
+  },
+  {
+   "name": "1000G_sample/chr22.fam",
+   "size": 62600,
+   "sha256": "b57f9cba66edf8e10b50ab5dfdf929f7bd4ccdf7f855506e82db3ebe2638fa22"
+  },
+  {
+   "name": "afr.config",
+   "size": 528,
+   "sha256": "c88f50f23ee2281e77aa01274b13307fb50c69ee1a3c723b8d341ec0d7a306e4"
+  },
+  {
+   "name": "1000G_sample/AFR_IDs.txt",
+   "size": 10576,
+   "sha256": "831e6b6a9508739b2566f797963ce660227b647bf08a3db8b0010b4c9a5d6589"
+  },
+  {
+   "name": "pop_AFR/phenotypes/AFR_test.dat",
+   "size": 78444,
+   "sha256": "69b599cd941fe5abe454ccaea1da3f115cb1010434268e8ce6a2ecf5511b62f0"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr1.glm.linear.gz",
+   "size": 48867,
+   "sha256": "3a8cee52dec8fbfd03aedcc984a11e88cd5beb432ef20fba2fbdc4c3d7da503a"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr1.bed",
+   "size": 777003,
+   "sha256": "8cf449b0c13b28f2bc78cc85f47d9477761af05dd1bdbd2752a1ad5ef2e825c5"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr1.bim",
+   "size": 43032,
+   "sha256": "f0f77d469b8bceab6894e1ac90d35c2dd3bcdd23d3551a4613d2c3457cbe060b"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr1.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr2.glm.linear.gz",
+   "size": 44918,
+   "sha256": "ca464a1c09eaecec806d4163e966b40a868bdb412202d0a839a6d4fab6fe2ea6"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr2.bed",
+   "size": 711003,
+   "sha256": "a514a0d88e858434d08493ba4f2ce2c30605990b9877286fca14e7c7020f6115"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr2.bim",
+   "size": 39392,
+   "sha256": "14f5bf0ed654a5ddd9121b713aeea4d8491010f8eac5a56a2083a0a31b762995"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr2.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr3.glm.linear.gz",
+   "size": 38902,
+   "sha256": "7c9c18b3d5515bf5beb0b6a40feee616a12ff30e53aa4745752cf6e7e0f09a69"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr3.bed",
+   "size": 614503,
+   "sha256": "b63d44377adf41075f1c64f6a465d4d0f95ac40dbcf51c1ec3f6105fb6b10841"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr3.bim",
+   "size": 33719,
+   "sha256": "d0e82af15166c1b595b696e8640785b27aa6b178f8f0ba7e86b51b99ba2441b3"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr3.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr4.glm.linear.gz",
+   "size": 34627,
+   "sha256": "176edf7763e83e79dbb55aa6243bd937d44ca030a988b9043c113a1f0b8b0f92"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr4.bed",
+   "size": 545003,
+   "sha256": "2051353d4875dcf12b3106b48e5c6d6df1f6dfe923a08e51c5646ce52fc3d7e8"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr4.bim",
+   "size": 30179,
+   "sha256": "07708de46162675949800f7217afc48c31da018fbdf55143c10bee424cd316df"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr4.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr5.glm.linear.gz",
+   "size": 37425,
+   "sha256": "5784bda4f8a21814afd8d9606160a90ff2cce759ebfdeb687d201ea9c7414154"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr5.bed",
+   "size": 592003,
+   "sha256": "c54aaf7c9d541dd7c79260a2398a8e8f2731a99f16c9aa863c89652e65819185"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr5.bim",
+   "size": 32478,
+   "sha256": "952c39214d6ef1cf0afad4bb7762f14a99907363602d09c800b06cbdb5d3a3da"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr5.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr6.glm.linear.gz",
+   "size": 37214,
+   "sha256": "b7288ec35b76cd312be20a5729484596b94f43de933a062de5e53d0b97cb604f"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr6.bed",
+   "size": 592003,
+   "sha256": "2ca8438db13094410d2192901a7873060a9b72b2a2c7e84fc766f5d40bc052fa"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr6.bim",
+   "size": 32420,
+   "sha256": "206b61a0409eb2f5d53eff258daf0c9844bef28d4346dc878fcf6d8e8b6da2d2"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr6.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr7.glm.linear.gz",
+   "size": 32645,
+   "sha256": "1a7043b2c9899443c2d0e16769871fa0ab7a52c49b92b94d425a68e49b50a7c5"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr7.bed",
+   "size": 515503,
+   "sha256": "b6e65b42b2b9eed8e3e5e1918a1c43579f3b44d19912e667a2fd3ab31a5b7523"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr7.bim",
+   "size": 28268,
+   "sha256": "c4076ab5c61178e1add594dcf6aaed53d794f1f41901366f3003884e6f45eb85"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr7.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr8.glm.linear.gz",
+   "size": 28089,
+   "sha256": "9c21336f881b47dbf46319071f43d103d1f86ac7c41b9e2982b543a7518d926d"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr8.bed",
+   "size": 442503,
+   "sha256": "175b74eadd23fe906c44f60029a8dd2c06fcd4588852947579cf4459aba8e49a"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr8.bim",
+   "size": 24330,
+   "sha256": "b87cb52431f6d949380c678c766f5b119ff55ff9be65faac140fa529ca8dc6fe"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr8.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr9.glm.linear.gz",
+   "size": 29605,
+   "sha256": "f084367d22b98677f006a9f6806d09df1715b8e3a15d8072b588e7bec8393252"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr9.bed",
+   "size": 465503,
+   "sha256": "d280e2ce14a77e6165145d1f26523ea16913d9af69e8ea65ed5e8c4213e0a97a"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr9.bim",
+   "size": 25629,
+   "sha256": "8bce2a2c4e0cd59edeb3b6786fde441047f8d9599720547daff23f7fa66139e5"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr9.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr10.glm.linear.gz",
+   "size": 34504,
+   "sha256": "59143a53e59079386f69dbdf3a971b53033f4ebf59b05856dc255b7212bf70fd"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr10.bed",
+   "size": 546003,
+   "sha256": "201ff58a6b77418218030bb82521e64a5d2eb8489c5d0fdb7d6a0766c309e2ba"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr10.bim",
+   "size": 31016,
+   "sha256": "b5d28d13e5718e4d2c55285e64982f3c7836e5e458676836bd556b9ebf6a419d"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr10.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr11.glm.linear.gz",
+   "size": 31087,
+   "sha256": "58a09554466a8c1699d6fe414048bbb255dd13a1b6a13f074339c2e0edb5ebf7"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr11.bed",
+   "size": 489003,
+   "sha256": "8fe99b7846bba4c16452412f0a927ce107968171e124d9111a2bf49c4546a67a"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr11.bim",
+   "size": 27721,
+   "sha256": "2d0ae26084e18e8becca4d628e03544d3091bd6cf631c5a227b19674e523baa9"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr11.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr12.glm.linear.gz",
+   "size": 32529,
+   "sha256": "e72a13393734780961ce8eb018158c662326e359a5d26b29ced5baa7b43e9a86"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr12.bed",
+   "size": 513003,
+   "sha256": "d638c2a3daac612312f20e1c144616e8920d172b4c223e7b25df2e84f2eb7be7"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr12.bim",
+   "size": 29168,
+   "sha256": "e2a5ce9b041ddd9793c942e86904748775095f9fb013542c29ebab0c170e1c86"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr12.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr13.glm.linear.gz",
+   "size": 24778,
+   "sha256": "3dc6e1d6d87186f636f6c20a709e703fdd7fce886ee781360924bd822e0433e5"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr13.bed",
+   "size": 389503,
+   "sha256": "c68adda6dbff4c7e726508f2104771635afff3ca488809fc62f566469be601ed"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr13.bim",
+   "size": 22011,
+   "sha256": "5ef9b346726fb2392b27f5e0aeba77dee2644aa2d9ef6554637d21c2da3a0361"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr13.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr14.glm.linear.gz",
+   "size": 21163,
+   "sha256": "87abf1c0af990d174371123e1511a0d786b78451cf10103812a84e2d07cb745e"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr14.bed",
+   "size": 330503,
+   "sha256": "c69adb31207ca0a5872bafed27acf82a7cf8030f86567ede4812c740ee9982a4"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr14.bim",
+   "size": 18697,
+   "sha256": "163c147997469464e7a9df26b3448923d72294ae69ce4c7bfefa997995b7338c"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr14.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr15.glm.linear.gz",
+   "size": 20147,
+   "sha256": "77b52adb1faafb4dda431e6848ea9f181b2596979bc5b18884409257dfb2fe86"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr15.bed",
+   "size": 316003,
+   "sha256": "2494bdd1debced86cfd9f95ee815393b2cb296f25cb5585bbad9bc40435b0f95"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr15.bim",
+   "size": 17918,
+   "sha256": "afdddf8965538a5aa6e71c5fec5819e848613df49ef4f11967b065f86572360e"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr15.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr16.glm.linear.gz",
+   "size": 21878,
+   "sha256": "44ef4b5d775a4ce9e1fe65b9d0fe44f5c4425c7e8c15aefb71e800ca579a60a1"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr16.bed",
+   "size": 343003,
+   "sha256": "0f6fd4ef2e1260cdebc9b40733d4f20427dfa49ded554edacf6d180a57314803"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr16.bim",
+   "size": 19217,
+   "sha256": "9b2b873586fa61ecaee543fbde98f3af72b7ad0af29378210c3b676ecde8e2f0"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr16.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr17.glm.linear.gz",
+   "size": 22904,
+   "sha256": "ca6011b4b4524bbc1d68a245d442d98cc5c0dfca86b1dd06e760941186f2221d"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr17.bed",
+   "size": 360503,
+   "sha256": "03cfead86e391de029f0ddb6d9768769f108b46c67ee5f18db1dbc35a4320cb7"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr17.bim",
+   "size": 20117,
+   "sha256": "ca9df60757e8b944f56248be7b6fe6fd70ed39b0889ef311b5404fb15254e2ce"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr17.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr18.glm.linear.gz",
+   "size": 21303,
+   "sha256": "39fc3e66e0c73d9d479fc3f846bc7d6bf5b434266647c74494fdc4e28b0e7198"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr18.bed",
+   "size": 332003,
+   "sha256": "2c9e1c3c27e1e7bb27d97d24faeac93eba1ec49e0bc1caec30f9c7196a15bb99"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr18.bim",
+   "size": 18500,
+   "sha256": "abaa7a5bb548a49294d87f56fb8b3c628307968a5d0d432d5ddc7df5f6bee0bf"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr18.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr19.glm.linear.gz",
+   "size": 19804,
+   "sha256": "95f8993f010f82b644c8d9dd625f23630b95a312d6cfab912796e9ebffefac25"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr19.bed",
+   "size": 310503,
+   "sha256": "b5900d3c0fd517cd9f71ac1eb7b054bfc70f0ddcc50a8d40f6dab7aa8d4fc737"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr19.bim",
+   "size": 17245,
+   "sha256": "da33480b778e50b75dbf5cd37f9519c583227b0ba2838a385ffb3c251695594a"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr19.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr20.glm.linear.gz",
+   "size": 19638,
+   "sha256": "64bd6d78634db3e7f79b2933556c96fd0f8052c21be9df725dcbd670d514e15e"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr20.bed",
+   "size": 308503,
+   "sha256": "9c587257c70c13eb3e05e52de9edfd7b0f6c2138cf3ed40fdfecc78bdc606fad"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr20.bim",
+   "size": 17078,
+   "sha256": "b70bb3886998ed46be73dee728125c422e2335b1903b0b5bfbeac9dcf7cccdbf"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr20.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr21.glm.linear.gz",
+   "size": 11931,
+   "sha256": "f0e54cd09ab5f1d1a8cb6aa97f84b9daf0e747a4143cfb07854e5aed46b7bd6f"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr21.bed",
+   "size": 186003,
+   "sha256": "3159756fcc669870e8936a022bc56f4c456138ab5e33e452c6468e77a146e5cc"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr21.bim",
+   "size": 10396,
+   "sha256": "85a5b85f5eb90774e9f6bd77d43965769d573ce9a439a8fc2bb7e73d1b0f0110"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr21.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "pop_AFR/sumstats/AFR.chr22.glm.linear.gz",
+   "size": 12061,
+   "sha256": "aaca6028d377763164f06e2d3bb9d051f3b09b5660b5338448bb5a8c8bb5e410"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr22.bed",
+   "size": 187503,
+   "sha256": "e804a815456da36b582764049b92ad7792919053bad12ccbd8f639e7a509bc71"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr22.bim",
+   "size": 10452,
+   "sha256": "f8db63949f1df506c4263612f8471af96e375d8927032801c11947d748fd5bc6"
+  },
+  {
+   "name": "pop_AFR/genotypes/chr22.fam",
+   "size": 55780,
+   "sha256": "dcf6bdc5c5d7cfef358abb38213dfa150b9b185ee8f919a444560f4872212d1b"
+  },
+  {
+   "name": "eur.config",
+   "size": 473,
+   "sha256": "c6bf73c0fbbe4d227aba92abe686b650293ef14c6ae7251f9c3c44772ec65fe6"
+  },
+  {
+   "name": "1000G_sample/EUR_IDs.txt",
+   "size": 8048,
+   "sha256": "d8017756a7b9bb40371eef46c4f1a410ca654538606ca66cec0f39a150283c9d"
+  },
+  {
+   "name": "pop_EUR/phenotypes/EUR_test.dat",
+   "size": 78285,
+   "sha256": "055a2d4be1e59cf4a4e0ffa72dda6e87b6a9e0c65a1e57c1aa4ae132e7dc921f"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr1.glm.linear.gz",
+   "size": 50378,
+   "sha256": "2a4337a8703f0090b088ffe94a861b9fc419318d9c00b1e4af1275289d1e7e7d"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr1.bed",
+   "size": 388503,
+   "sha256": "17193577a763f9460164773b5b392eeca5c4bf2031ddcd4569b96f1ba4313a77"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr1.bim",
+   "size": 43032,
+   "sha256": "f0f77d469b8bceab6894e1ac90d35c2dd3bcdd23d3551a4613d2c3457cbe060b"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr1.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr2.glm.linear.gz",
+   "size": 46379,
+   "sha256": "a525fbc3f508af9ef03878e52d5611584979bdbe7d1e12d4866d16829579d163"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr2.bed",
+   "size": 355503,
+   "sha256": "b90ea41f412f30521a96519eb2025a05cdf632f49595bb72b9b6b659cb55d660"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr2.bim",
+   "size": 39392,
+   "sha256": "14f5bf0ed654a5ddd9121b713aeea4d8491010f8eac5a56a2083a0a31b762995"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr2.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr3.glm.linear.gz",
+   "size": 40018,
+   "sha256": "d6e792629e9cbdb9e1b0107792ce27930424515c6c5e5e8e2881b32c17212049"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr3.bed",
+   "size": 307253,
+   "sha256": "4ee3fae2ca1045cff79318427578169b26f3e859f9cd5cfa343ae2fef033eb82"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr3.bim",
+   "size": 33719,
+   "sha256": "d0e82af15166c1b595b696e8640785b27aa6b178f8f0ba7e86b51b99ba2441b3"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr3.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr4.glm.linear.gz",
+   "size": 35592,
+   "sha256": "b17e3bb1b091598b337ed67ca33bae12c453d30016a08124aa1c963999d567a0"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr4.bed",
+   "size": 272503,
+   "sha256": "1b36b8a7f13e64e39084e641c97964e1299b99911f16a7a10e006f88ac2443f3"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr4.bim",
+   "size": 30179,
+   "sha256": "07708de46162675949800f7217afc48c31da018fbdf55143c10bee424cd316df"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr4.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr5.glm.linear.gz",
+   "size": 38550,
+   "sha256": "edf2672d05c93382d4fc6c7be5a1983fed34421ccb07837e6c3cec3580f7b187"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr5.bed",
+   "size": 296003,
+   "sha256": "8720494814ec0da683dd2b1a7dd7815aed9eb698aeb99126c237644b9902bb60"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr5.bim",
+   "size": 32478,
+   "sha256": "952c39214d6ef1cf0afad4bb7762f14a99907363602d09c800b06cbdb5d3a3da"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr5.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr6.glm.linear.gz",
+   "size": 38450,
+   "sha256": "6090ee0d1c41f6e063ea83f04a11f9a0eeb8c8b45914a0735acec3414db440ef"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr6.bed",
+   "size": 296003,
+   "sha256": "0e8298544b39a923e8dbfebeb4f7cdee68c7086327f38396bc6d266524405e60"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr6.bim",
+   "size": 32420,
+   "sha256": "206b61a0409eb2f5d53eff258daf0c9844bef28d4346dc878fcf6d8e8b6da2d2"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr6.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr7.glm.linear.gz",
+   "size": 33558,
+   "sha256": "4e7e5052b9f921a2636e465b9bf0133412bef7f9165a2574c84ac39e387577cb"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr7.bed",
+   "size": 257753,
+   "sha256": "2bafac123914f11fc4edc8be3b2abb3abfa5b57252055d5c5c945ec2682443b2"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr7.bim",
+   "size": 28268,
+   "sha256": "c4076ab5c61178e1add594dcf6aaed53d794f1f41901366f3003884e6f45eb85"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr7.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr8.glm.linear.gz",
+   "size": 29134,
+   "sha256": "49b4e200394c9b888fa73704edc9b2ae7b55ffb1608abc5e6293a2df75d346b9"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr8.bed",
+   "size": 221253,
+   "sha256": "756f87029b9028fca84167c27f62a8c22f9f55d410aa793795017278ac388f56"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr8.bim",
+   "size": 24330,
+   "sha256": "b87cb52431f6d949380c678c766f5b119ff55ff9be65faac140fa529ca8dc6fe"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr8.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr9.glm.linear.gz",
+   "size": 30406,
+   "sha256": "bb8f589f8958faa6a5c0d2ecdf35095edcaa01739c0a670c22e89632dded2cb5"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr9.bed",
+   "size": 232753,
+   "sha256": "4ece5e0ea7a11382ec584e7929c29c9a52af6fc6aa9ab258c777fc8777536b09"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr9.bim",
+   "size": 25629,
+   "sha256": "8bce2a2c4e0cd59edeb3b6786fde441047f8d9599720547daff23f7fa66139e5"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr9.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr10.glm.linear.gz",
+   "size": 35515,
+   "sha256": "c31318542e8b1ed496d1c0a34cb127f653b37059120e5ceeed760a03e9cc2df2"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr10.bed",
+   "size": 273003,
+   "sha256": "3867c92f80eead4b01913a1fe08def99ee21473d53df52ebe0bab8fc50ba939d"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr10.bim",
+   "size": 31016,
+   "sha256": "b5d28d13e5718e4d2c55285e64982f3c7836e5e458676836bd556b9ebf6a419d"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr10.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr11.glm.linear.gz",
+   "size": 32000,
+   "sha256": "14496c6aa8903473a607ebd5861ce33394d7b2b6ec573ddd7fe13e3684c042ba"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr11.bed",
+   "size": 244503,
+   "sha256": "7dc0090d53aa76bc49e0e066d7e78e2997ffb43d0e73d734feffef65bfcf39aa"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr11.bim",
+   "size": 27721,
+   "sha256": "2d0ae26084e18e8becca4d628e03544d3091bd6cf631c5a227b19674e523baa9"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr11.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr12.glm.linear.gz",
+   "size": 33403,
+   "sha256": "ca693cd82e037f90456cbbe789c88d0a3d1a78ad0f99c284faf060c059058493"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr12.bed",
+   "size": 256503,
+   "sha256": "eadeb7485840fed100384b435e6c3f40275c0e8ec5e7988a168ba7fa78cc4c15"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr12.bim",
+   "size": 29168,
+   "sha256": "e2a5ce9b041ddd9793c942e86904748775095f9fb013542c29ebab0c170e1c86"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr12.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr13.glm.linear.gz",
+   "size": 25487,
+   "sha256": "6be751501e7d5428009ffb2e382064de7cba994dcbc9b818d4b277f3e7ba3c16"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr13.bed",
+   "size": 194753,
+   "sha256": "4be940cb8e50340103122c5e80489fd9c883f9a8be24666d386ca0d69a628b97"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr13.bim",
+   "size": 22011,
+   "sha256": "5ef9b346726fb2392b27f5e0aeba77dee2644aa2d9ef6554637d21c2da3a0361"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr13.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr14.glm.linear.gz",
+   "size": 21761,
+   "sha256": "5d144127f72189674cb79066e02773a05ce48a75199b364835b67c9e2f578332"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr14.bed",
+   "size": 165253,
+   "sha256": "ec5c039ff7bbd2b39940f9f86f209ddc620abad050f888780e2adbaa67af2f99"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr14.bim",
+   "size": 18697,
+   "sha256": "163c147997469464e7a9df26b3448923d72294ae69ce4c7bfefa997995b7338c"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr14.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr15.glm.linear.gz",
+   "size": 20868,
+   "sha256": "a4d4b2c15ce481014e0472c1389461d4846509d9937913222eecc4dd03176641"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr15.bed",
+   "size": 158003,
+   "sha256": "4f3013071e144d69f2de7ccf4aeac24c9bbf28a05dc23c50bda5b4bee68e96ed"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr15.bim",
+   "size": 17918,
+   "sha256": "afdddf8965538a5aa6e71c5fec5819e848613df49ef4f11967b065f86572360e"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr15.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr16.glm.linear.gz",
+   "size": 22631,
+   "sha256": "caa3a3b06f0ff3bf7d44da9dd30e1e29442940ffdf899596f4ddbcef3b0cc14a"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr16.bed",
+   "size": 171503,
+   "sha256": "5f474ca451c726f1393f11fa4b2d0595acea12f6147785e1c68aafa49480ec96"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr16.bim",
+   "size": 19217,
+   "sha256": "9b2b873586fa61ecaee543fbde98f3af72b7ad0af29378210c3b676ecde8e2f0"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr16.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr17.glm.linear.gz",
+   "size": 23610,
+   "sha256": "eaad00da2ac838869855de828654bdbd0ef5beb482ed97be1760588644332434"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr17.bed",
+   "size": 180253,
+   "sha256": "b0d82b3bf459b9694df8b8cac870b8079bc948280cb2d803834c86e8d5fce3b0"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr17.bim",
+   "size": 20117,
+   "sha256": "ca9df60757e8b944f56248be7b6fe6fd70ed39b0889ef311b5404fb15254e2ce"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr17.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr18.glm.linear.gz",
+   "size": 21828,
+   "sha256": "d6aade4874b3abb2655b112d68ad68431d765129970214a375f8e121d687a3ff"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr18.bed",
+   "size": 166003,
+   "sha256": "7e6f4a6b14b1c548598e24797c4a1f05a2f61b14d294b1036a3e160b20ada778"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr18.bim",
+   "size": 18500,
+   "sha256": "abaa7a5bb548a49294d87f56fb8b3c628307968a5d0d432d5ddc7df5f6bee0bf"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr18.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr19.glm.linear.gz",
+   "size": 20319,
+   "sha256": "4d398eefd3d6b505dba836cfdc9eb63326c73111f27f30f795375774d383e6d9"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr19.bed",
+   "size": 155253,
+   "sha256": "06ee7ff88c5e11effce063df2b7b431e698d3c1d86a208fe5037e39d465b6551"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr19.bim",
+   "size": 17245,
+   "sha256": "da33480b778e50b75dbf5cd37f9519c583227b0ba2838a385ffb3c251695594a"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr19.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr20.glm.linear.gz",
+   "size": 20187,
+   "sha256": "b9e3495ab8342646f99680843a5b630cf304d45e483c0f474be657bd13f6b6cb"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr20.bed",
+   "size": 154253,
+   "sha256": "661ab9192fe01c93fcf03cc19ee60a3fbf08bd732fc18be4c63c89ebbdbb8579"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr20.bim",
+   "size": 17078,
+   "sha256": "b70bb3886998ed46be73dee728125c422e2335b1903b0b5bfbeac9dcf7cccdbf"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr20.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr21.glm.linear.gz",
+   "size": 12326,
+   "sha256": "c5d79393087f16163cdd12d1332900888b32ee6166a6cf5c293060bf665e0418"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr21.bed",
+   "size": 93003,
+   "sha256": "fee1af4903d8bd543aa42da3633e63a960390f4b9888d554b6e573f3b16fcdb5"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr21.bim",
+   "size": 10396,
+   "sha256": "85a5b85f5eb90774e9f6bd77d43965769d573ce9a439a8fc2bb7e73d1b0f0110"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr21.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_EUR/sumstats/EUR.chr22.glm.linear.gz",
+   "size": 12439,
+   "sha256": "c7e30d3b227447ac93ea84d9004116cec9380b0279beba772c4ad70206a04a2b"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr22.bed",
+   "size": 93753,
+   "sha256": "3ac0aa1e826b5fc7b3b9a49b80f2eaa372d50d605fe688c8273aa1713dffd90f"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr22.bim",
+   "size": 10452,
+   "sha256": "f8db63949f1df506c4263612f8471af96e375d8927032801c11947d748fd5bc6"
+  },
+  {
+   "name": "pop_EUR/genotypes/chr22.fam",
+   "size": 30000,
+   "sha256": "1ada92119c406778fec1231f91a3b10578d92dcc2666add3f44d16f51ac7de24"
+  },
+  {
+   "name": "pop_AFR/phenotypes/AFR_valid.dat",
+   "size": 74182,
+   "sha256": "5f72283c5904cf91aadd91b6fb021026218439b7ce4df54c8b42e3c813eae1a5"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+site_name: BridgePRS-1
+site_description: Original BridgePRS-1 tutorials, reference panels and command documentation.
+edit_uri: ""
+site_url: https://www.bridgeprs.net/bridgeprs-1/
+site_dir: docs2/bridgeprs-1
+repo_url: https://github.com/tadesouaiaia/BridgePRS-website
+site_author:  Tade Souaiaia
+nav:
+    - Home: index.md
+
+    - Requirements:
+        - System:              req_system.md
+        - Software:            req_software.md
+        - Mac Specific:        req_mac.md
+
+    - Quick start tutorial:
+        - Demo Run:        quikstart_demo.md
+        - Demo Result:     quikstart_result.md
+
+    - Guide:
+        - Background:           guide_background.md
+        - Pipeline Commands:    guide_commands.md
+        - Input Data:           guide_input.md
+        - Pipeline:             guide_pipeline.md
+        - Output Data:          guide_output.md
+        - All Options:          guide_options.md
+        - Use Cases:            guide_usecases.md
+        - All Arguments:        guide_args.md
+        - Customization:        guide_customization.md
+        - Auxiliary Tools:        guide_tools.md
+        - Using Bash:           guide_shell.md
+
+    - Misc:
+        - Frequently Asked Questions: misc_faq.md
+        - Direct Downloads:           misc_downloads.md
+        - Update Log:                 misc_log.md
+
+
+
+theme:
+    name: readthedocs
+    custom_dir: legacy-theme
+    highlightjs: false
+
+markdown_extensions:
+    - admonition
+    - attr_list
+    - pymdownx.details
+    - pymdownx.tabbed
+    - pymdownx.superfences
+    - pymdownx.highlight:
+        use_pygments: true
+        noclasses: true
+    - pymdownx.arithmatex:
+        generic: True
+    - pymdownx.betterem:
+        smart_enable: all
+    - pymdownx.caret
+
+
+extra_css:
+  - css/extra.css
+  - css/style.css
+
+
+extra_javascript:
+  - 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'
+  - javascripts/details.js
+

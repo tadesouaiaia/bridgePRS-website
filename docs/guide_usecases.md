@@ -7,24 +7,87 @@ In the two [toy-data examples](quikstart_demo.md) the target
 population was African (**AFR**) and the base population was European
 (**EUR**).  In these examples each population had a corresponding:
 
-- LD reference panel
 - GWAS summary statistics file  
-- Individual levels genotype data in plink binary format
-- Phenotype data 
+- LD reference panel (matching the GWAS Population)  
+- Individual level genotype data in plink binary format
+- Individual level phenotype data 
 
-Here we consider using BridgePRS in other scenarios with less
-available data.  In each of these examples the task is to create
-valid configuration files given the described scenario.
+Here we consider using BridgePRS in multiple scenarios where different 
+amounts of data are available. In each of these examples we will show how 
+to create valid configuration file(s) and run bridgePRS. 
 
-## Challenge 1: 
+## Use Case 1 (Demo): 
 
-I have access to genotype/phenotype data (<1000 samples, continuous
-phenotype) from a population in Central Africa (1,2).  I would like ot
-run PRS as accurately as possible, but my dataset is not large enough
-to conduct GWAS, however, I do have access to a moderately sized
+You have a small target GWAS (20,000 samples) from an African population and 
+large base GWAS (80,000 samples) from a European population.  You also have 
+indiviaul level genotype-phenotype data from both populations. 
+
+=== "Target Config File"
+
+    ```R
+    POP=
+    LDPOP=
+    LD_PATH=
+    SUMSTATS_PREFIX=
+    SUMSTATS_SUFFIX=
+    SUMSTATS_SIZE=
+    GENOTYPE_PREFIX=
+    PHENOTYPE_FILE=
+    VALIDATION_FILE=
+    ```
+
+=== "[Answer]"
+
+    ```R
+    POP=AFR
+    LDPOP=AFR 
+    LD_PATH=data/1000G_SAMPLE
+    LD_IDS=data/1000G_SAMPLE/AFR_IDs.txt
+    SUMSTATS_PREFIX=pop_AFR/sumstats/AFR.chr
+    SUMSTATS_SIZE=20000
+    SUMSTATS_SUFFIX=.glm.gz 
+    GENOTYPE_PREFIX=pop_AFR/genotypes/chr
+    PHENOTYPE_FILE=pop_AFR/phenotypes/AFR_test.dat  
+    VALIDATION_FILE=pop_AFR/phenotypes/AFR_valid.dat 
+    ```
+
+=== "Model Config FIle"
+
+    ```R
+    POP=
+    LDPOP=
+    LDPATH= 
+    SUMSTATS_FILE=
+    SUMSTATS_SUFFIX=
+    SUMSTATS_SIZE=
+    GENOTYPE_PREFIX=
+    PHENOTYPE_FILES=
+    ```
+
+=== "Answer"
+
+    ```R
+    POP=EUR
+    LDPOP=EUR
+    LD_PATH=data/1000G_SAMPLE
+    LD_IDS=data/1000G_SAMPLE/EUR_IDS.txt
+    SUMSTATS_PREFIX=pop_EUR/sumstats/EUR.chr
+    SUMSTATS_SIZE=80000
+    SUMSTATS_SUFFIX=.glm.linear.gz
+    GENOTYPE_PREFIX=pop_EUR/genotypes/chr
+    PHENOTYPE_FILE=pop_EUR/phenotypes/EUR_test.dat
+    ```
+
+
+## Use Case 2: 
+
+You access to genotype/phenotype data (<1000 samples, continuous
+phenotype) from a population in Central Africa (1,2).  you would like ot
+run PRS as accurately as possible, but your dataset is not large enough
+to conduct GWAS, however, you do have access to a moderately sized
 (25,000 samples) GWAS summary statistics from a West African
 population (3) and access to summary statistics from a GWAS of a large
-(500k) European population (4).  I also have access to the 1000G
+(500k) European population (4).  You also have access to the 1000G
 reference panels, how can I analyze my data?
  
 **Available Data:** 
@@ -57,6 +120,7 @@ Can you fill out the configuration files to carry this out?
     POP=CAF
     LDPOP=AFR 
     LD_PATH=data/1000G_SAMPLE
+    LD_IDS=data/1000G_SAMPLE/AFR_IDs.txt
     SUMSTATS_PREFIX=yoruba/sumstats/yoruba.chr 
     SUMSTATS_SUFFIX=.glm.gz 
     SUMSTATS_SIZE=25000
@@ -84,6 +148,7 @@ Can you fill out the configuration files to carry this out?
     POP=EUR
     LDPOP=EUR
     LD_PATH=data/1000G_SAMPLE
+    LD_IDS=data/1000G_SAMPLE/AFR_IDs.txt
     SUMSTATS_FILE=ukb/sumstats/ukb.sumstats.gz 
     SUMSTATS_SIZE=500000
     GENOTYPE_PREFIX=caf/genotypes/caf_genotype 
@@ -94,15 +159,15 @@ Can you fill out the configuration files to carry this out?
 
 
 
-## Challenge 2: 
+## Use Case 3: 
 
-I have access to GWAS summary statistics (1) and genotype/phenotype
+You have access to GWAS summary statistics (1) and genotype/phenotype
 (2,3) data (>2000 samples, binary phenotype) from a moderate sized
-population in Eastern Europe. I have reason to believe that this
+population in Eastern Europe. You have reason to believe that this
 population has unique LD structure and would like to incorporate this
-into my model. I also have GWAS (4) and genotype/phenotype data from
-the UKB biobank (5,6) that I wish to use to improve my results, how
-should I do this?
+into the model. You also have GWAS (4) and genotype/phenotype data from
+the UKB biobank (5,6) and wish to use to improve my results, how
+can you do this?
 
 1. ukr/sumstats/ukr.sumstats.out 
 2. ukr/genotypes/chr1.bed,bim,fam...chr22.bed,bin,fam, 

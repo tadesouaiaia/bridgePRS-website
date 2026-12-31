@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block site_name %}
+{{ super() }}
+<a href="{{ '../index.html'|url }}" style="display:block;padding:0.5rem;background:#0e4962;color:#fff;border-radius:3px">← BridgePRS-2 home</a>
+{% endblock %}
+{% block content %}
+<p style="border-bottom:1px solid #bacdd0;padding-bottom:.7rem;font-size:15px"><strong>BridgePRS-1 archive</strong> &nbsp;·&nbsp; <a href="{{ '../index.html'|url }}">Go to BridgePRS-2</a></p>
+{{ super() }}
+{% endblock %}

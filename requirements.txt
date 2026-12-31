@@ -1,0 +1,4 @@
+mkdocs==1.5.3
+# Only needed to rebuild the archived BridgePRS-1 pages.
+pymdown-extensions==10.3.1
+Pygments>=2.14,<3

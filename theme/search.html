@@ -1,0 +1,10 @@
+{% extends "main.html" %}
+{% block content %}
+<h1>Search BridgePRS-2</h1>
+<form role="search" class="wy-form" action="search.html">
+  <input name="q" id="search-query" type="search" aria-label="Search BridgePRS-2" placeholder="Search docs" autocomplete="off">
+</form>
+<div id="search-results" aria-live="polite"></div>
+<script src="search/pages.js"></script>
+<script src="assets/search.js"></script>
+{% endblock %}

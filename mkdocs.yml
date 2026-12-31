@@ -1,62 +1,53 @@
-site_name: BridgePRS 
-repo_url: https://github.com/tadesouaiaia/BridgePRS-website
-site_author:  Tade Souaiaia 
-nav:
-    - Home: index.md
-    
-    - Requirements:
-        - System:              req_system.md 
-        - Software:            req_software.md 
-        - Mac Specific:        req_mac.md
-
-    - Quick start tutorial:
-        - Demo Run:        quikstart_demo.md 
-        - Demo Result:     quikstart_result.md 
-
-    - Guide:
-        - Background:           guide_background.md
-        - Commands:             guide_commands.md 
-        - Input Data:           guide_input.md
-          #   - Pipeline:             guide_pipeline.md  
-        - Output Data:          guide_output.md 
-        - Use Cases:            guide_usecases.md 
-        - All Arguments:        guide_args.md
-        - Customization:        guide_customization.md 
-        - Using Bash:           guide_shell.md 
-
-    - Misc:
-        - Frequently Asked Questions: misc_faq.md
-        - Direct Downloads:           misc_downloads.md
-        - Update Log:                 misc_log.md
-
-
-
+site_name: BridgePRS-2
+site_url: https://www.bridgeprs.net/
+site_description: Build polygenic scores for one or more populations with BridgePRS-2. Download the software, try the tutorial and set up your analysis.
+repo_url: https://github.com/tadesouaiaia/bridgePRS-2
+edit_uri: ""
+docs_dir: docs2
+site_dir: site
+use_directory_urls: false
 theme:
-    name: readthedocs
-    highlightjs: false
-
-markdown_extensions:
-    - admonition
-    - attr_list
-    - pymdownx.details
-    - pymdownx.tabbed
-    - pymdownx.superfences
-    - pymdownx.highlight:
-        use_pygments: true
-        noclasses: true
-    - pymdownx.arithmatex:
-        generic: True
-    - pymdownx.betterem:
-        smart_enable: all
-    - pymdownx.caret
-
-
+  name: readthedocs
+  custom_dir: theme
+  highlightjs: false
+  search_index_only: true
+  navigation_depth: 2
+plugins:
+  - search
+hooks:
+  - scripts/search_data.py
+  - scripts/runner.py
 extra_css:
-  - css/extra.css
-  - css/style.css
-
-
+  - assets/style.css
 extra_javascript:
-  - 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'
-  - javascripts/details.js
-
+  - assets/site.js
+markdown_extensions:
+  - tables
+  - fenced_code
+  - attr_list
+  - toc
+nav:
+  - Home: index.md
+  - Requirements:
+      - System: requirements.md
+      - Software: downloads.md
+  - Quick start:
+      - Video tutorials: videos.md
+      - Demo run: demo.md
+      - Demo results: results.md
+  - Guide:
+      - Background: background.md
+      - Commands: guide.md
+      - Input data: inputs.md
+      - Pipeline: pipeline.md
+      - Output data: output.md
+      - Options: options.md
+      - Use cases: examples.md
+      - Custom LD panels: reference.md
+      - Tools: tools.md
+      - GUI: gui.md
+      - Interactive tutorial: tutorial.md
+      - Troubleshooting: troubleshooting.md
+  - Resources:
+      - LD reference panels: ld-panels.md
+      - BridgePRS-2-Web: web.md

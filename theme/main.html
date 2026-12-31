@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block site_nav %}
+{{ super() }}
+<ul>
+  <li class="toctree-l1"><a href="https://doi.org/10.1038/s41588-023-01583-9">Original paper</a></li>
+  <li class="toctree-l1"><a href="{{ config.repo_url }}/issues">Report an issue</a></li>
+  <li class="toctree-l1"><a href="{{ 'index.html#contact'|url }}">Contact</a></li>
+</ul>
+<p class="caption"><span class="caption-text">Previous version</span></p>
+<ul><li class="toctree-l1"><a href="{{ 'bridgeprs-1/index.html'|url }}">BridgePRS-1 website</a></li></ul>
+{% endblock %}
+
+{% block mobile_nav %}
+<button type="button" id="site-menu" data-toggle="wy-nav-top" aria-expanded="false"><span class="fa fa-bars" aria-hidden="true"></span> Menu</button>
+<a href="{{ nav.homepage.url|url }}">{{ config.site_name }}</a>
+{% endblock %}
+
+{% block content %}
+{% if page and page.is_homepage %}
+<p class="notice"><strong>BridgePRS-2 has been released.</strong> <a href="bridgeprs-1/index.html">Visit the original BridgePRS-1 website →</a></p>
+<h1 class="banner"><img src="assets/bridgeprs-2-river.png" alt="BridgePRS-2" height="724" width="2172" fetchpriority="high"></h1>
+{% endif %}
+{{ page.content }}
+{% endblock %}
