@@ -15,7 +15,7 @@
 
 ## Overview
 
-- BridgePRS-2 uses GWAS summary statistics and an LD reference panel for each population. See [System requirements](requirements.md) and [Download LD panels](ld-panels.md).
+- BridgePRS-2 uses downloadable [LD reference panels](ld-panels.md) and individual-level data or GWAS summary statistics. See [System requirements](requirements.md).
 - Follow the [Quick start](demo.md) to predict a simulated trait in an African ancestry sample using a European base GWAS. Compare your scores with the [demo results](results.md).
 - To analyse your own data, check the [input file formats](inputs.md) and see [examples](examples.md) for a single population, multiple base GWASs and reusable base models.
 
