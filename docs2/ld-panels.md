@@ -19,16 +19,3 @@ Choose HapMap variants or a panel based on minor allele frequency (MAF). The 5% 
 </details>
 
 Extract the archive and select the folder containing the chromosome files and population ID lists as the **LD reference folder** in the GUI. Choose **LD population** from the list of samples found in that folder. For a command-line run, set [`LD_PATH` and `LDPOP`](inputs.md#ld-reference-panel) in your config file.
-
-<details id="panel-picker" class="panel-help" hidden>
-<summary>Check my LD reference folder</summary>
-<p>Select the folder containing the ID lists. For the demo, choose <code>data/1000G_sample/</code>. Your browser checks file names and sizes locally.</p>
-<label for="panel-folder">LD reference folder</label>
-<input id="panel-folder" type="file" webkitdirectory multiple>
-<p id="panel-status" role="status"></p>
-<label for="panel-pop">LD population</label>
-<select id="panel-pop" disabled><option value="">Choose a population</option></select>
-<p>These settings assume the config file is one level above the LD folder, as in the demo.</p>
-<pre id="panel-config" hidden></pre>
-</details>
-<script src="assets/ld-panel.js" defer></script>

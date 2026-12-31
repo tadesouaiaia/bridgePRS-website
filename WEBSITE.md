@@ -1,6 +1,6 @@
 # BridgePRS-2 website
 
-Edit the new pages in `docs2/*.md`, the shared layouts in `theme/` and the browser code in `docs2/assets/`. The top-level CNAME and the one in `docs2/` specify www.bridgeprs.net.
+Edit the new pages in `docs2/*.md`, the shared layouts in `theme/` and the video player and other assets in `docs2/assets/`. The top-level CNAME and the one in `docs2/` specify www.bridgeprs.net.
 
 ## Preview
 
@@ -50,10 +50,6 @@ mkdocs gh-deploy --strict
 ```
 
 Keep `docs2/CNAME` set to `www.bridgeprs.net`. Check the homepage and the BridgePRS-1 link after the Pages deployment completes.
-
-## Online run
-
-GitHub Pages hosts static files. For this deployment the demo and web pages direct visitors to local runs and example results. The local `mkdocs serve` preview on the loopback interface uses `scripts/runner.py` and `server/bridge_web.py` to run BridgePRS-2. Set `BRIDGEPRS_EXECUTABLE` to the absolute path of a trusted BridgePRS-2 executable before starting the preview if it is outside `../server-bin/`. The public example inputs are identified by checksums in `server/manifest.json`. Use only the local preview for your own data.
 
 ## Video tutorials
 

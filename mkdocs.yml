@@ -16,7 +16,6 @@ plugins:
   - search
 hooks:
   - scripts/search_data.py
-  - scripts/runner.py
 extra_css:
   - assets/style.css
 extra_javascript:
@@ -50,4 +49,3 @@ nav:
       - Troubleshooting: troubleshooting.md
   - Resources:
       - LD reference panels: ld-panels.md
-      - BridgePRS-2-Web: web.md
