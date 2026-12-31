@@ -21,7 +21,7 @@ Choose where to save the run. The GUI suggests the next available folder, starti
 
 ## Check the target
 
-1. Confirm the population name, LD reference folder and LD population label. For the sample AFR study the label selects `AFR_IDs.txt` in `data/1000G_sample/`.
+1. Choose **LD reference folder**. For the demo, use `data/1000G_sample/`. The **LD population** menu lists **AFR**, **EAS** and **EUR**. Choose **AFR** for the target. The GUI selects a matching label automatically when you enter a study name.
 2. Choose the outcome and enter the number of people in the discovery GWAS. The AFR example has **20,000**.
 3. Choose the GWAS layout. For **Per chromosome**, select one numbered file and check the detected set. Selecting `AFR.chr1.glm.linear.gz` finds all 22 example files. For one genome-wide file, identify the chromosome column.
 4. Check **Column names** against the GWAS header. The example uses `ID`, `A1`, `REF`, `BETA` and `P`. The effect allele is the allele counted by the reported effect.

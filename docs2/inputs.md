@@ -41,6 +41,8 @@ The European base, `data/eur.config`, uses `POP=EUR`, `LDPOP=EUR`, an 80,000-per
 - `LD_PATH` is the folder containing the PLINK files `chr1.bed`, `chr1.bim`, `chr1.fam` and the equivalent files for the other autosomes.
 - `LDPOP` selects the reference sample list. For example, `LDPOP=AFR` uses `AFR_IDs.txt`. If omitted, the program uses `POP`.
 
+In the GUI, select the **LD reference folder**. The **LD population** menu lists the names found in its `*_IDs.txt` files. For example, `data/1000G_sample/` contains **AFR**, **EAS** and **EUR**.
+
 Two GWAS can share a panel. Give each its own `POP` and use the appropriate `LDPOP` for each. [Download a panel](ld-panels.md) or [prepare your own](reference.md).
 
 ## GWAS summary statistics

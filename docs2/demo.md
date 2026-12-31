@@ -27,7 +27,22 @@ Press **Enter** at each prompt. The [tutorial](tutorial.md) shows how to fit the
 ./bridgePRS-2 gui
 ```
 
-Choose **Full Cross-Ancestry Pipeline**, keep the prefilled AFR and EUR files and click **Next** through the [settings](gui.md). Choose **Review Settings and Run**, then **Run in Terminal**. Look in `output-1/results/` for the first run.
+Choose **Full Cross-Ancestry Pipeline** and keep the example files. The **LD reference folder** is `data/1000G_sample/`. Under **LD population** you’ll see **AFR**, **EAS** and **EUR**. Keep **AFR** for the target and **EUR** for the base.
+
+Click **Next** through the [settings](gui.md). Choose **Review Settings and Run**, then **Run in Terminal**. Look in `output-1/results/` for the first run.
+
+<details id="panel-picker" class="panel-help" hidden>
+<summary>Check my LD reference folder</summary>
+<p>Select the folder containing the ID lists. For the demo, choose <code>data/1000G_sample/</code>. Your browser checks file names and sizes locally.</p>
+<label for="panel-folder">LD reference folder</label>
+<input id="panel-folder" type="file" webkitdirectory multiple>
+<p id="panel-status" role="status"></p>
+<label for="panel-pop">LD population</label>
+<select id="panel-pop" disabled><option value="">Choose a population</option></select>
+<p>These settings assume the config file is one level above the LD folder, as in the demo.</p>
+<pre id="panel-config" hidden></pre>
+</details>
+<script src="assets/ld-panel.js" defer></script>
 
 ## Run online
 

@@ -3,33 +3,44 @@
   const el = id => document.getElementById(id);
   const video = el('film'), books = window.bridgeTours;
   const synth = window.speechSynthesis;
-  const voice = el('voices'), enabled = el('narrate'), pace = el('pace');
+  const enabled = el('narrate');
   const note = el('voice-note');
   const speech = !!(synth && window.SpeechSynthesisUtterance);
-  let current, index = -1, spoken = -1, generation = 0, available = [];
+  let current, index = -1, spoken = -1, generation = 0, narrator = null;
   const stop = () => {
     ++generation;
     if (speech) synth.cancel();
     spoken = -1;
   };
-  const selectVoice = () => {
-    const selected = voice.value;
-    const british = v => /^en[-_]GB\b/i.test(v.lang);
-    const preferred = v => british(v) && /\b(male|daniel|george|ryan|arthur|oliver|thomas|alfie|brian|en-gb-x-gbd-local)\b/i.test(v.name);
-    const rank = v => preferred(v) ? 0 : british(v) ? 1 : 2;
-    available = synth.getVoices().filter(v => /^en\b|^en_/i.test(v.lang))
-      .sort((a,b) => rank(a)-rank(b) || a.name.localeCompare(b.name));
-    voice.replaceChildren();
-    for (const v of available) voice.append(new Option(v.name+' ('+v.lang+')',v.voiceURI));
-    if (voice.dataset.chosen && available.some(v => v.voiceURI === selected)) voice.value = selected;
-    if (!available.length) voice.append(new Option('Browser default',''));
-    voice.disabled = !available.length;
+  // Prefer natural UK voices, then use the available British voice names
+  // to break ties. The browser API has no gender or quality fields.
+  const rank = v => {
+    const natural = /natural|neural|premium|enhanced|google uk english/i.test(v.name);
+    const male = /\b(male|ryan|thomas|arthur|oliver|alfie|brian|george|daniel|jamie|en-gb-x-gbd-local)\b/i.test(v.name);
+    return (natural ? 2 : 0) + (male ? 1 : 0);
   };
+  function selectVoice() {
+    narrator = synth.getVoices()
+      .filter(v => /^en[-_]GB\b/i.test(v.lang) && !/espeak|mbrola|festival/i.test(v.name))
+      .sort((a,b) => rank(b)-rank(a) || a.name.localeCompare(b.name))[0];
+    el('settings').hidden = !narrator;
+    if (!narrator) {
+      stop();
+      note.textContent = 'Captions are on. British English narration is unavailable in this browser.';
+    } else if (enabled.checked) {
+      note.textContent = '';
+      if (current) sync();
+    }
+  }
   if (speech) {
     selectVoice();
     synth.addEventListener('voiceschanged',selectVoice);
-    el('settings').hidden = false;
   } else note.textContent = 'Captions are on. This browser has no speech support.';
+  function spokenText(text) {
+    return text.replace(/\bLD_PATH\b/g,'L D path').replace(/\bLDPOP\b/g,'L D pop')
+      .replace(/\b(PDF|LD|AFR|EAS|EUR|REF)\b/g, word=>word.split('').join(' '))
+      .replace(/\bA1\b/g,'A one');
+  }
   function sync() {
     const cues = current.cues;
     let i = 0;
@@ -41,19 +52,18 @@
         else li.removeAttribute('aria-current');
       });
     }
-    if (!speech || !enabled.checked || video.paused || video.seeking || spoken === i) return;
+    if (!narrator || !enabled.checked || video.paused || video.seeking || spoken === i) return;
     stop();
     spoken = i;
     const id = generation;
-    const phrase = new window.SpeechSynthesisUtterance(cues[i].text.replace(/\bPDF\b/g,'P D F').replace(/\bA1\b/g,'A one'));
-    const v = available.find(v => v.voiceURI === voice.value);
-    if (v) phrase.voice = v;
-    phrase.lang = v ? v.lang : 'en-GB';
-    phrase.rate = Number(pace.value) * video.playbackRate;
+    const phrase = new window.SpeechSynthesisUtterance(spokenText(cues[i].text));
+    phrase.voice = narrator;
+    phrase.lang = 'en-GB';
+    phrase.rate = 0.92 * video.playbackRate;
     phrase.onerror = () => {
       if (generation === id) {
         enabled.checked = false;
-        note.textContent = 'This voice could not play. Choose a different voice or follow the captions.';
+        note.textContent = 'Narration could not play. Captions are on.';
       }
     };
     synth.speak(phrase);
@@ -92,22 +102,10 @@
   }
   for (const event of ['playing','timeupdate','seeked']) video.addEventListener(event,sync);
   for (const event of ['pause','ended','seeking','waiting']) video.addEventListener(event,stop);
-  for (const control of [voice,pace,enabled]) control.onchange = () => {
-    if (control===voice) {voice.dataset.chosen = "yes";enabled.checked = true;}
-    note.textContent = ''; stop(); sync();
-  };
-  el('preview-voice').onclick = () => {
-    video.pause();
-    stop();
-    const id = generation;
+  enabled.onchange = () => {
     note.textContent = '';
-    const phrase = new window.SpeechSynthesisUtterance('Welcome to Bridge P R S two. We will begin with the example data.');
-    const v = available.find(v => v.voiceURI === voice.value);
-    if (v) phrase.voice = v;
-    phrase.lang = v ? v.lang : 'en-GB';
-    phrase.rate = Number(pace.value);
-    phrase.onerror = () => {if (id===generation) note.textContent='This voice is unavailable. Choose a different voice.';};
-    synth.speak(phrase);
+    stop();
+    sync();
   };
   window.addEventListener('pagehide',stop);
   window.addEventListener('hashchange',load);

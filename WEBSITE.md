@@ -57,6 +57,6 @@ GitHub Pages hosts static files. For this deployment the demo and web pages dire
 
 ## Video tutorials
 
-Each link under Watch a video tutorial leads to its own video on `videos.html`. The files in `docs2/assets/tour-*.webm` are captioned VP9 video. Narration comes from the browser speech synthesis API during playback. The player prefers a recognised British male voice and uses 0.85 times normal speed by default. Availability varies by browser. The standalone downloads have captions only.
+Each link under Video Tutorials leads to its own video on `videos.html`. The files in `docs2/assets/tour-*.webm` are captioned VP9 video. Narration comes from the browser speech synthesis API during playback. The player uses British English at 0.92 times normal speed. It prioritises natural or enhanced voices, preferring a male voice within each tier. If no suitable voice is available the video plays with captions. The standalone downloads have captions only.
 
 The GUI sequence is reconstructed from the Linux Tk widget definitions and values emitted by the program. Terminal sequences use excerpts from the actual example logs. The rendering tools and verification record are in `../checks/videos/`. The original walkthrough and earlier artwork are preserved in `../old/`.

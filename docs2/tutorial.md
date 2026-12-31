@@ -12,7 +12,7 @@ On Windows, use `.\bridgePRS-2.exe tutorial` in PowerShell. Press **Enter** at e
 
 Keep the African (AFR) target and European (EUR) base. The **target** is the study you want to predict in. The **base** contributes information about the same trait from another study.
 
-Choose **1** to inspect `data/eur.config` or **2** to inspect `data/afr.config`. The tutorial explains each setting. Press **Enter** to continue.
+Choose **1** to inspect `data/eur.config` or **2** to inspect `data/afr.config`. Next to `LD_PATH`, the tutorial lists the populations it finds in the reference folder. For the target, `LDPOP=AFR` selects `AFR_IDs.txt`. Press **Enter** to continue.
 
 ## 2. Tune the base
 
