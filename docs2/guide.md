@@ -62,13 +62,18 @@ To add the EUR model, give its saved `base-model.config` to `--model`.
 ./bridgePRS-2 pipeline target data/afr.config --model tests/eur/base-model.config -o tests/afr
 ```
 
-## Choosing tuning data
+## Selecting Tuning Data
 
-BridgePRS-2 can tune a model using individual-level data (`--tuneData indiv`) or GWAS summary statistics (`--tuneData sumstats`).
+BridgePRS-2 can perform tuning using individual-level genotype and phenotype data (`--tuneData indiv`) or GWAS summary statistics (`--tuneData sumstats`).
 
-With `--tuneData auto` (the default), BridgePRS-2 uses individual-level data when a population’s config lists both genotypes and tuning phenotypes. Otherwise, it uses GWAS summary statistics. Validation phenotypes are reserved for measuring prediction accuracy.
+By default (`--tuneData auto`), BridgePRS-2 uses individual-level data when available. It checks each population separately and uses GWAS summary statistics if either genotypes or tuning phenotypes are missing.
 
-The program makes this choice separately for each population. For example, you can [tune the EUR base with summary statistics and the AFR target with individual-level data](examples.md#different-tuning-data-for-base-and-target) using `--baseTuneData sumstats --targetTuneData indiv`.
+To use [different tuning data for the base and target](examples.md#different-tuning-data-for-base-and-target), set `--baseTuneData` and `--targetTuneData` separately. This example uses GWAS summary statistics for the EUR base and individual-level data for the AFR target.
+
+```sh
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --baseTuneData sumstats --targetTuneData indiv
+```
 
 ## Estimating SNP effects
 
