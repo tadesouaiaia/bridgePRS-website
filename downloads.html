@@ -151,7 +151,7 @@
 <pre><code class="language-sh">make -C src -j2
 ./bridgePRS-2 --version
 </code></pre>
-<p>The <a href="gui.html">GUI</a> uses Tk on these platforms. Run <code>command -v wish</code> to check for it. On Ubuntu you can install it with <code>sudo apt install tk</code>.</p>
+<p>The <a href="gui.html">GUI</a> uses AppKit on macOS. On Linux the desktop command loads GTK 3 (<code>libgtk-3.so.0</code>). On Ubuntu 24.04 you can install the runtime with <code>sudo apt install libgtk-3-0t64</code>.</p>
 <h2 id="windows">Windows</h2>
 <p>Use a MinGW-w64 shell with GNU Make, GCC and G++.</p>
 <pre><code class="language-sh">make -C src -j2 CC=gcc CXX=g++ PROGRAM=../bridgePRS-2.exe

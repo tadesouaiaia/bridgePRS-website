@@ -83,7 +83,7 @@
     el('download').href = video.src = 'assets/'+current.file;
     el('reading').href = key === 'config' ? 'guide.html#prepare-one-config-per-study' : key+'.html';
     el('source-note').textContent = key === 'gui' ?
-      'The GUI is reconstructed from the Linux program’s Tk controls and example settings. Appearance varies by operating system.' :
+      'This walkthrough shows an earlier version of the Linux window. Button styles and spacing vary by platform.' :
       'This walkthrough uses the supplied example files. Pause at any step to copy a command from the written guide.';
     el('chapters').replaceChildren();
     for (const cue of current.cues) {
