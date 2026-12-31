@@ -20,9 +20,9 @@ For questions about the methodology, this website, or our manuscript, please con
 <section class="first" id="walkthrough">
 <h2><u>Video Tutorials:</u></h2>
 <ul>
-<li><a href="videos.html#gui">Run BridgePRS-2 using the GUI</a> (2:27)</li>
-<li><a href="videos.html#tutorial">Follow the command-line tutorial</a> (1:45)</li>
-<li><a href="videos.html#config">Build config files and run BridgePRS-2 from the command line</a> (1:59)</li>
+<li><a href="videos.html#gui">Graphical Interface: Demo</a> (2:28)</li>
+<li><a href="videos.html#tutorial">Command Line: Interactive Tutorial</a> (1:45)</li>
+<li><a href="videos.html#config">Command Line: Example Run</a> (1:10)</li>
 </ul>
 </section>
 <section class="first">

@@ -81,9 +81,9 @@
     video.poster = 'assets/tour-'+key+'.png';
     video.setAttribute('aria-label',current.name);
     el('download').href = video.src = 'assets/'+current.file;
-    el('reading').href = key === 'config' ? 'guide.html#prepare-one-config-per-study' : key+'.html';
+    el('reading').href = key === 'config' ? 'demo.html#command-line' : key+'.html';
     el('source-note').textContent = key === 'gui' ?
-      'This walkthrough shows an earlier version of the Linux window. Button styles and spacing vary by platform.' :
+      'This demo illustrates the Linux layout. The PDF shown here comes from the example run.' :
       'This walkthrough uses the supplied example files. Pause at any step to copy a command from the written guide.';
     el('chapters').replaceChildren();
     for (const cue of current.cues) {

@@ -29,7 +29,7 @@ Press **Enter** at each prompt. The [tutorial](tutorial.md) shows how to fit the
 
 Choose **Full Cross-Ancestry Pipeline** and keep the example files. The **LD reference folder** is `data/1000G_sample/`. Under **LD population** you’ll see **AFR**, **EAS** and **EUR**. Keep **AFR** for the target and **EUR** for the base.
 
-Click **Next** through the [settings](gui.md). Choose **Review Settings and Run**, then **Run in Terminal**. Look in `output-1/results/` for the first run.
+Click **Next** through the [settings](gui.md). Choose **Review Settings and Run**, then **Run**. The **Completed** window shows the report. The first run saves it in `output-1/results/plots/BridgePRS_plots.pdf`.
 
 <details id="panel-picker" class="panel-help" hidden>
 <summary>Check my LD reference folder</summary>

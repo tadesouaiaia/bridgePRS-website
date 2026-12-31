@@ -1,8 +1,8 @@
 window.bridgeTours = {
   "gui": {
-    "name": "Graphical interface",
+    "name": "Graphical Interface: Demo",
     "file": "tour-gui.webm",
-    "seconds": 147.0,
+    "seconds": 148.0,
     "cues": [
       {
         "start": 0.0,
@@ -67,22 +67,22 @@ window.bridgeTours = {
       {
         "start": 115.0,
         "title": "Run the analysis",
-        "text": "Select Run in Terminal. The program saves both configuration files and starts the analysis."
+        "text": "Select Run. The program saves the configs and shows progress in the window and the terminal."
       },
       {
-        "start": 124.0,
-        "title": "Read the output",
-        "text": "The final lines tell you where to find the fitted weights and scores. Use the plot command to make the report."
+        "start": 125.0,
+        "title": "Read the results",
+        "text": "These lines give the paths to your fitted weights and scores. BridgePRS creates a PDF before the run finishes."
       },
       {
         "start": 137.0,
-        "title": "Create the report",
-        "text": "Run the printed command. Open the PDF in the plots folder inside your results directory."
+        "title": "View the report",
+        "text": "The Completed window shows where the results are saved. The report includes the validation scores and both GWAS."
       }
     ]
   },
   "tutorial": {
-    "name": "Command-line tutorial",
+    "name": "Command Line: Interactive Tutorial",
     "file": "tour-tutorial.webm",
     "seconds": 105.0,
     "cues": [
@@ -139,64 +139,39 @@ window.bridgeTours = {
     ]
   },
   "config": {
-    "name": "Config files and commands",
+    "name": "Command Line: Example Run",
     "file": "tour-config.webm",
-    "seconds": 119.0,
+    "seconds": 70.0,
     "cues": [
       {
         "start": 0.0,
-        "title": "Create working copies",
-        "text": "Start with two copies of the example files. Keep them in the data folder so that relative paths still work."
+        "title": "Run the example",
+        "text": "In the extracted folder, run the pipeline with the supplied African target first and the European base second."
       },
       {
-        "start": 12.0,
-        "title": "Set the study and reference",
-        "text": "Set LD_PATH to the reference folder. Setting LDPOP to AFR selects the African sample list in that folder."
+        "start": 11.0,
+        "title": "Check the studies",
+        "text": "The two configs point to the supplied GWAS and reference files. The target study includes a separate validation sample."
       },
       {
         "start": 23.0,
-        "title": "Locate the summary statistics",
-        "text": "The chromosome number goes between the prefix and suffix. Set the discovery sample size for this study."
+        "title": "Follow the analysis",
+        "text": "BridgePRS fits the base and target models, updates the target with the base prior and combines the scores."
       },
       {
         "start": 34.0,
-        "title": "Set the optional inputs",
-        "text": "Add the genotype prefix and separate tuning and validation files. These paths are relative to the configuration file."
+        "title": "Read the results",
+        "text": "The paths point to the fitted weights and scores. The score explains about five and a half percent of the variation in this example."
       },
       {
-        "start": 45.0,
-        "title": "Map column names",
-        "text": "Match the names in the header. The effect allele is A1, the other allele is REF. Save the target file."
+        "start": 48.0,
+        "title": "Make the PDF",
+        "text": "Give the plot command the same output folder you used in the first step."
       },
       {
         "start": 57.0,
-        "title": "Prepare the base",
-        "text": "Edit the base file in the same way. Use the European paths and sample size. This example saves validation for the target."
-      },
-      {
-        "start": 70.0,
-        "title": "Check the inputs",
-        "text": "List the target first and the base second. Run a full input check before fitting the model."
-      },
-      {
-        "start": 81.0,
-        "title": "Read the checks",
-        "text": "Confirm that both studies passed. Check the chromosome range and the phenotype name before continuing."
-      },
-      {
-        "start": 91.0,
-        "title": "Run the pipeline",
-        "text": "Keep the same order. Run the full pipeline in a fresh output directory."
-      },
-      {
-        "start": 100.0,
-        "title": "Read the results",
-        "text": "These files contain the fitted weights and individual scores. The adjusted R squared describes the validation sample."
-      },
-      {
-        "start": 111.0,
-        "title": "Make the PDF",
-        "text": "Run the plotting command and open the report in the plots directory."
+        "title": "View the report",
+        "text": "The bars compare the stages. The scatterplot shows the final score and measured outcome for each person in the validation sample."
       }
     ]
   }

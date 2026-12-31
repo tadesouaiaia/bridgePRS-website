@@ -43,13 +43,9 @@ Choose **Continuous shrinkage (CS)** to fit SNP effects from GWAS summaries and 
 
 Choose **Review Settings and Run**. Check the config paths and the command shown as you edit them.
 
-- **Save Config Files Exit** writes the configs and `command.txt` for later use.
-- **Run in Terminal** saves the files and starts the analysis. 
+- **Save Config Files and Exit** writes the configs and `command.txt` for later use.
+- **Run** saves the files and shows progress in the GUI and terminal.
 
-For the first run in the default folder, make the report with
+When the analysis finishes, **Completed** shows the results folder and PDF report. On Windows and on Linux desktops without an embedded PDF viewer, the report opens in the default PDF application.
 
-```sh
-./bridgePRS-2 tools plot output-1/results
-```
-
-Open `output-1/results/plots/BridgePRS_plots.pdf`. [See the example scores and weights](results.md).
+The first run saves the report in `output-1/results/plots/BridgePRS_plots.pdf`. [See the example scores and weights](results.md).
