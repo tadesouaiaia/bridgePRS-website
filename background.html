@@ -62,15 +62,11 @@
               <ul class="current">
                   <li class="toctree-l1 current"><a class="reference internal current" href="background.html">Background</a>
     <ul class="current">
-    <li class="toctree-l2"><a class="reference internal" href="#from-a-gwas-to-a-polygenic-score">From a GWAS to a polygenic score</a>
+    <li class="toctree-l2"><a class="reference internal" href="#gwas-summary-statistics">GWAS summary statistics</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#why-combine-populations">Why combine populations?</a>
+    <li class="toctree-l2"><a class="reference internal" href="#prs-basics">PRS basics</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#bayesian-ridge-regression">Bayesian ridge regression</a>
-    </li>
-    <li class="toctree-l2"><a class="reference internal" href="#continuous-shrinkage">Continuous shrinkage</a>
-    </li>
-    <li class="toctree-l2"><a class="reference internal" href="#how-to-assess-a-score">How to assess a score</a>
+    <li class="toctree-l2"><a class="reference internal" href="#cross-population-analysis">Cross-population analysis</a>
     </li>
     </ul>
                   </li>
@@ -247,51 +243,87 @@
 </svg>
 
 <h1 id="background">Background</h1>
-<p>Suppose you have a genome-wide association study (GWAS) of a trait in 20,000 people of African ancestry and a larger study of the same trait in 80,000 people of European ancestry. How much does the larger study help you predict the trait in people of African ancestry?</p>
-<p>In the <a href="demo.html">demo</a>, the African ancestry study is the <strong>target</strong> and the European ancestry study is the <strong>base</strong>. The target is always the population in which you want to make predictions. You can use the target alone or add up to three independent base GWAS.</p>
-<h2 id="from-a-gwas-to-a-polygenic-score">From a GWAS to a polygenic score</h2>
-<p>A GWAS estimates the association between each variant and the trait. Here is the first SNP in the AFR example, with values rounded.</p>
+<p>BridgePRS was developed to improve polygenic risk score (PRS) prediction in populations under-represented in genome-wide association studies (GWAS). It combines a GWAS from the population of interest (the <strong>target</strong>) with a more powerful GWAS of the same trait from another population (the <strong>base</strong>).</p>
+<p>In the <a href="demo.html">BridgePRS-2 demo</a>, the target GWAS includes 20,000 people of African ancestry and the base GWAS includes 80,000 people of European ancestry.</p>
+<h2 id="gwas-summary-statistics">GWAS summary statistics</h2>
+<p>A GWAS tests the association between each genetic variant and a trait. For an introduction to GWAS, see <a href="https://www.ncbi.nlm.nih.gov/pubmed/29484742">this review</a>.</p>
+<ul>
+<li>For a continuous trait such as height, the effect size (BETA) estimates the change in the trait per copy of the effect allele.</li>
+<li>For a binary trait such as disease status, a logistic GWAS usually reports an odds ratio or a log odds ratio.</li>
+<li>The P value tests the null hypothesis of no association at that SNP.</li>
+</ul>
+<p>The first three SNPs in the African ancestry example are shown below, with selected columns and rounded values.</p>
 <table>
 <thead>
 <tr>
-<th>SNP</th>
-<th>Effect allele</th>
-<th>Other allele</th>
-<th style="text-align: right;">Effect</th>
-<th style="text-align: right;">Standard error</th>
-<th style="text-align: right;">P value</th>
+<th>CHROM</th>
+<th>ID</th>
+<th>REF</th>
+<th>A1</th>
+<th style="text-align: right;">A1_FREQ</th>
+<th style="text-align: right;">OBS_CT</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: right;">BETA</th>
+<th style="text-align: right;">P</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>1</td>
 <td>rs9442373</td>
-<td>C</td>
 <td>A</td>
-<td style="text-align: right;">0.00378</td>
+<td>C</td>
+<td style="text-align: right;">0.521</td>
+<td style="text-align: right;">20000</td>
 <td style="text-align: right;">0.0100</td>
+<td style="text-align: right;">0.00378</td>
 <td style="text-align: right;">0.706</td>
+</tr>
+<tr>
+<td>1</td>
+<td>rs1739855</td>
+<td>C</td>
+<td>T</td>
+<td style="text-align: right;">0.175</td>
+<td style="text-align: right;">20000</td>
+<td style="text-align: right;">0.0132</td>
+<td style="text-align: right;">−0.02496</td>
+<td style="text-align: right;">0.0583</td>
+</tr>
+<tr>
+<td>1</td>
+<td>rs16824588</td>
+<td>C</td>
+<td>T</td>
+<td style="text-align: right;">0.575</td>
+<td style="text-align: right;">20000</td>
+<td style="text-align: right;">0.0100</td>
+<td style="text-align: right;">−0.00256</td>
+<td style="text-align: right;">0.798</td>
 </tr>
 </tbody>
 </table>
-<p>For a quantitative trait, the effect estimates the change in the trait per copy of the effect allele. For a binary trait, a logistic GWAS can report an odds ratio or its logarithm. See <a href="inputs.html#gwas-summary-statistics">GWAS columns</a> for the corresponding settings.</p>
-<p>Nearby variants often occur together. This correlation, called <strong>linkage disequilibrium</strong> (LD), means that several associations may reflect the same underlying signal. BridgePRS-2 uses an LD reference panel to estimate SNP weights that account for correlations between variants.</p>
-<p>To calculate a person's <strong>polygenic risk score</strong> (PRS), multiply the count of each effect allele by its fitted weight and add the contributions. A person with two copies of C at rs9442373 contributes twice the fitted weight for C at that position.</p>
-<h2 id="why-combine-populations">Why combine populations?</h2>
-<p>A SNP may tag a causal variant closely in one ancestry and poorly in another. Allele frequencies and effect sizes can also differ. Using the target GWAS and a reference panel that represents the target lets BridgePRS-2 account for some of these differences.</p>
-<h2 id="bayesian-ridge-regression">Bayesian ridge regression</h2>
-<p>The original <a href="https://doi.org/10.1038/s41588-023-01583-9">BridgePRS paper</a> describes how to use an estimate from the base as a prior for the target. BridgePRS-2 uses Bayesian ridge regression (RR) by default.</p>
+<p>Here A1 is the effect allele and A1_FREQ is its frequency. OBS_CT is the sample size and SE is the standard error of BETA. See <a href="inputs.html#gwas-summary-statistics">Input data</a> for the file formats and column names.</p>
+<h2 id="prs-basics">PRS basics</h2>
 <ul>
-<li><strong>Stage 1</strong> estimates effects from the target GWAS alone.</li>
-<li><strong>Stage 2</strong> updates a base prior with evidence from the target GWAS. With several bases, each contributes its own set of candidate scores.</li>
-<li><strong>Stages 1 + 2</strong> fits a combination of both sets of candidates.</li>
+<li>A polygenic score is a weighted sum of the number of effect alleles an individual carries at each SNP.</li>
+<li>PRS methods differ in how they select SNPs and estimate their weights. Nearby SNPs are often correlated through linkage disequilibrium (LD). BridgePRS uses <a href="ld-panels.html">LD reference panels</a> to account for these correlations.</li>
+<li>The original BridgePRS uses individual genotypes and phenotypes to tune the model. <strong>BridgePRS-2 also supports tuning with GWAS summary statistics and reference LD alone.</strong> The base and target can use different tuning data.</li>
+<li>To assess predictive accuracy, apply the score to individuals who took no part in the GWAS or tuning. For continuous traits, the <a href="results.html">demo results</a> show how much variation in the trait the score explains. For binary traits, BridgePRS-2 also reports the area under the ROC curve (AUC).</li>
 </ul>
-<p>With individual tuning data, the final score weights the three predictions according to their cross-validation performance. With GWAS summaries alone, BridgePRS-2 uses simulated partitions to fit and combine scores. See <a href="pipeline.html">how tuning works</a>.</p>
-<h2 id="continuous-shrinkage">Continuous shrinkage</h2>
-<p>Continuous shrinkage (CS) allows different amounts of shrinkage at different SNPs. For several GWAS, the model shares SNP-specific shrinkage while using each study's own LD. The optional <code>--crossCorrs</code> flag lets it estimate correlations between the studies' effects.</p>
-<p>CS fits effects from summary statistics. Individual genotypes and phenotypes can be used to evaluate the resulting score. To tune the target with individual records, choose RR.</p>
-<h2 id="how-to-assess-a-score">How to assess a score</h2>
-<p>Reserve participants who took no part in discovery or tuning. For a continuous trait, compare predicted scores with measured values using Pearson correlation or R². For a binary trait, use the area under the ROC curve (AUC) to assess how well the score ranks cases above controls.</p>
-<p><a href="results.html">Compare the demo predictions</a> or <a href="guide.html">choose a command</a>.</p>
+<h2 id="cross-population-analysis">Cross-population analysis</h2>
+<h3 id="the-prs-portability-problem">The PRS portability problem</h3>
+<p>A PRS estimated in one population often predicts less accurately in another. For example, a SNP that tags a causal variant closely in Europeans may be a poor marker for the same variant in a population of African ancestry.</p>
+<p>With a single-population method, a researcher may have to choose between a small GWAS in the target population and a much larger GWAS in another population.</p>
+<h3 id="the-bridgeprs-solution">The BridgePRS solution</h3>
+<p>BridgePRS uses both GWAS. <a href="https://www.nature.com/articles/s41588-023-01583-9/figures/1">Figure 1 of the original Nature Genetics paper</a> illustrates the three models used in the individually tuned Bayesian ridge regression analysis.</p>
+<ul>
+<li><strong>M1 (Stage 2)</strong> uses SNP effects estimated in the base population as prior information. The target GWAS updates these estimates.</li>
+<li><strong>M2 (Stage 1)</strong> estimates SNP effects using the target GWAS alone, with prior distributions centred on zero.</li>
+<li><strong>M3 (Stages 1 + 2)</strong> combines the candidate scores from M1 and M2 using ridge regression.</li>
+</ul>
+<p>How much the base GWAS contributes depends on the trait and the populations. With individual-level tuning, BridgePRS weights the predictions from the three models according to their cross-validation performance in the target tuning sample. The final score is labelled <strong>Weighted</strong> in the results.</p>
+<p>BridgePRS-2 can incorporate up to three base GWAS. It can also estimate correlations between SNP effects across populations. See <a href="pipeline.html">Pipeline</a> for the estimation and tuning procedures.</p>
 
             </div>
           </div><footer>

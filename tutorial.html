@@ -262,23 +262,22 @@
 <p>Choose <strong>1</strong> to inspect <code>data/eur.config</code> or <strong>2</strong> to inspect <code>data/afr.config</code>. Next to <code>LD_PATH</code>, the tutorial lists the populations it finds in the reference folder. For the target, <code>LDPOP=AFR</code> selects <code>AFR_IDs.txt</code>. Press <strong>Enter</strong> to continue.</p>
 <h2 id="2-tune-the-base">2. Tune the base</h2>
 <p>Choose <strong>Individual-level</strong>. BridgePRS-2 shows the command first. Press <strong>Enter</strong> to run it.</p>
-<pre><code class="language-sh">./bridgePRS-2 pipeline base data/eur.config --tuneData indiv --out tests/demo/base
+<pre><code class="language-sh">./bridgePRS-2 pipeline base data/eur.config --tuneData indiv --out tests/out/base
 </code></pre>
 <p>The saved <code>base-model.config</code> points to files in the base folder. Keep them together to reuse the model with another target.</p>
 <h2 id="3-score-the-target">3. Score the target</h2>
-<p>Keep <strong>Bayesian ridge regression (RR)</strong> and <strong>Individual-level</strong> tuning. Accept the default for cross-population effect correlations and press <strong>Enter</strong> to run.</p>
+<p>Keep <strong>Bayesian ridge regression</strong> and <strong>Individual-level</strong> tuning. Accept the default for cross-population effect correlations and press <strong>Enter</strong> to run.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline target data/afr.config \
-    --model tests/demo/base/base-model.config \
-    --tuneData indiv --estimator rr --out tests/demo/target
+    --model tests/out/base/base-model.config \
+    --tuneData indiv --out tests/out/results
 </code></pre>
-<p>The tutorial evaluates the score in a separate validation sample and creates a one-page report. Open <code>tests/demo/BridgePRS-2_run.pdf</code>. For a second run, look in <code>tests/demo-1/</code>.</p>
+<p>The tutorial evaluates the score in a separate validation sample and creates a one-page report. Open <code>tests/out/BridgePRS-2_run.pdf</code>. For a second run, look in <code>tests/out-1/</code>.</p>
 <p><a href="assets/BridgePRS-2_run.pdf">Open the sample PDF</a> · <a href="results.html">Read the results</a></p>
 <h2 id="run-both-stages-together">Run both stages together</h2>
-<p>Run both stages in a fresh output directory with one command.</p>
-<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
-    --baseTuneData indiv --targetTuneData indiv --estimator rr -o tests/go
+<p>To repeat the demo with the default settings, type</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config
 </code></pre>
-<p>The pipeline saves the report in <code>tests/go/plots/BridgePRS_plots.pdf</code>.</p>
+<p>The report is saved as <code>BridgePRS-2_run.pdf</code> in the next available run folder.</p>
 <p>For your own data, <a href="gui.html">open the GUI</a> or <a href="guide.html">adapt the configuration files</a>.</p>
 
             </div>

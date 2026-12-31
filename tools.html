@@ -86,6 +86,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#other-commands">Other commands</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#debugging-and-testing">Debugging and testing</a>
+    </li>
     </ul>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="gui.html">GUI</a>
@@ -266,14 +268,14 @@
 <h2 id="score-another-sample">Score another sample</h2>
 <p>Use the fitted SNP weights from the <a href="tutorial.html">tutorial</a>. This example scores all participants in the AFR genotype files.</p>
 <pre><code class="language-sh">./bridgePRS-2 call evaluate \
-    --weights tests/demo/target/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
+    --weights tests/out/results/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
     --column effect --bfile data/pop_AFR/genotypes/chr \
     --out scores.dat
 </code></pre>
 <p><code>--bfile</code> is the path up to the chromosome number. Each chromosome needs matching <code>.bed</code>, <code>.bim</code> and <code>.fam</code> files. The output has two columns, <code>IID</code> and <code>PRS</code>.</p>
 <p>For a quantitative trait, supply independent validation phenotypes to score just those participants and calculate Pearson r and adjusted R².</p>
 <pre><code class="language-sh">./bridgePRS-2 call evaluate \
-    --weights tests/demo/target/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
+    --weights tests/out/results/prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat \
     --column effect --bfile data/pop_AFR/genotypes/chr \
     --pheno data/pop_AFR/phenotypes/AFR_valid.dat --phenotype y \
     --out validation.dat
@@ -308,13 +310,11 @@
 <td><code>tools reformat-sumstats</code></td>
 <td>Write standardised GWAS files under <code>inputs/</code>.</td>
 </tr>
-<tr>
-<td><code>call</code></td>
-<td>List individual calculations, including clumping, effect estimation and scoring.</td>
-</tr>
 </tbody>
 </table>
 <p>Append <code>--help</code> for an example, such as <code>./bridgePRS-2 tools plot --help</code>.</p>
+<h2 id="debugging-and-testing">Debugging and testing</h2>
+<p>Use <code>./bridgePRS-2 call</code> to list the individual subroutines used by the pipeline. To inspect the arguments for one subroutine, run it with <code>--help</code>, for example <code>./bridgePRS-2 call evaluate --help</code>.</p>
 
             </div>
           </div><footer>

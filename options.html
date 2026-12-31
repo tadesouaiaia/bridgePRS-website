@@ -80,7 +80,7 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#reproducibility-and-computation">Reproducibility and computation</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#cs-sampler">CS sampler</a>
+    <li class="toctree-l2"><a class="reference internal" href="#continuous-shrinkage-sampler">Continuous shrinkage sampler</a>
     </li>
     </ul>
                   </li>
@@ -270,7 +270,7 @@
 </tr>
 <tr>
 <td><code>-o DIR</code> or <code>--out DIR</code></td>
-<td>A new or empty output directory.</td>
+<td>Choose an output directory. The demo defaults to <code>tests/out/</code>, then <code>tests/out-1/</code> and so on.</td>
 </tr>
 <tr>
 <td><code>--base-ld EUR=DIR</code></td>
@@ -309,7 +309,7 @@
 </tr>
 </tbody>
 </table>
-<p>All three take <code>auto</code>, <code>indiv</code> or <code>sumstats</code>. For RR, <code>auto</code> uses individual records when the study has both tuning phenotypes and genotypes. A validation file alone leaves tuning on summaries. To compare both RR options, use <code>indiv,sumstats</code>.</p>
+<p>All three take <code>auto</code>, <code>indiv</code> or <code>sumstats</code>. The default, <code>auto</code>, uses individual-level data for each study that supplies genotypes and tuning phenotypes. Otherwise it uses GWAS summary statistics. To compare both tuning methods, use <code>indiv,sumstats</code>.</p>
 <p>For example, <code>--tuneData sumstats --targetTuneData indiv</code> requests summary tuning for every base and individual tuning for the target.</p>
 <h2 id="estimation">Estimation</h2>
 <table>
@@ -321,16 +321,16 @@
 </thead>
 <tbody>
 <tr>
-<td><code>--estimator rr</code></td>
-<td>Default for a single or cross-population target. Supports individual and summary tuning.</td>
+<td>Bayesian ridge regression (default)</td>
+<td>Estimate SNP effects in a single population or use a prior from each base GWAS.</td>
 </tr>
 <tr>
 <td><code>--estimator cs</code></td>
-<td>Single or cross-population target using GWAS summaries with standard errors.</td>
+<td>Continuous shrinkage using GWAS summaries with standard errors.</td>
 </tr>
 <tr>
 <td><code>--crossCorrs</code></td>
-<td>Optional with either estimator and at least one base. Supply standard errors for every GWAS.</td>
+<td>Estimate SNP-effect correlations between studies. Requires at least one base. Supply standard errors for every GWAS.</td>
 </tr>
 <tr>
 <td><code>--prepare-port</code></td>
@@ -342,7 +342,7 @@
 </tr>
 </tbody>
 </table>
-<p>Choose the estimator when analysing a target. A separate <code>pipeline base</code> run takes the base tuning choice and prepares data for subsequent RR or CS runs.</p>
+<p>Choose the estimator when analysing a target. A separate <code>pipeline base</code> run takes the base tuning choice and prepares data for either estimator.</p>
 <h2 id="reproducibility-and-computation">Reproducibility and computation</h2>
 <table>
 <thead>
@@ -371,11 +371,11 @@
 <tr>
 <td><code>--fst</code></td>
 <td style="text-align: right;">0.1</td>
-<td>Population differentiation parameter used to set the range of RR prior strengths</td>
+<td>Population differentiation parameter used to set the range of prior strengths</td>
 </tr>
 </tbody>
 </table>
-<h2 id="cs-sampler">CS sampler</h2>
+<h2 id="continuous-shrinkage-sampler">Continuous shrinkage sampler</h2>
 <table>
 <thead>
 <tr>

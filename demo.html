@@ -249,17 +249,17 @@
 <p>After <a href="downloads.html">downloading and installing BridgePRS-2</a>, open a terminal in the folder containing <code>bridgePRS-2</code> and <code>data/</code>. Type the following command to begin the <a href="tutorial.html">interactive tutorial</a>.</p>
 <pre><code class="language-sh">./bridgePRS-2 tutorial
 </code></pre>
-<p>Press <strong>Enter</strong> at each prompt to use the EUR base and AFR target. The tutorial saves your report in <code>tests/demo/BridgePRS-2_run.pdf</code>.</p>
+<p>Press <strong>Enter</strong> at each prompt to use the EUR base and AFR target.</p>
 <p>Alternatively, run the entire demo with the default settings in one command.</p>
-<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config
 </code></pre>
-<p>Open <code>tests/fit/plots/BridgePRS_plots.pdf</code> to see your <a href="results.html">demo results</a>.</p>
+<p>Open <code>tests/out/BridgePRS-2_run.pdf</code> to see your <a href="results.html">demo results</a>. If <code>tests/out/</code> already exists, BridgePRS-2 uses <code>tests/out-1/</code>, then <code>tests/out-2/</code> and so on.</p>
 <p>On Windows, use <code>.\bridgePRS-2.exe</code> in PowerShell in place of <code>./bridgePRS-2</code>.</p>
 <h2 id="gui">GUI</h2>
 <pre><code class="language-sh">./bridgePRS-2 gui
 </code></pre>
 <p>Choose <strong>Full Cross-Ancestry Pipeline</strong> and keep the example files. The <strong>LD reference folder</strong> is <code>data/1000G_sample/</code>. Under <strong>LD population</strong> you’ll see <strong>AFR</strong>, <strong>EAS</strong> and <strong>EUR</strong>. Keep <strong>AFR</strong> for the target and <strong>EUR</strong> for the base.</p>
-<p>Click <strong>Next</strong> through the <a href="gui.html">settings</a>. Choose <strong>Review Settings and Run</strong>, then <strong>Run</strong>. The <strong>Completed</strong> window shows the report. The first run saves it in <code>output-1/results/plots/BridgePRS_plots.pdf</code>.</p>
+<p>Click <strong>Next</strong> through the <a href="gui.html">settings</a>. Choose <strong>Review Settings and Run</strong>, then <strong>Run</strong>. The <strong>Completed</strong> window shows the report. The GUI uses the same folders and report name as the command line.</p>
 
             </div>
           </div><footer>

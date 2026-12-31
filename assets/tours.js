@@ -57,7 +57,7 @@ window.bridgeTours = {
       {
         "start": 96.0,
         "title": "Review the settings",
-        "text": "Leave effect correlations off. This example uses one core. Select Review Settings and Run."
+        "text": "Leave effect correlations off. Check the number of cores. Select Review Settings and Run."
       },
       {
         "start": 105.0,
@@ -99,7 +99,7 @@ window.bridgeTours = {
       {
         "start": 21.0,
         "title": "Choose the studies",
-        "text": "Press Enter for the default African target and European base. The program creates a new demo folder."
+        "text": "Press Enter for the default African target and European base. Each run gets its own folder inside tests."
       },
       {
         "start": 32.0,
@@ -134,7 +134,7 @@ window.bridgeTours = {
       {
         "start": 95.0,
         "title": "Find your report",
-        "text": "The separate validation sample contains a thousand people. Open the summary PDF in the demo folder."
+        "text": "The separate validation sample contains a thousand people. Open the summary PDF in the run folder."
       }
     ]
   },

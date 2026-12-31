@@ -311,11 +311,9 @@
 </code></pre>
 <p>To add a third base, append its config to the list supplied to <code>pipeline base</code>. Give each study a distinct <code>POP</code> name.</p>
 <h2 id="estimate-effect-correlations">Estimate effect correlations</h2>
-<p>Use GWAS files with standard errors. The first command fits RR with a calibrated base prior. The second fits CS with chromosome-specific effect correlations.</p>
+<p>Use GWAS files with standard errors to estimate SNP-effect correlations between the base and target.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
-    --estimator rr --crossCorrs -o tests/rr-corr
-./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
-    --estimator cs --crossCorrs -o tests/cs
+    --crossCorrs -o tests/correlations
 </code></pre>
 <h2 id="compare-tuning-choices">Compare tuning choices</h2>
 <p>To keep the same base tuning and compare the target options, use</p>

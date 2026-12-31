@@ -245,7 +245,8 @@
 </svg>
 
 <h1 id="output-data">Output data</h1>
-<p>Start in the directory you supplied with <code>-o</code>. For the GUI, open the <code>results/</code> directory inside your run folder. For the tutorial, open <code>tests/demo/target/</code>.</p>
+<p>The first demo run saves <code>tests/out/BridgePRS-2_run.pdf</code>. The paths below are relative to <code>tests/out/results/</code>. Each new run uses the next available folder (<code>tests/out-1/</code>, <code>tests/out-2/</code>, …).</p>
+<p>If you specify a custom directory with <code>-o DIR</code>, the pipeline writes the PDF and output files directly in that directory.</p>
 <h2 id="which-file-contains-my-score">Which file contains my score?</h2>
 <p>The examples below use an AFR target and, where applicable, a EUR base.</p>
 <table>
@@ -258,17 +259,17 @@
 </thead>
 <tbody>
 <tr>
-<td>RR, individual target tuning, one base</td>
+<td>Individual-level tuning, one base</td>
 <td><code>prs-combined_AFR-EUR/AFR_weighted_combined_preds.dat</code></td>
 <td><code>Weighted</code></td>
 </tr>
 <tr>
-<td>RR, individual target tuning, target alone</td>
+<td>Individual-level tuning, target alone</td>
 <td><code>prs-single_AFR/quantify/AFR_quantify_preds.dat</code></td>
 <td><code>prs</code></td>
 </tr>
 <tr>
-<td>RR, summary target tuning, or CS</td>
+<td>Summary-statistics tuning or continuous shrinkage</td>
 <td><code>validation/scores.dat</code></td>
 <td><code>PRS</code></td>
 </tr>
@@ -296,22 +297,22 @@
 </thead>
 <tbody>
 <tr>
-<td>RR, individual target tuning, one base</td>
+<td>Individual-level tuning, one base</td>
 <td><code>prs-combined_AFR-EUR/AFR_weighted_combined_snp_weights.dat</code></td>
 <td><code>effect</code></td>
 </tr>
 <tr>
-<td>RR, individual target tuning, target alone</td>
+<td>Individual-level tuning, target alone</td>
 <td><code>prs-single_AFR/quantify/AFR_quantify_snp_weights.dat</code></td>
 <td><code>effect</code></td>
 </tr>
 <tr>
-<td>RR, summary target tuning</td>
+<td>Summary-statistics tuning</td>
 <td><code>AFR/snp_weights_weighted_model.dat</code></td>
 <td><code>beta1</code> for a target alone, <code>beta3</code> with a base</td>
 </tr>
 <tr>
-<td>CS</td>
+<td>Continuous shrinkage</td>
 <td><code>AFR/snp_weights_weighted_model.dat</code></td>
 <td><code>beta3</code></td>
 </tr>
@@ -319,7 +320,7 @@
 </table>
 <p>With multiple bases, use the combined directory named for the target and bases. The terminal prints the exact SNP weights path at the end of the run.</p>
 <h2 id="validation">Validation</h2>
-<p>For individual RR, open the file ending in <code>_var_explained.txt</code> beside the predictions. In a cross-population run, <code>Prob</code> gives the weights assigned to the three models. Read <code>Est</code> on the <code>Weighted</code> row for the final estimate. <a href="results.html">See the worked example</a>.</p>
+<p>For individual-level tuning, open the file ending in <code>_var_explained.txt</code> beside the predictions. In a cross-population run, <code>Prob</code> gives the weights assigned to the three models. Read <code>Est</code> on the <code>Weighted</code> row for the final estimate. <a href="results.html">See the worked example</a>.</p>
 <p>For binary validation, <code>binary_evaluation.tsv</code> gives the case and control counts, AUC and Nagelkerke R². For a continuous trait, Pearson r measures the correlation between the score and observed trait. Adjusted R² corrects the squared correlation for the validation sample size.</p>
 <h2 id="reports-and-diagnostics">Reports and diagnostics</h2>
 <table>
@@ -352,11 +353,11 @@
 </tr>
 <tr>
 <td><code>chromosome_correlations.tsv</code></td>
-<td>To inspect the CS correlation estimates by chromosome.</td>
+<td>To inspect the effect correlation estimates by chromosome.</td>
 </tr>
 <tr>
 <td><code>comparison.tsv</code></td>
-<td>To compare RR tuning choices requested together.</td>
+<td>To compare tuning choices requested together.</td>
 </tr>
 <tr>
 <td><code>timing.tsv</code></td>
@@ -364,7 +365,6 @@
 </tr>
 </tbody>
 </table>
-<p>The pipeline saves a one-page PDF in the <code>plots/</code> folder. For a run with <code>-o tests/fit</code>, open <code>tests/fit/plots/BridgePRS_plots.pdf</code>.</p>
 
             </div>
           </div><footer>
