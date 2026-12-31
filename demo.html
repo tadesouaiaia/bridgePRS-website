@@ -150,7 +150,21 @@
 <h2 id="gui">GUI</h2>
 <pre><code class="language-sh">./bridgePRS-2 gui
 </code></pre>
-<p>Choose <strong>Full Cross-Ancestry Pipeline</strong>, keep the prefilled AFR and EUR files and click <strong>Next</strong> through the <a href="gui.html">settings</a>. Choose <strong>Review Settings and Run</strong>, then <strong>Run in Terminal</strong>. Look in <code>output-1/results/</code> for the first run.</p>
+<p>Choose <strong>Full Cross-Ancestry Pipeline</strong> and keep the example files. The <strong>LD reference folder</strong> is <code>data/1000G_sample/</code>. Under <strong>LD population</strong> you’ll see <strong>AFR</strong>, <strong>EAS</strong> and <strong>EUR</strong>. Keep <strong>AFR</strong> for the target and <strong>EUR</strong> for the base.</p>
+<p>Click <strong>Next</strong> through the <a href="gui.html">settings</a>. Choose <strong>Review Settings and Run</strong>, then <strong>Run in Terminal</strong>. Look in <code>output-1/results/</code> for the first run.</p>
+<details id="panel-picker" class="panel-help" hidden>
+<summary>Check my LD reference folder</summary>
+<p>Select the folder containing the ID lists. For the demo, choose <code>data/1000G_sample/</code>. Your browser checks file names and sizes locally.</p>
+<label for="panel-folder">LD reference folder</label>
+<input id="panel-folder" type="file" webkitdirectory multiple>
+<p id="panel-status" role="status"></p>
+<label for="panel-pop">LD population</label>
+<select id="panel-pop" disabled><option value="">Choose a population</option></select>
+<p>These settings assume the config file is one level above the LD folder, as in the demo.</p>
+<pre id="panel-config" hidden></pre>
+</details>
+<script src="assets/ld-panel.js" defer></script>
+
 <h2 id="run-online">Run online</h2>
 <p>Online fitting is unavailable on this site. Run the example on your computer using one of the options above, or explore the completed analysis below.</p>
 <p><a class="primary" href="results.html">Demo results →</a></p>

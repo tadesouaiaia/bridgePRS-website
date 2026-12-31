@@ -22,7 +22,7 @@ window.bridgeTours = {
       {
         "start": 28.0,
         "title": "Check the target",
-        "text": "The target is the African study. Check the population label and the path to the reference panel."
+        "text": "Choose the LD reference folder. The menu lists the populations it finds. Select AFR for the African target."
       },
       {
         "start": 39.0,
@@ -141,7 +141,7 @@ window.bridgeTours = {
   "config": {
     "name": "Config files and commands",
     "file": "tour-config.webm",
-    "seconds": 121.0,
+    "seconds": 119.0,
     "cues": [
       {
         "start": 0.0,
@@ -151,50 +151,50 @@ window.bridgeTours = {
       {
         "start": 12.0,
         "title": "Set the study and reference",
-        "text": "Open the target file in a text editor. Set the population, the reference population label and the folder with the reference genotypes."
+        "text": "Set LD_PATH to the reference folder. Setting LDPOP to AFR selects the African sample list in that folder."
       },
       {
-        "start": 25.0,
+        "start": 23.0,
         "title": "Locate the summary statistics",
         "text": "The chromosome number goes between the prefix and suffix. Set the discovery sample size for this study."
       },
       {
-        "start": 36.0,
+        "start": 34.0,
         "title": "Set the optional inputs",
         "text": "Add the genotype prefix and separate tuning and validation files. These paths are relative to the configuration file."
       },
       {
-        "start": 47.0,
+        "start": 45.0,
         "title": "Map column names",
         "text": "Match the names in the header. The effect allele is A1, the other allele is REF. Save the target file."
       },
       {
-        "start": 59.0,
+        "start": 57.0,
         "title": "Prepare the base",
         "text": "Edit the base file in the same way. Use the European paths and sample size. This example saves validation for the target."
       },
       {
-        "start": 72.0,
+        "start": 70.0,
         "title": "Check the inputs",
         "text": "List the target first and the base second. Run a full input check before fitting the model."
       },
       {
-        "start": 83.0,
+        "start": 81.0,
         "title": "Read the checks",
         "text": "Confirm that both studies passed. Check the chromosome range and the phenotype name before continuing."
       },
       {
-        "start": 93.0,
+        "start": 91.0,
         "title": "Run the pipeline",
         "text": "Keep the same order. Run the full pipeline in a fresh output directory."
       },
       {
-        "start": 102.0,
+        "start": 100.0,
         "title": "Read the results",
         "text": "These files contain the fitted weights and individual scores. The adjusted R squared describes the validation sample."
       },
       {
-        "start": 113.0,
+        "start": 111.0,
         "title": "Make the PDF",
         "text": "Run the plotting command and open the report in the plots directory."
       }

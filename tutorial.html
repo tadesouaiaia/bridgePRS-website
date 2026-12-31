@@ -142,7 +142,7 @@
 <p>On Windows, use <code>.\bridgePRS-2.exe tutorial</code> in PowerShell. Press <strong>Enter</strong> at every prompt for the example below. Type <strong>q</strong> at a prompt to exit.</p>
 <h2 id="1-choose-study-populations">1. Choose study populations</h2>
 <p>Keep the African (AFR) target and European (EUR) base. The <strong>target</strong> is the study you want to predict in. The <strong>base</strong> contributes information about the same trait from another study.</p>
-<p>Choose <strong>1</strong> to inspect <code>data/eur.config</code> or <strong>2</strong> to inspect <code>data/afr.config</code>. The tutorial explains each setting. Press <strong>Enter</strong> to continue.</p>
+<p>Choose <strong>1</strong> to inspect <code>data/eur.config</code> or <strong>2</strong> to inspect <code>data/afr.config</code>. Next to <code>LD_PATH</code>, the tutorial lists the populations it finds in the reference folder. For the target, <code>LDPOP=AFR</code> selects <code>AFR_IDs.txt</code>. Press <strong>Enter</strong> to continue.</p>
 <h2 id="2-tune-the-base">2. Tune the base</h2>
 <p>Choose <strong>Individual-level</strong>. BridgePRS-2 shows the command first. Press <strong>Enter</strong> to run it.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline base data/eur.config --tuneData indiv --out tests/demo/base

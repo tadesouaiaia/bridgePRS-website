@@ -163,7 +163,19 @@
 <p>If a link fails, <a href="https://github.com/tadesouaiaia/bridgePRS-2/issues">report the panel name and the error message</a>.</p>
 </details>
 
-<p>Extract the archive and select the folder containing the chromosome files and population ID lists as the <strong>LD reference path</strong> in the GUI, or set <a href="inputs.html#ld-reference-panel"><code>LD_PATH</code></a> in your config file.</p>
+<p>Extract the archive and select the folder containing the chromosome files and population ID lists as the <strong>LD reference folder</strong> in the GUI. Choose <strong>LD population</strong> from the list of samples found in that folder. For a command-line run, set <a href="inputs.html#ld-reference-panel"><code>LD_PATH</code> and <code>LDPOP</code></a> in your config file.</p>
+<details id="panel-picker" class="panel-help" hidden>
+<summary>Check my LD reference folder</summary>
+<p>Select the folder containing the ID lists. For the demo, choose <code>data/1000G_sample/</code>. Your browser checks file names and sizes locally.</p>
+<label for="panel-folder">LD reference folder</label>
+<input id="panel-folder" type="file" webkitdirectory multiple>
+<p id="panel-status" role="status"></p>
+<label for="panel-pop">LD population</label>
+<select id="panel-pop" disabled><option value="">Choose a population</option></select>
+<p>These settings assume the config file is one level above the LD folder, as in the demo.</p>
+<pre id="panel-config" hidden></pre>
+</details>
+<script src="assets/ld-panel.js" defer></script>
 
             </div>
           </div><footer>

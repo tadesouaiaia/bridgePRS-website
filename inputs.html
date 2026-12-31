@@ -195,6 +195,7 @@ SSF-ALT=A1
 <li><code>LD_PATH</code> is the folder containing the PLINK files <code>chr1.bed</code>, <code>chr1.bim</code>, <code>chr1.fam</code> and the equivalent files for the other autosomes.</li>
 <li><code>LDPOP</code> selects the reference sample list. For example, <code>LDPOP=AFR</code> uses <code>AFR_IDs.txt</code>. If omitted, the program uses <code>POP</code>.</li>
 </ul>
+<p>In the GUI, select the <strong>LD reference folder</strong>. The <strong>LD population</strong> menu lists the names found in its <code>*_IDs.txt</code> files. For example, <code>data/1000G_sample/</code> contains <strong>AFR</strong>, <strong>EAS</strong> and <strong>EUR</strong>.</p>
 <p>Two GWAS can share a panel. Give each its own <code>POP</code> and use the appropriate <code>LDPOP</code> for each. <a href="ld-panels.html">Download a panel</a> or <a href="reference.html">prepare your own</a>.</p>
 <h2 id="gwas-summary-statistics">GWAS summary statistics</h2>
 <p>For <strong>one file per chromosome</strong>, the program inserts a chromosome number between <code>SUMSTATS_PREFIX</code> and <code>SUMSTATS_SUFFIX</code>. In the example, the first file is <code>data/pop_AFR/sumstats/AFR.chr1.glm.linear.gz</code>.</p>
