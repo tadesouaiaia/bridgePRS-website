@@ -60,7 +60,7 @@ The default example matches 4,812 SNPs in 1,000 participants. The raw allele sum
 
 | Command | Purpose |
 | --- | --- |
-| `tools plot` | Make a one-page PDF from a run folder. |
+| `tools plot` | Regenerate a completed run’s PDF. A numbered copy preserves the original. |
 | `tools check-requirements` | Check the executable and, with configs, the run requirements. |
 | `tools create-configs` | Generate configs from a study directory laid out like the example data. |
 | `tools check-pops` and `tools check-data` | Check several populations together. |

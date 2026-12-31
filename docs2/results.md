@@ -33,4 +33,4 @@ The model weights come from cross-validation in the tuning sample. The scatterpl
 | GUI | `output-1/results/plots/BridgePRS_plots.pdf` | `output-1/results/prs-combined_AFR-EUR/` |
 | Command line with `-o tests/fit` | `tests/fit/plots/BridgePRS_plots.pdf` | `tests/fit/prs-combined_AFR-EUR/` |
 
-The tutorial and GUI create the PDF automatically. In the GUI, the **Completed** window shows the results folder and the report. See [Output data](output.md) for other models.
+All three runs create the PDF automatically. In the GUI, the **Completed** window shows the results folder and the report. See [Output data](output.md) for other models.

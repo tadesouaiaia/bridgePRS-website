@@ -6,7 +6,7 @@ Run the commands from the directory containing `bridgePRS-2` and `data/`. Use a 
 | --- | --- |
 | Follow a guided example | [`tutorial`](tutorial.md) |
 | Select files and save configs | [`gui`](gui.md) |
-| Check files, create configs or make a PDF | [`tools`](tools.md) |
+| Check files, create configs or regenerate a PDF | [`tools`](tools.md) |
 | Fit a score, from one study or several | [`pipeline go`](#run-the-full-pipeline) |
 | Save one or more bases | [`pipeline base`](#build-a-reusable-base) |
 | Fit a single study or use a saved model | [`pipeline target`](#analyse-a-target) |
@@ -30,7 +30,6 @@ List the target first and then up to three bases. `pipeline full` and `pipeline 
 
 ```sh
 ./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
-./bridgePRS-2 tools plot tests/fit
 ```
 
 Read the [output files](output.md) or open `tests/fit/plots/BridgePRS_plots.pdf`. To run a single population, supply only the target config.

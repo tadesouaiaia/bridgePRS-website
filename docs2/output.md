@@ -46,10 +46,4 @@ For binary validation, `binary_evaluation.tsv` gives the case and control counts
 | `comparison.tsv` | To compare RR tuning choices requested together. |
 | `timing.tsv` | To find the elapsed time for individual processing steps. |
 
-To make a report after a command-line run with `-o tests/fit`, run
-
-```sh
-./bridgePRS-2 tools plot tests/fit
-```
-
-Open `tests/fit/plots/BridgePRS_plots.pdf`. Repeating the command saves a numbered copy.
+The pipeline saves a one-page PDF in the `plots/` folder. For a run with `-o tests/fit`, open `tests/fit/plots/BridgePRS_plots.pdf`.

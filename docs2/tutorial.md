@@ -40,12 +40,13 @@ The tutorial evaluates the score in a separate validation sample and creates a o
 
 ## Run both stages together
 
-Use this command in a fresh output directory to repeat the fit directly. The second command creates the PDF for a command-line run.
+Run both stages in a fresh output directory with one command.
 
 ```sh
 ./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
     --baseTuneData indiv --targetTuneData indiv --estimator rr -o tests/go
-./bridgePRS-2 tools plot tests/go
 ```
+
+The pipeline saves the report in `tests/go/plots/BridgePRS_plots.pdf`.
 
 For your own data, [open the GUI](gui.md) or [adapt the configuration files](guide.md).

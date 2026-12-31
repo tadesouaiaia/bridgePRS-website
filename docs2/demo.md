@@ -6,24 +6,23 @@ For your own study, [select your files in the GUI](gui.md#check-the-target) to c
 
 # Demo Run
 
-Use the EUR base to predict the continuous trait in the AFR target. Open a terminal in the extracted BridgePRS-2 folder and choose one of the three options below. On Windows, use `.\bridgePRS-2.exe` in PowerShell.
-
-## Command line
-
-```sh
-./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
-./bridgePRS-2 tools plot tests/fit
-```
-
-Open `tests/fit/plots/BridgePRS_plots.pdf`. For another run, change `tests/fit` in both commands.
-
-## Tutorial
+After [downloading and installing BridgePRS-2](downloads.md), open a terminal in the folder containing `bridgePRS-2` and `data/`. Type the following command to begin the [interactive tutorial](tutorial.md).
 
 ```sh
 ./bridgePRS-2 tutorial
 ```
 
-Press **Enter** at each prompt. The [tutorial](tutorial.md) shows how to fit the base and score the target separately. Open `tests/demo/BridgePRS-2_run.pdf`.
+Press **Enter** at each prompt to use the EUR base and AFR target. The tutorial saves your report in `tests/demo/BridgePRS-2_run.pdf`.
+
+Alternatively, run the entire demo with the default settings in one command.
+
+```sh
+./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config -o tests/fit
+```
+
+Open `tests/fit/plots/BridgePRS_plots.pdf` to see your [demo results](results.md).
+
+On Windows, use `.\bridgePRS-2.exe` in PowerShell in place of `./bridgePRS-2`.
 
 ## GUI
 
