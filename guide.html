@@ -72,7 +72,7 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#analysing-a-target-population">Analysing a target population</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#choosing-tuning-data">Choosing tuning data</a>
+    <li class="toctree-l2"><a class="reference internal" href="#selecting-tuning-data">Selecting Tuning Data</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#estimating-snp-effects">Estimating SNP effects</a>
     </li>
@@ -319,10 +319,13 @@
 <p>To add the EUR model, give its saved <code>base-model.config</code> to <code>--model</code>.</p>
 <pre><code class="language-sh">./bridgePRS-2 pipeline target data/afr.config --model tests/eur/base-model.config -o tests/afr
 </code></pre>
-<h2 id="choosing-tuning-data">Choosing tuning data</h2>
-<p>BridgePRS-2 can tune a model using individual-level data (<code>--tuneData indiv</code>) or GWAS summary statistics (<code>--tuneData sumstats</code>).</p>
-<p>With <code>--tuneData auto</code> (the default), BridgePRS-2 uses individual-level data when a population’s config lists both genotypes and tuning phenotypes. Otherwise, it uses GWAS summary statistics. Validation phenotypes are reserved for measuring prediction accuracy.</p>
-<p>The program makes this choice separately for each population. For example, you can <a href="examples.html#different-tuning-data-for-base-and-target">tune the EUR base with summary statistics and the AFR target with individual-level data</a> using <code>--baseTuneData sumstats --targetTuneData indiv</code>.</p>
+<h2 id="selecting-tuning-data">Selecting Tuning Data</h2>
+<p>BridgePRS-2 can perform tuning using individual-level genotype and phenotype data (<code>--tuneData indiv</code>) or GWAS summary statistics (<code>--tuneData sumstats</code>).</p>
+<p>By default (<code>--tuneData auto</code>), BridgePRS-2 uses individual-level data when available. It checks each population separately and uses GWAS summary statistics if either genotypes or tuning phenotypes are missing.</p>
+<p>To use <a href="examples.html#different-tuning-data-for-base-and-target">different tuning data for the base and target</a>, set <code>--baseTuneData</code> and <code>--targetTuneData</code> separately. This example uses GWAS summary statistics for the EUR base and individual-level data for the AFR target.</p>
+<pre><code class="language-sh">./bridgePRS-2 pipeline go --config_files data/afr.config data/eur.config \
+    --baseTuneData sumstats --targetTuneData indiv
+</code></pre>
 <h2 id="estimating-snp-effects">Estimating SNP effects</h2>
 <p>By default, BridgePRS-2 estimates SNP effects sequentially using Bayesian ridge regression. It first estimates effects in each base population, then uses the target GWAS to update those estimates.</p>
 <p>To use continuous shrinkage instead, add <code>--estimator cs</code> to the command.</p>
