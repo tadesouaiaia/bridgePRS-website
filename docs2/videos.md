@@ -1,4 +1,4 @@
-# Video tutorials
+# Video Tutorials
 
 <div id="watch">
 <nav class="choices" aria-label="Choose a video">

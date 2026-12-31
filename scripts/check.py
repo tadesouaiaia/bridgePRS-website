@@ -24,6 +24,20 @@ assert (site/'assets/BridgePRS-2_run.pdf').read_bytes()[:4] == b'%PDF'
 for f in site.rglob('*'):
     if f.is_file() and f.suffix in ('.html','.js','.json','.css'):
         assert not re.search(rb'Cookie:|HSID=|SAPISID=|__Secure-|authuser=|confirm=t&|/home/tade',f.read_bytes(),re.I),f
+skies,flocks=set(),set()
+for doc in (Path(__file__).resolve().parents[1]/'docs2').glob('*.md'):
+    html=(site/doc.with_suffix('.html').name).read_text()
+    assert re.search(r'>Quick start<.*?>Demo Run<.*?>Demo Results<.*?>Video Tutorials<.*?>Guide<',html,re.S),doc
+    if doc.name=='index.md':
+        assert 'bridgeprs-2-river.png' in html and 'class="bridge-strip"' not in html
+        continue
+    assert html.count('class="bridge-strip"')==1,doc
+    sky=re.search(r'id="sky".*?</linearGradient>',html,re.S)[0]
+    flock=tuple(re.findall(r'<use xlink:href="#gull"[^>]+>',html))
+    assert sky not in skies and flock and flock not in flocks,doc
+    skies.add(sky)
+    flocks.add(flock)
+print(len(skies),'distinct two-bridge headers')
 errors=set()
 n=0
 for file,p in pages.items():

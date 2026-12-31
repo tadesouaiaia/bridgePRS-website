@@ -1,4 +1,4 @@
-# Demo results
+# Demo Results
 
 [Open the one-page report (PDF)](assets/BridgePRS-2_run.pdf){.primary}
 

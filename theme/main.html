@@ -20,6 +20,8 @@
 {% if page and page.is_homepage %}
 <p class="notice"><strong>BridgePRS-2 has been released.</strong> <a href="bridgeprs-1/index.html">Visit the original BridgePRS-1 website →</a></p>
 <h1 class="banner"><img src="assets/bridgeprs-2-river.png" alt="BridgePRS-2" height="724" width="2172" fetchpriority="high"></h1>
+{% elif page and page.file and page.file.src_uri.endswith('.md') %}
+{% include "bridges.html" %}
 {% endif %}
 {{ page.content }}
 {% endblock %}

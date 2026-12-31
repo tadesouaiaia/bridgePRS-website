@@ -31,9 +31,9 @@ nav:
       - System: requirements.md
       - Software: downloads.md
   - Quick start:
-      - Video tutorials: videos.md
-      - Demo run: demo.md
-      - Demo results: results.md
+      - Demo Run: demo.md
+      - Demo Results: results.md
+      - Video Tutorials: videos.md
   - Guide:
       - Background: background.md
       - Commands: guide.md

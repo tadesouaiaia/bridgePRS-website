@@ -1,8 +1,12 @@
-# Demo run
+The [BridgePRS-2 download](downloads.md) includes simulated data in `data/pop_AFR`, `data/pop_EUR` and `data/pop_EAS`. Each folder contains GWAS summary statistics, PLINK binary genotypes and phenotype files. The continuous (`y`) and binary (`y.binary`) examples use the same summary statistics.
 
-The example predicts a simulated trait in an African ancestry sample (AFR) using a European ancestry base (EUR). Choose one way to run it, then [compare your results](results.md).
+Each config file (`data/afr.config`, `data/eur.config` or `data/eas.config`) names the population and points to its LD panel, GWAS summary statistics and optional individual-level genotypes and phenotypes for tuning or validation.
 
-Open a terminal in the [extracted BridgePRS-2 folder](downloads.md). On Windows, use `.\bridgePRS-2.exe` in PowerShell.
+For your own study, [select your files in the GUI](gui.md#check-the-target) to create a config, or see [Guide: Input Data](inputs.md) for file formats and column names.
+
+# Demo Run
+
+Use the EUR base to predict the continuous trait in the AFR target. Open a terminal in the extracted BridgePRS-2 folder and choose one of the three options below. On Windows, use `.\bridgePRS-2.exe` in PowerShell.
 
 ## Command line
 
